@@ -25143,6 +25143,7 @@ cpe:2.3:a:gilcc_project:gilcc:*:*:*:*:*:*:*:*
 cpe:2.3:a:gilles_lamiral:imapsync:*:*:*:*:*:*:*:*
 cpe:2.3:a:gillesdumas:which_template_file:*:*:*:*:*:*:*:*
 cpe:2.3:a:gillius_programming:game_networking_engine:*:*:*:*:*:*:*:*
+cpe:2.3:a:gimanh:taskview-community:*:*:*:*:*:*:*:*
 cpe:2.3:a:gimly:matlab:*:*:*:*:*:*:*:*
 cpe:2.3:a:gimmal:sherpa_connector_service:*:*:*:*:*:*:*:*
 cpe:2.3:a:gimmie_project:gimmie:*:*:*:*:*:*:*:*
@@ -25811,6 +25812,7 @@ cpe:2.3:a:go-admin:go-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-admin:go-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-camo_project:go-camo:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-cvss_project:go-cvss:*:*:*:*:*:*:*:*
+cpe:2.3:a:go-dev-frame:sponge:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-evolution:evolution-data-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-fastdfs_project:go-fastdfs:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-git_project:go-git:*:*:*:*:*:*:*:*
@@ -72449,6 +72451,7 @@ cpe:2.3:a:uv-tj-demo_project:uv-tj-demo:*:*:*:*:*:*:*:*
 cpe:2.3:a:uvdesk:community-skeleton:*:*:*:*:*:*:*:*
 cpe:2.3:a:uvnc:pchelpwarev2:*:*:*:*:*:*:*:*
 cpe:2.3:a:uvnc:ultravnc:*:*:*:*:*:*:*:*
+cpe:2.3:a:uvwt:agentdock:*:*:*:*:*:*:*:*
 cpe:2.3:a:uw-imap_project:uw-imap:*:*:*:*:*:*:*:*
 cpe:2.3:a:uwamp_project:uwamp:*:*:*:*:*:*:*:*
 cpe:2.3:a:uwebsockets_project:uwebsockets:*:*:*:*:*:*:*:*
