@@ -7439,6 +7439,7 @@ cpe:2.3:a:bb4:big_brother:*:*:*:*:*:*:*:*
 cpe:2.3:a:bb4:big_brother_network_monitor:*:*:*:*:*:*:*:*
 cpe:2.3:a:bb\&t:the_u:*:*:*:*:*:*:*:*
 cpe:2.3:a:bbboard:bbboard:*:*:*:*:*:*:*:*
+cpe:2.3:a:bbc:bmx:*:*:*:*:*:*:*:*
 cpe:2.3:a:bbc_education:betsie:*:*:*:*:*:*:*:*
 cpe:2.3:a:bbcaffe:bbcaffe:*:*:*:*:*:*:*:*
 cpe:2.3:a:bbclone:bbclone:*:*:*:*:*:*:*:*
@@ -10895,6 +10896,7 @@ cpe:2.3:a:cccounter:cccounter:*:*:*:*:*:*:*:*
 cpe:2.3:a:cccp-common-clan-portal-pasterbin:cccp_pastebin:*:*:*:*:*:*:*:*
 cpe:2.3:a:cccsoftware:ccc:*:*:*:*:*:*:*:*
 cpe:2.3:a:cce-interact:interact:*:*:*:*:*:*:*:*
+cpe:2.3:a:ccextractor:ccextractor:*:*:*:*:*:*:*:*
 cpe:2.3:a:ccfile:cc_file_transfer:*:*:*:*:*:*:*:*
 cpe:2.3:a:cchgroup:prosystem_fx_engagement:*:*:*:*:*:*:*:*
 cpe:2.3:a:cchost:cchost:*:*:*:*:*:*:*:*
@@ -37467,6 +37469,7 @@ cpe:2.3:a:khoros:lithium_forum:*:*:*:*:*:*:*:*
 cpe:2.3:a:khromov:email_obfuscate_shortcode:*:*:*:*:*:*:*:*
 cpe:2.3:a:khronos:opencl:*:*:*:*:*:*:*:*
 cpe:2.3:a:khronos:vulkan:*:*:*:*:*:*:*:*
+cpe:2.3:a:khronosgroup:ktx-software:*:*:*:*:*:*:*:*
 cpe:2.3:a:khyrenz:parseusbs:*:*:*:*:*:*:*:*
 cpe:2.3:a:kiali:kiali:*:*:*:*:*:*:*:*
 cpe:2.3:a:kiboit:phastpress:*:*:*:*:*:*:*:*
@@ -38777,6 +38780,7 @@ cpe:2.3:a:letodms:letodms:*:*:*:*:*:*:*:*
 cpe:2.3:a:letodms_project:letodms:*:*:*:*:*:*:*:*
 cpe:2.3:a:letshare:world_cup_2014_brazil_-_xem_tv:*:*:*:*:*:*:*:*
 cpe:2.3:a:letsrecover_project:letsrecover:*:*:*:*:*:*:*:*
+cpe:2.3:a:letta-ai:letta-code:*:*:*:*:*:*:*:*
 cpe:2.3:a:letta-ai:lettabot:*:*:*:*:*:*:*:*
 cpe:2.3:a:letta:letta:*:*:*:*:*:*:*:*
 cpe:2.3:a:letterit:letterit:*:*:*:*:*:*:*:*
@@ -41219,6 +41223,7 @@ cpe:2.3:a:marmelroy:zip:*:*:*:*:*:*:*:*
 cpe:2.3:a:marmind:marmind:*:*:*:*:*:*:*:*
 cpe:2.3:a:marmoset:marmoset_viewer:*:*:*:*:*:*:*:*
 cpe:2.3:a:marmotech:kados:*:*:*:*:*:*:*:*
+cpe:2.3:a:marmotedu:iam:*:*:*:*:*:*:*:*
 cpe:2.3:a:maroyaka_image_album_project:maroyaka_image_album:*:*:*:*:*:*:*:*
 cpe:2.3:a:maroyaka_relay_novel_project:maroyaka_relay_novel:*:*:*:*:*:*:*:*
 cpe:2.3:a:maroyaka_simple_board_project:maroyaka_simple_board:*:*:*:*:*:*:*:*
@@ -46432,6 +46437,7 @@ cpe:2.3:a:neosys:neon_webmail:*:*:*:*:*:*:*:*
 cpe:2.3:a:neoteris:instant_virtual_extranet:*:*:*:*:*:*:*:*
 cpe:2.3:a:neoteroi:blacksheep:*:*:*:*:*:*:*:*
 cpe:2.3:a:neotys:neoload:*:*:*:*:*:*:*:*
+cpe:2.3:a:neovateai:neovate-code:*:*:*:*:*:*:*:*
 cpe:2.3:a:neovim:neovim:*:*:*:*:*:*:*:*
 cpe:2.3:a:neox:hana_flv_player:*:*:*:*:*:*:*:*
 cpe:2.3:a:neoxplora_project:neoxplora:*:*:*:*:*:*:*:*
@@ -51688,6 +51694,7 @@ cpe:2.3:a:osehra:vista:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:gdal:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:geonetwork:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*
+cpe:2.3:a:osgeo:libgeotiff:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:mapserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:owslib:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:pywps:*:*:*:*:*:*:*:*
@@ -62608,6 +62615,7 @@ cpe:2.3:a:share_this_image_project:share_this_image:*:*:*:*:*:*:*:*
 cpe:2.3:a:shareaholic:sexybookmarks:*:*:*:*:*:*:*:*
 cpe:2.3:a:shareaholic:shareaholic:*:*:*:*:*:*:*:*
 cpe:2.3:a:shareaholic:similar_posts:*:*:*:*:*:*:*:*
+cpe:2.3:a:shareai-lab:kode-cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:shareaza:shareaza:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharebar_project:sharebar:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharecms:sharecms:*:*:*:*:*:*:*:*
@@ -90046,6 +90054,7 @@ cpe:2.3:h:d-link:dir-620:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-620s:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-626l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-629-b:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-629:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-636l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-640l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-645:*:*:*:*:*:*:*:*
