@@ -34104,6 +34104,7 @@ cpe:2.3:a:itsourcecode:school_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:simple_online_hotel_reservation_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:simple_task_list:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:society_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:itsourcecode:stock_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:student_information_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:student_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:student_transcript_processing_system:*:*:*:*:*:*:*:*
@@ -38141,6 +38142,7 @@ cpe:2.3:a:kyrolsecuritylabs:kyrol_internet_security:*:*:*:*:*:*:*:*
 cpe:2.3:a:kysely:kysely:*:*:*:*:*:*:*:*
 cpe:2.3:a:kyverno:kyverno:*:*:*:*:*:*:*:*
 cpe:2.3:a:kyverno:policy-reporter-ui:*:*:*:*:*:*:*:*
+cpe:2.3:a:kyz:libmspack:*:*:*:*:*:*:*:*
 cpe:2.3:a:kyzer:libmspack:*:*:*:*:*:*:*:*
 cpe:2.3:a:kzsoftware:asset_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:kzsoftware:training_manager:*:*:*:*:*:*:*:*
