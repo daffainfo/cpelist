@@ -20,6 +20,7 @@ cpe:2.3:a:0branch:boron:*:*:*:*:*:*:*:*
 cpe:2.3:a:0kims:snarkjs:*:*:*:*:*:*:*:*
 cpe:2.3:a:0mk_shortener_project:0mk_shortener:*:*:*:*:*:*:*:*
 cpe:2.3:a:0verkill:0verkill:*:*:*:*:*:*:*:*
+cpe:2.3:a:0x2e:fusion:*:*:*:*:*:*:*:*
 cpe:2.3:a:0x4m4:hexstrike_ai:*:*:*:*:*:*:*:*
 cpe:2.3:a:0xacab:mat2:*:*:*:*:*:*:*:*
 cpe:2.3:a:0xshariq:github-mcp-server:*:*:*:*:*:*:*:*
@@ -159,6 +160,7 @@ cpe:2.3:a:21degrees:symphony:*:*:*:*:*:*:*:*
 cpe:2.3:a:21st:21st_century_insurance:*:*:*:*:*:*:*:*
 cpe:2.3:a:21st_century_insurance:21st_century_insurance:*:*:*:*:*:*:*:*
 cpe:2.3:a:2200net:2200net_calendar:*:*:*:*:*:*:*:*
+cpe:2.3:a:2227324689:gpmall:*:*:*:*:*:*:*:*
 cpe:2.3:a:22lixian_project:22lixian:*:*:*:*:*:*:*:*
 cpe:2.3:a:2345.cc:security_guard:*:*:*:*:*:*:*:*
 cpe:2.3:a:2345_security_guard_project:2345_security_guard:*:*:*:*:*:*:*:*
@@ -16674,6 +16676,7 @@ cpe:2.3:a:defaultfuction:content_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:defaultfuction:crm:*:*:*:*:*:*:*:*
 cpe:2.3:a:defaultfuction:customer-relationship-management-in-c-project:*:*:*:*:*:*:*:*
 cpe:2.3:a:defaultfuction:notice-system-managent:*:*:*:*:*:*:*:*
+cpe:2.3:a:defaultfuction:sales_and_inventory_management_system_project_in_php:*:*:*:*:*:*:*:*
 cpe:2.3:a:defaults-deep_project:defaults-deep:*:*:*:*:*:*:*:*
 cpe:2.3:a:defence:defence.pk:*:*:*:*:*:*:*:*
 cpe:2.3:a:defenseunicorns:pepr:*:*:*:*:*:*:*:*
@@ -39295,6 +39298,7 @@ cpe:2.3:a:lingx:page_engine_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:lingxia273:lingxia_i.c.e_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:lingyun:lyadmin:*:*:*:*:*:*:*:*
 cpe:2.3:a:linhandante:anda:*:*:*:*:*:*:*:*
+cpe:2.3:a:linhaojun857:aurora:*:*:*:*:*:*:*:*
 cpe:2.3:a:link-admin_project:link-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:link-list-manager_project:link-list-manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:link-preview-js_project:link-preview-js:*:*:*:*:*:*:*:*
@@ -68652,6 +68656,7 @@ cpe:2.3:a:tencent:wechat:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:wechat_pay:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:weknora:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:wxsync:*:*:*:*:*:*:*:*
+cpe:2.3:a:tencentcloud:octop:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencentmusic:supersonic:*:*:*:*:*:*:*:*
 cpe:2.3:a:tenda:A3002R_V4_Firmware:*:*:*:*:*:*:*:*
 cpe:2.3:a:tenda:ac10v4:*:*:*:*:*:*:*:*
@@ -75523,6 +75528,7 @@ cpe:2.3:a:wondershare:repairit:*:*:*:*:*:*:*:*
 cpe:2.3:a:wondershare:uniconverter:*:*:*:*:*:*:*:*
 cpe:2.3:a:wondershare_pdf_reader:wondershare_pdf_reader:*:*:*:*:*:*:*:*
 cpe:2.3:a:wondertrader:wondertrader:*:*:*:*:*:*:*:*
+cpe:2.3:a:wonderunit:storyboarder:*:*:*:*:*:*:*:*
 cpe:2.3:a:wonderware:intouch:*:*:*:*:*:*:*:*
 cpe:2.3:a:wonderware:suitelink:*:*:*:*:*:*:*:*
 cpe:2.3:a:wonderwhy-er:desktopcommandermcp:*:*:*:*:*:*:*:*
