@@ -2582,6 +2582,7 @@ cpe:2.3:a:alex_linde:alexs_ftp_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:alex_project:alex:*:*:*:*:*:*:*:*
 cpe:2.3:a:alex_rabe:nextgen_gallery:*:*:*:*:*:*:*:*
 cpe:2.3:a:alex_volkov:wp_accessibility_helper:*:*:*:*:*:*:*:*
+cpe:2.3:a:alexander-torosh:yona-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:alexander_clauss:icab:*:*:*:*:*:*:*:*
 cpe:2.3:a:alexander_de_ridder:ink_official:*:*:*:*:*:*:*:*
 cpe:2.3:a:alexander_hass:sections_module:*:*:*:*:*:*:*:*
@@ -61423,6 +61424,7 @@ cpe:2.3:a:schiocco:support_board_-_chat_and_help_desk:*:*:*:*:*:*:*:*
 cpe:2.3:a:schismtracker:schism_tracker:*:*:*:*:*:*:*:*
 cpe:2.3:a:schlix:cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:schlu.net:com_quickfaq:*:*:*:*:*:*:*:*
+cpe:2.3:a:schneehertz:exhentai-manga-manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:schneems:wicked:*:*:*:*:*:*:*:*
 cpe:2.3:a:schneider-electric:accusine_pcsn:*:*:*:*:*:*:*:*
 cpe:2.3:a:schneider-electric:accutech_manager:*:*:*:*:*:*:*:*
@@ -74917,6 +74919,7 @@ cpe:2.3:a:weipdcrm_project:weipdcrm:*:*:*:*:*:*:*:*
 cpe:2.3:a:weiphp:weiphp:*:*:*:*:*:*:*:*
 cpe:2.3:a:weiqingwen:spring-boot-forum:*:*:*:*:*:*:*:*
 cpe:2.3:a:weird_solutions:bootpturbo:*:*:*:*:*:*:*:*
+cpe:2.3:a:weison-tech:yii2-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:weitong:mall:*:*:*:*:*:*:*:*
 cpe:2.3:a:weiye-jing:datax-web:*:*:*:*:*:*:*:*
 cpe:2.3:a:weka:interest_security_scanner:*:*:*:*:*:*:*:*
@@ -78051,6 +78054,7 @@ cpe:2.3:a:youtube_channel_gallery_project:youtube_channel_gallery:*:*:*:*:*:*:*:
 cpe:2.3:a:youtube_embed_project:youtube_embed:*:*:*:*:*:*:*:*
 cpe:2.3:a:youtube_feeder_project:youtube_feeder:*:*:*:*:*:*:*:*
 cpe:2.3:a:youtube_shortcode_project:youtube_shortcode:*:*:*:*:*:*:*:*
+cpe:2.3:a:youzan:zanproxy:*:*:*:*:*:*:*:*
 cpe:2.3:a:yoxel:yoxel:*:*:*:*:*:*:*:*
 cpe:2.3:a:ypninc:jokescript:*:*:*:*:*:*:*:*
 cpe:2.3:a:ypninc:php_realty:*:*:*:*:*:*:*:*
