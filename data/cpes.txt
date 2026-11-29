@@ -14440,6 +14440,7 @@ cpe:2.3:a:computer_software_manufaktur:alibaba:*:*:*:*:*:*:*:*
 cpe:2.3:a:computer_software_manufaktur:csm_proxy:*:*:*:*:*:*:*:*
 cpe:2.3:a:computerlab:maple_computer_wbt_snmp_administrator:*:*:*:*:*:*:*:*
 cpe:2.3:a:computeroil:redakto_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:computeruseagent:autocua:*:*:*:*:*:*:*:*
 cpe:2.3:a:computrols:computrols_building_automation_software:*:*:*:*:*:*:*:*
 cpe:2.3:a:computrols:computrols_building_automation_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:computy:bonus_for_woo:*:*:*:*:*:*:*:*
@@ -18507,6 +18508,7 @@ cpe:2.3:a:drk-odenwaldkreis:testerfassung:*:*:*:*:*:*:*:*
 cpe:2.3:a:dro.pm_project:dro.pm:*:*:*:*:*:*:*:*
 cpe:2.3:a:droboworks:drobo_dashboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:drogon:drogon:*:*:*:*:*:*:*:*
+cpe:2.3:a:droidrun:mobilerun:*:*:*:*:*:*:*:*
 cpe:2.3:a:droidwareuk:explorer\+_file_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:droitthemes:droit_dark_mode:*:*:*:*:*:*:*:*
 cpe:2.3:a:droitthemes:droit_elementor_addons:*:*:*:*:*:*:*:*
