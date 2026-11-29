@@ -5205,6 +5205,7 @@ cpe:2.3:a:armorx:android_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:armorx:lisomail:*:*:*:*:*:*:*:*
 cpe:2.3:a:armorxgt:spamtrap:*:*:*:*:*:*:*:*
 cpe:2.3:a:armpit_spa_\&_girl_games_project:armpit_spa_\&_girl_games:*:*:*:*:*:*:*:*
+cpe:2.3:a:armur-ai:pentest-swarm-ai:*:*:*:*:*:*:*:*
 cpe:2.3:a:armurox:logging_redactor:*:*:*:*:*:*:*:*
 cpe:2.3:a:arnabdotorg:captcha:*:*:*:*:*:*:*:*
 cpe:2.3:a:arne_redlich_\&_ross_walker:iscsitarget:*:*:*:*:*:*:*:*
@@ -41288,6 +41289,7 @@ cpe:2.3:a:mass_contact_project:mass_contact:*:*:*:*:*:*:*:*
 cpe:2.3:a:mass_gaming_tv_project:mass_gaming_tv:*:*:*:*:*:*:*:*
 cpe:2.3:a:masscode:masscode:*:*:*:*:*:*:*:*
 cpe:2.3:a:masselink:com_picasa2gallery:*:*:*:*:*:*:*:*
+cpe:2.3:a:massgen:massgen:*:*:*:*:*:*:*:*
 cpe:2.3:a:massif_project:massif:*:*:*:*:*:*:*:*
 cpe:2.3:a:massimo_chioni:mobile_entertainment_module:*:*:*:*:*:*:*:*
 cpe:2.3:a:massive_entertainment:ground_control_ii_operation_exodus:*:*:*:*:*:*:*:*
@@ -42304,6 +42306,7 @@ cpe:2.3:a:metacubex:mihomo:*:*:*:*:*:*:*:*
 cpe:2.3:a:metadata-extractor_project:metadata-extractor:*:*:*:*:*:*:*:*
 cpe:2.3:a:metadata_anonymisation_toolkit_project:metadata_anonymisation_toolkit:*:*:*:*:*:*:*:*
 cpe:2.3:a:metadataextractor_project:metadataextractor:*:*:*:*:*:*:*:*
+cpe:2.3:a:metadist:synaplan:*:*:*:*:*:*:*:*
 cpe:2.3:a:metadot:metadot_portal_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:metadrop:group_invite:*:*:*:*:*:*:*:*
 cpe:2.3:a:metaforum:metaforum:*:*:*:*:*:*:*:*
@@ -49697,6 +49700,7 @@ cpe:2.3:a:openhab:openhab_web_interface:*:*:*:*:*:*:*:*
 cpe:2.3:a:openhab:openhab_webui:*:*:*:*:*:*:*:*
 cpe:2.3:a:openhacker_project:openhacker:*:*:*:*:*:*:*:*
 cpe:2.3:a:openhands:openhands:*:*:*:*:*:*:*:*
+cpe:2.3:a:openhands:software-agent-sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:openhandsetalliance:android_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:openharmony:openharmony:*:*:*:*:*:*:*:*
 cpe:2.3:a:openhpi:openhpi:*:*:*:*:*:*:*:*
@@ -54764,6 +54768,7 @@ cpe:2.3:a:plesk:plesk:*:*:*:*:*:*:*:*
 cpe:2.3:a:plesk:plesk_server_administrator:*:*:*:*:*:*:*:*
 cpe:2.3:a:plex:media_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:plex:plex_media_server:*:*:*:*:*:*:*:*
+cpe:2.3:a:plexand-ai:plandex:*:*:*:*:*:*:*:*
 cpe:2.3:a:plexcor:plexcor_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:plexripper_project:plexripper:*:*:*:*:*:*:*:*
 cpe:2.3:a:plextrac:plextrac:*:*:*:*:*:*:*:*
@@ -65959,6 +65964,7 @@ cpe:2.3:a:sspwiz:sspwiz_plus:*:*:*:*:*:*:*:*
 cpe:2.3:a:ssreader:ultra_star_reader:*:*:*:*:*:*:*:*
 cpe:2.3:a:ssrf-agent_project:ssrf-agent:*:*:*:*:*:*:*:*
 cpe:2.3:a:ssri_project:ssri:*:*:*:*:*:*:*:*
+cpe:2.3:a:ssssssss-team:magic-api:*:*:*:*:*:*:*:*
 cpe:2.3:a:ssssssss:magic-api:*:*:*:*:*:*:*:*
 cpe:2.3:a:ssssssss:spider-flow:*:*:*:*:*:*:*:*
 cpe:2.3:a:sstreamtv:custompages:*:*:*:*:*:*:*:*
@@ -90037,6 +90043,7 @@ cpe:2.3:h:d-link:dir-615jx10:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-619l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-619l_b1:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-620:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-620s:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-626l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-629-b:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-636l:*:*:*:*:*:*:*:*
