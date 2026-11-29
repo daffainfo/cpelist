@@ -34099,6 +34099,7 @@ cpe:2.3:a:itsourcecode:pool_of_bethesda_online_reservation_system:*:*:*:*:*:*:*:
 cpe:2.3:a:itsourcecode:project_expense_monitoring_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:real_estate_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:sales-and-inventory-system:*:*:*:*:*:*:*:*
+cpe:2.3:a:itsourcecode:sales_and_inventory_management_system_project_in_php:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:sales_and_inventory_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:school_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:simple_online_hotel_reservation_system:*:*:*:*:*:*:*:*
