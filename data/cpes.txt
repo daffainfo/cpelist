@@ -13693,6 +13693,7 @@ cpe:2.3:a:codeastro:simple_online_leave_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:codeastro:simple_pharmacy_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:codeastro:simple_voting_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:codeastro:student_grading_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:codeastro:student_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:codeastro:university_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:codeastrology:add_to_cart_text_changer_and_customize_button\,_add_custom_icon:*:*:*:*:*:*:*:*
 cpe:2.3:a:codeastrology:min_max_control:*:*:*:*:*:*:*:*
@@ -38792,6 +38793,7 @@ cpe:2.3:a:letterit:letterit:*:*:*:*:*:*:*:*
 cpe:2.3:a:letterman:letterman:*:*:*:*:*:*:*:*
 cpe:2.3:a:lettermint:lettermint:*:*:*:*:*:*:*:*
 cpe:2.3:a:lettersanitizer_project:lettersanitizer:*:*:*:*:*:*:*:*
+cpe:2.3:a:lettoz:libnodave:*:*:*:*:*:*:*:*
 cpe:2.3:a:lettre:lettre:*:*:*:*:*:*:*:*
 cpe:2.3:a:leung:e-guest:*:*:*:*:*:*:*:*
 cpe:2.3:a:lev:web\:\:api:*:*:*:*:*:*:*:*
@@ -41579,6 +41581,7 @@ cpe:2.3:a:may_project:may:*:*:*:*:*:*:*:*
 cpe:2.3:a:may_queue_project:may_queue:*:*:*:*:*:*:*:*
 cpe:2.3:a:mayan-edms:mayan_edms:*:*:*:*:*:*:*:*
 cpe:2.3:a:mayanets:e-commerce:*:*:*:*:*:*:*:*
+cpe:2.3:a:mayday-wpf:snow-cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:mayicms:mayicms:*:*:*:*:*:*:*:*
 cpe:2.3:a:maykinmedia:open_forms:*:*:*:*:*:*:*:*
 cpe:2.3:a:maynard_johnson:oprofile:*:*:*:*:*:*:*:*
