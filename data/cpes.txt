@@ -3725,6 +3725,7 @@ cpe:2.3:a:anhui_deshun_intelligent_technology:jieshun_jielink_plus_jsotc2016:*:*
 cpe:2.3:a:anhvnit:woocommerce_openpos:*:*:*:*:*:*:*:*
 cpe:2.3:a:ani2life:wp-reply_notify:*:*:*:*:*:*:*:*
 cpe:2.3:a:anibal_monsalve_salaz:ssmtp:*:*:*:*:*:*:*:*
+cpe:2.3:a:anil-matcha:open-duet:*:*:*:*:*:*:*:*
 cpe:2.3:a:anil-matcha:open-generative-ai:*:*:*:*:*:*:*:*
 cpe:2.3:a:anilankola:add_custom_body_class:*:*:*:*:*:*:*:*
 cpe:2.3:a:animalcenter:light_for_pets:*:*:*:*:*:*:*:*
@@ -15421,6 +15422,7 @@ cpe:2.3:a:csdoom:csdoom:*:*:*:*:*:*:*:*
 cpe:2.3:a:csdoom:csdoom_2005:*:*:*:*:*:*:*:*
 cpe:2.3:a:cse_bookstore_project:cse_bookstore:*:*:*:*:*:*:*:*
 cpe:2.3:a:csharp:cws_collaborative_development_platform:*:*:*:*:*:*:*:*
+cpe:2.3:a:cshum:imagor:*:*:*:*:*:*:*:*
 cpe:2.3:a:csilvers:gperftools:*:*:*:*:*:*:*:*
 cpe:2.3:a:csimplifyit:pushbiz:*:*:*:*:*:*:*:*
 cpe:2.3:a:csiro:multi-protocol_spdz:*:*:*:*:*:*:*:*
@@ -15910,6 +15912,7 @@ cpe:2.3:a:daily_free_app_\@_amazon_project:daily_free_app_\@_amazon:*:*:*:*:*:*:
 cpe:2.3:a:daily_green_project:daily_green:*:*:*:*:*:*:*:*
 cpe:2.3:a:daily_prayer_time_project:daily_prayer_time:*:*:*:*:*:*:*:*
 cpe:2.3:a:daily_tracker_system_project:daily_tracker_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:dailydotdev:daily:*:*:*:*:*:*:*:*
 cpe:2.3:a:dain:snappy:*:*:*:*:*:*:*:*
 cpe:2.3:a:dainst:cilantro:*:*:*:*:*:*:*:*
 cpe:2.3:a:dairy_farm_shop_management_system_project:dairy_farm_shop_management_system:*:*:*:*:*:*:*:*
@@ -26234,6 +26237,7 @@ cpe:2.3:a:goosequill:audienceconnect_remoteeditor:*:*:*:*:*:*:*:*
 cpe:2.3:a:goosequill:audienceconnect_secureeditor:*:*:*:*:*:*:*:*
 cpe:2.3:a:goosequill:remoteeditor:*:*:*:*:*:*:*:*
 cpe:2.3:a:gopacket:gopacket:*:*:*:*:*:*:*:*
+cpe:2.3:a:gopeedlab:gopeed:*:*:*:*:*:*:*:*
 cpe:2.3:a:gopiplus:continuous_announcement_scroller:*:*:*:*:*:*:*:*
 cpe:2.3:a:gopiplus:email_download_link:*:*:*:*:*:*:*:*
 cpe:2.3:a:gopiplus:email_posts_to_subscribers:*:*:*:*:*:*:*:*
@@ -34295,6 +34299,7 @@ cpe:2.3:a:jackmail:jackmail:*:*:*:*:*:*:*:*
 cpe:2.3:a:jackphoenix:googledocs4mw:*:*:*:*:*:*:*:*
 cpe:2.3:a:jackq:xcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:jacksonwhelan:iframe_shortcode:*:*:*:*:*:*:*:*
+cpe:2.3:a:jackwener:opencli:*:*:*:*:*:*:*:*
 cpe:2.3:a:jackzhu:photokit:*:*:*:*:*:*:*:*
 cpe:2.3:a:jacob_hinkle:godsend:*:*:*:*:*:*:*:*
 cpe:2.3:a:jacob_navia:lcc-win32:*:*:*:*:*:*:*:*
@@ -77271,6 +77276,7 @@ cpe:2.3:a:xkbcommon_project:xkbcommon:*:*:*:*:*:*:*:*
 cpe:2.3:a:xkeyboard_config_project:xkeyboard-config:*:*:*:*:*:*:*:*
 cpe:2.3:a:xkiosk:xkiosk_web:*:*:*:*:*:*:*:*
 cpe:2.3:a:xlabz:sketch_w_friends_free_-tablets:*:*:*:*:*:*:*:*
+cpe:2.3:a:xlang-ai:openagents:*:*:*:*:*:*:*:*
 cpe:2.3:a:xlang:open_agents:*:*:*:*:*:*:*:*
 cpe:2.3:a:xlang:openagents:*:*:*:*:*:*:*:*
 cpe:2.3:a:xli:xli:*:*:*:*:*:*:*:*
@@ -78311,6 +78317,7 @@ cpe:2.3:a:zehnet:zz_flashchat:*:*:*:*:*:*:*:*
 cpe:2.3:a:zeit:next.js:*:*:*:*:*:*:*:*
 cpe:2.3:a:zeit:serve:*:*:*:*:*:*:*:*
 cpe:2.3:a:zekewalker:world_of_phaos:*:*:*:*:*:*:*:*
+cpe:2.3:a:zellij-org:zellij:*:*:*:*:*:*:*:*
 cpe:2.3:a:zelnickb:mit_identibot:*:*:*:*:*:*:*:*
 cpe:2.3:a:zemana:antilogger:*:*:*:*:*:*:*:*
 cpe:2.3:a:zemana:antimalware:*:*:*:*:*:*:*:*
