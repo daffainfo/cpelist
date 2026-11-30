@@ -16,6 +16,7 @@ cpe:2.3:a:0717376:cowork_bench:*:*:*:*:*:*:*:*
 cpe:2.3:a:07fly:07fly-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:07fly:07flycms:*:*:*:*:*:*:*:*
 cpe:2.3:a:07fly:customer_relationship_management:*:*:*:*:*:*:*:*
+cpe:2.3:a:0957822:reserve-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:0branch:boron:*:*:*:*:*:*:*:*
 cpe:2.3:a:0kims:snarkjs:*:*:*:*:*:*:*:*
 cpe:2.3:a:0mk_shortener_project:0mk_shortener:*:*:*:*:*:*:*:*
@@ -3811,6 +3812,7 @@ cpe:2.3:a:ansatheus:at_contenator:*:*:*:*:*:*:*:*
 cpe:2.3:a:ansel:ansel:*:*:*:*:*:*:*:*
 cpe:2.3:a:anserv:auction_xl:*:*:*:*:*:*:*:*
 cpe:2.3:a:anserv:php_low_bids:*:*:*:*:*:*:*:*
+cpe:2.3:a:anshikasharma09:blood-bank-management-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:anshul_sharma:category-grid-view-gallery:*:*:*:*:*:*:*:*
 cpe:2.3:a:anshullabs:mobile_address_bar_changer:*:*:*:*:*:*:*:*
 cpe:2.3:a:ansi-html_project:ansi-html:*:*:*:*:*:*:*:*
@@ -8258,6 +8260,7 @@ cpe:2.3:a:bkwld:decoy:*:*:*:*:*:*:*:*
 cpe:2.3:a:bl4:smtp_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:blaauwproducts:remote_kiln_control:*:*:*:*:*:*:*:*
 cpe:2.3:a:blabsoft:bopup_communication_server:*:*:*:*:*:*:*:*
+cpe:2.3:a:black-coffe:easy-php-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:black_cactus:warrior_kings:*:*:*:*:*:*:*:*
 cpe:2.3:a:black_cactus:warrior_kings_battles:*:*:*:*:*:*:*:*
 cpe:2.3:a:black_ice:annotation_software:*:*:*:*:*:*:*:*
@@ -16048,6 +16051,7 @@ cpe:2.3:a:dark_hart_portal:darkportal-unix:*:*:*:*:*:*:*:*
 cpe:2.3:a:dark_mode_project:dark_mode:*:*:*:*:*:*:*:*
 cpe:2.3:a:darkhorse:dark_horse_comics:*:*:*:*:*:*:*:*
 cpe:2.3:a:darkhttpd_project:darkhttpd:*:*:*:*:*:*:*:*
+cpe:2.3:a:darkmatter-999:college-management-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:darkmysite:darkmysite:*:*:*:*:*:*:*:*
 cpe:2.3:a:darko_selesi:estateagent:*:*:*:*:*:*:*:*
 cpe:2.3:a:darkosxrc:wow_entrance_effects_\(wee\!\):*:*:*:*:*:*:*:*
@@ -37009,6 +37013,7 @@ cpe:2.3:a:karotz:api:*:*:*:*:*:*:*:*
 cpe:2.3:a:karrigell:karrigell:*:*:*:*:*:*:*:*
 cpe:2.3:a:karsten_dusterloh:mnenhy:*:*:*:*:*:*:*:*
 cpe:2.3:a:kartatopia:piluscart:*:*:*:*:*:*:*:*
+cpe:2.3:a:karthiknarla:restaurant-management-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:kartli_alisveris_sistemi:kartli_alisveris_sistemi:*:*:*:*:*:*:*:*
 cpe:2.3:a:kartverket:github-workflows:*:*:*:*:*:*:*:*
 cpe:2.3:a:kasda:kw5515:*:*:*:*:*:*:*:*
@@ -59725,6 +59730,7 @@ cpe:2.3:a:romedchim_international_srl:online_rent_property_script:*:*:*:*:*:*:*:
 cpe:2.3:a:rometheme:romethemeform_for_elementor:*:*:*:*:*:*:*:*
 cpe:2.3:a:rometheme:romethemekit_for_elementor:*:*:*:*:*:*:*:*
 cpe:2.3:a:romm.app:romm:*:*:*:*:*:*:*:*
+cpe:2.3:a:romzes13:workordercms:*:*:*:*:*:*:*:*
 cpe:2.3:a:ron_jerome:bibliography:*:*:*:*:*:*:*:*
 cpe:2.3:a:ron_liskey:com_equotes:*:*:*:*:*:*:*:*
 cpe:2.3:a:ronan_dowling:node_hierarchy:*:*:*:*:*:*:*:*
@@ -61719,6 +61725,7 @@ cpe:2.3:a:sciphi-ai:r2r:*:*:*:*:*:*:*:*
 cpe:2.3:a:scipter.ch:gastebuch:*:*:*:*:*:*:*:*
 cpe:2.3:a:scipy:scipy:*:*:*:*:*:*:*:*
 cpe:2.3:a:sciruby:nmatrix:*:*:*:*:*:*:*:*
+cpe:2.3:a:scisharp:botsharp:*:*:*:*:*:*:*:*
 cpe:2.3:a:scitokens:scitokens_cpp_library:*:*:*:*:*:*:*:*
 cpe:2.3:a:scitokens:scitokens_library:*:*:*:*:*:*:*:*
 cpe:2.3:a:scitools:understand:*:*:*:*:*:*:*:*
@@ -83125,6 +83132,7 @@ cpe:2.3:h:beeline:pro_2:*:*:*:*:*:*:*:*
 cpe:2.3:h:beeline:smart_box:*:*:*:*:*:*:*:*
 cpe:2.3:h:beetel:450tc2_router:*:*:*:*:*:*:*:*
 cpe:2.3:h:beetel:777vr1:*:*:*:*:*:*:*:*
+cpe:2.3:h:beetel:777vr1_broadband_router:*:*:*:*:*:*:*:*
 cpe:2.3:h:beldan:eaglesdv:*:*:*:*:*:*:*:*
 cpe:2.3:h:belden:eagle_20_tofino_943_987-501-tx\/tx:*:*:*:*:*:*:*:*
 cpe:2.3:h:belden:eagle_20_tofino_943_987-502_-tx\/mm:*:*:*:*:*:*:*:*
