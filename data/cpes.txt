@@ -34462,6 +34462,7 @@ cpe:2.3:a:jared_meeker:event_horizon:*:*:*:*:*:*:*:*
 cpe:2.3:a:jaredeckersley:mycars:*:*:*:*:*:*:*:*
 cpe:2.3:a:jarle_aase:war_ftpd:*:*:*:*:*:*:*:*
 cpe:2.3:a:jarrodwatts:claude_hud:*:*:*:*:*:*:*:*
+cpe:2.3:a:jarun:buku:*:*:*:*:*:*:*:*
 cpe:2.3:a:jasdf:screensavers:*:*:*:*:*:*:*:*
 cpe:2.3:a:jaseerkinangattil:microsoft_entra_id_sso_login:*:*:*:*:*:*:*:*
 cpe:2.3:a:jasig:phpcas:*:*:*:*:*:*:*:*
@@ -41423,6 +41424,7 @@ cpe:2.3:a:matroska:mkclean:*:*:*:*:*:*:*:*
 cpe:2.3:a:matroska:mkvalidator:*:*:*:*:*:*:*:*
 cpe:2.3:a:matrox:dualhead2go:*:*:*:*:*:*:*:*
 cpe:2.3:a:matsushita_research:mnews:*:*:*:*:*:*:*:*
+cpe:2.3:a:matt1398:claude-devtools:*:*:*:*:*:*:*:*
 cpe:2.3:a:matt_blaze:cfs:*:*:*:*:*:*:*:*
 cpe:2.3:a:matt_blaze:cryptographic_file_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:matt_gibbs:custom_field_suite:*:*:*:*:*:*:*:*
@@ -90139,6 +90141,7 @@ cpe:2.3:h:d-link:dir505_shareport_mobile_companion:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir806a1_fw100cnb11:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dkvm-ip8:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dl-704:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dms-3130:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dnr-202l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dnr-320l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dnr-322l:*:*:*:*:*:*:*:*
@@ -90235,11 +90238,14 @@ cpe:2.3:h:d-link:dwr-932b:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dwr-933:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dwr-m920:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dwr-m921:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dxs-3130:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:e15:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:ebr-2310_ethernet_broadband_router:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:m32:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:m60:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:r15:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:r18:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:r18_a1:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:r32:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:r95:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:tm-g5240:*:*:*:*:*:*:*:*
