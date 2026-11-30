@@ -2139,6 +2139,7 @@ cpe:2.3:a:agermenu:agermenu:*:*:*:*:*:*:*:*
 cpe:2.3:a:agevolt:agevolt:*:*:*:*:*:*:*:*
 cpe:2.3:a:aggsoft:webserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:agh:htmlsearch:*:*:*:*:*:*:*:*
+cpe:2.3:a:aghaeian:papara-payment-gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:agi:license_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:agi:planetary_data_supplement:*:*:*:*:*:*:*:*
 cpe:2.3:a:agi:stk:*:*:*:*:*:*:*:*
@@ -37597,6 +37598,7 @@ cpe:2.3:a:kingsoft:office_2013:*:*:*:*:*:*:*:*
 cpe:2.3:a:kingsoft:personal_firewall_9:*:*:*:*:*:*:*:*
 cpe:2.3:a:kingsoft:spreadsheets_2012:*:*:*:*:*:*:*:*
 cpe:2.3:a:kingsoft:webshield:*:*:*:*:*:*:*:*
+cpe:2.3:a:kingsoft:wps_meeting:*:*:*:*:*:*:*:*
 cpe:2.3:a:kingsoft:wps_office:*:*:*:*:*:*:*:*
 cpe:2.3:a:kingsoft:wps_presentation:*:*:*:*:*:*:*:*
 cpe:2.3:a:kingsoft:writer_2007:*:*:*:*:*:*:*:*
@@ -57772,6 +57774,7 @@ cpe:2.3:a:realmag777:wordpress_meta_data_and_taxonomies_filter:*:*:*:*:*:*:*:*
 cpe:2.3:a:realmatrix:online_subtitles_workshop:*:*:*:*:*:*:*:*
 cpe:2.3:a:realmd_project:realmd:*:*:*:*:*:*:*:*
 cpe:2.3:a:realme:clone_phone:*:*:*:*:*:*:*:*
+cpe:2.3:a:realnaspter:opencart-theteller-payment-gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:realnetworks:gamehouse:*:*:*:*:*:*:*:*
 cpe:2.3:a:realnetworks:helix_dna_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:realnetworks:helix_mobile_server:*:*:*:*:*:*:*:*
@@ -62657,6 +62660,7 @@ cpe:2.3:a:sharkdropship:irivyou:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharktech_project:sharktech:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharky_e-shop:sharky_e-shop:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharman_networks:kazaa:*:*:*:*:*:*:*:*
+cpe:2.3:a:sharp:drfec.sys:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharp:eva_animator:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharp:rouvo_v:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharp:rw-4040:*:*:*:*:*:*:*:*
@@ -62664,6 +62668,7 @@ cpe:2.3:a:sharp:rw-5100:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharp:rw-5100_driver_installer_for_windows_7:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharp:rw-5100_driver_installer_for_windows_8.1:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharp:sharpdesk:*:*:*:*:*:*:*:*
+cpe:2.3:a:sharp:tosrfec.sys:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharp:zaurus:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharp_corporation:energy_management_controller_with_cloud_services:*:*:*:*:*:*:*:*
 cpe:2.3:a:sharp_corporation:energy_management_controller_with_cloud_services_\(jh-rv11\):*:*:*:*:*:*:*:*
@@ -65216,6 +65221,7 @@ cpe:2.3:a:sos:jobscheduler:*:*:*:*:*:*:*:*
 cpe:2.3:a:sos_project:sos:*:*:*:*:*:*:*:*
 cpe:2.3:a:sos_recette_project:sos_recette:*:*:*:*:*:*:*:*
 cpe:2.3:a:soscoin_project:soscoin:*:*:*:*:*:*:*:*
+cpe:2.3:a:sosedoff:pgweb:*:*:*:*:*:*:*:*
 cpe:2.3:a:sosidee:dynamic_qr_code_generator:*:*:*:*:*:*:*:*
 cpe:2.3:a:sosocome:family_location:*:*:*:*:*:*:*:*
 cpe:2.3:a:sosreport_project:sosreport:*:*:*:*:*:*:*:*
@@ -65397,6 +65403,7 @@ cpe:2.3:a:sourcecodester:profile_registration_without_reload_refresh:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:qr_code_attendance_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:qr_code_bookmark_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:queue_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:real_estate_property_listing_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:record_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:resort_reservation_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:restaurant_management_system:*:*:*:*:*:*:*:*
@@ -68090,6 +68097,7 @@ cpe:2.3:a:tanium:tanium:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:tanos:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:threat_response:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:trends:*:*:*:*:*:*:*:*
+cpe:2.3:a:tanium:zone_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanklogger:tanklogger:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanne:tanne:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanng:giga_messenger:*:*:*:*:*:*:*:*
