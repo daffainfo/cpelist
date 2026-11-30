@@ -27831,6 +27831,7 @@ cpe:2.3:a:hima:x-opc_da:*:*:*:*:*:*:*:*
 cpe:2.3:a:hima:x-ots:*:*:*:*:*:*:*:*
 cpe:2.3:a:himalaya_saxena:highcompress_image_compressor:*:*:*:*:*:*:*:*
 cpe:2.3:a:himalayasaxena:highcompress_image_compressor:*:*:*:*:*:*:*:*
+cpe:2.3:a:himalsimkhada:webui:*:*:*:*:*:*:*:*
 cpe:2.3:a:himanshuparashar:google_site_verification_plugin_using_meta_tag:*:*:*:*:*:*:*:*
 cpe:2.3:a:himmelblau-idm:himmelblau:*:*:*:*:*:*:*:*
 cpe:2.3:a:himpfen_consulting:php_simplenews:*:*:*:*:*:*:*:*
@@ -64073,6 +64074,7 @@ cpe:2.3:a:skalinks:skalinks:*:*:*:*:*:*:*:*
 cpe:2.3:a:skate_board:skate_board:*:*:*:*:*:*:*:*
 cpe:2.3:a:skaut-bazar_project:skaut-bazar:*:*:*:*:*:*:*:*
 cpe:2.3:a:skbuff:iputils:*:*:*:*:*:*:*:*
+cpe:2.3:a:skeeks:cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:skeemas_project:skeemas:*:*:*:*:*:*:*:*
 cpe:2.3:a:skeepers:verified_reviews_\(avis_verifies\):*:*:*:*:*:*:*:*
 cpe:2.3:a:skeleton_theme_project:skeleton_theme:*:*:*:*:*:*:*:*
@@ -65273,6 +65275,7 @@ cpe:2.3:a:sourcecodester:best_student_result_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:block_inserter_for_dynamic_content:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:blog_site:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:car_driving_school_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:cet-tally_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:cet_automated_grading_system_with_ai_predictive_analytics:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:class_and_exam_timetabling_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:clinic_queuing_system:*:*:*:*:*:*:*:*
@@ -68052,6 +68055,7 @@ cpe:2.3:a:tanium:client:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:cloud_workloads:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:comply:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:connect:*:*:*:*:*:*:*:*
+cpe:2.3:a:tanium:core_content_-_mssql:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:deploy:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:discover:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:end-user-cx:*:*:*:*:*:*:*:*
@@ -81319,12 +81323,16 @@ cpe:2.3:h:arubanetworks:aruba_2530:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_2530ya:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_2530yb:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_2540:*:*:*:*:*:*:*:*
+cpe:2.3:h:arubanetworks:aruba_2615:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_2620:*:*:*:*:*:*:*:*
+cpe:2.3:h:arubanetworks:aruba_2915:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_2920:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_2930f:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_2930m:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_3800:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_3810m:*:*:*:*:*:*:*:*
+cpe:2.3:h:arubanetworks:aruba_5400_zl:*:*:*:*:*:*:*:*
+cpe:2.3:h:arubanetworks:aruba_5400r_zl2:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_5406r_zl2:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_5412r_zl2:*:*:*:*:*:*:*:*
 cpe:2.3:h:arubanetworks:aruba_mobility__controller:*:*:*:*:*:*:*:*
