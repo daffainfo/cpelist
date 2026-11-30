@@ -51307,6 +51307,7 @@ cpe:2.3:a:oracle:siebel_marketing:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:siebel_mobile:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:siebel_mobile_applications:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:siebel_option_pack_ie_activex_control:*:*:*:*:*:*:*:*
+cpe:2.3:a:oracle:siebel_self_service:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:siebel_suite:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:siebel_ui_framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:siebel_user_interface_framework:*:*:*:*:*:*:*:*
@@ -78081,6 +78082,7 @@ cpe:2.3:a:yourownbux:yourownbux:*:*:*:*:*:*:*:*
 cpe:2.3:a:yourownprogrammer:yop_poll:*:*:*:*:*:*:*:*
 cpe:2.3:a:yourplace:yourplace:*:*:*:*:*:*:*:*
 cpe:2.3:a:yourtango:your_tango:*:*:*:*:*:*:*:*
+cpe:2.3:a:youseries:ureport:*:*:*:*:*:*:*:*
 cpe:2.3:a:youtag:two-factor_authentication:*:*:*:*:*:*:*:*
 cpe:2.3:a:youtransfer:youtransfer:*:*:*:*:*:*:*:*
 cpe:2.3:a:youtube-dlc_project:youtube-dlc:*:*:*:*:*:*:*:*
