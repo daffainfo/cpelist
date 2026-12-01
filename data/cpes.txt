@@ -7182,6 +7182,7 @@ cpe:2.3:a:baijunyao:bjyadmin:*:*:*:*:*:*:*:*
 cpe:2.3:a:baijunyao:thinkphp-bjyadmin:*:*:*:*:*:*:*:*
 cpe:2.3:a:bainternet:shortcodes_ui:*:*:*:*:*:*:*:*
 cpe:2.3:a:baison:channel_middleware_product:*:*:*:*:*:*:*:*
+cpe:2.3:a:baison:e3_omni-channel_retail_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:bajie:java_http_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:bajorat-media:pb_oembed_html5_audio:*:*:*:*:*:*:*:*
 cpe:2.3:a:bajorat-media:pb_seo_friendly_images:*:*:*:*:*:*:*:*
@@ -20520,6 +20521,7 @@ cpe:2.3:a:enghouse:qumu:*:*:*:*:*:*:*:*
 cpe:2.3:a:enghouse:web_chat:*:*:*:*:*:*:*:*
 cpe:2.3:a:enghouseinteractive:ivr_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:enghousenetworks:lighthouse_sms:*:*:*:*:*:*:*:*
+cpe:2.3:a:engigu:baihu-panel:*:*:*:*:*:*:*:*
 cpe:2.3:a:engindemirbilek:northstarc2:*:*:*:*:*:*:*:*
 cpe:2.3:a:engineercms_project:engineercms:*:*:*:*:*:*:*:*
 cpe:2.3:a:engineers_online_portal_project:engineers_online_portal:*:*:*:*:*:*:*:*
@@ -35754,6 +35756,7 @@ cpe:2.3:a:jobcareer_project:jobcareer:*:*:*:*:*:*:*:*
 cpe:2.3:a:jobconfighistory_project:jobconfighistory:*:*:*:*:*:*:*:*
 cpe:2.3:a:jobe_project:jobe:*:*:*:*:*:*:*:*
 cpe:2.3:a:jobhut.spranger:jobhut:*:*:*:*:*:*:*:*
+cpe:2.3:a:jobic10:student-management-using-django:*:*:*:*:*:*:*:*
 cpe:2.3:a:joblib_project:joblib:*:*:*:*:*:*:*:*
 cpe:2.3:a:jobline:jobline:*:*:*:*:*:*:*:*
 cpe:2.3:a:jobranco_project:jobranco:*:*:*:*:*:*:*:*
@@ -41137,6 +41140,7 @@ cpe:2.3:a:marcorulicke:coru_lfmember:*:*:*:*:*:*:*:*
 cpe:2.3:a:marcos_luiz_onisto:lib_cgi:*:*:*:*:*:*:*:*
 cpe:2.3:a:marcoscamara01:ecommerce-template:*:*:*:*:*:*:*:*
 cpe:2.3:a:marcosteinbrecher:wp_browserupdate:*:*:*:*:*:*:*:*
+cpe:2.3:a:marcpope:borgbackupserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:marcus_krause:t3sec_saltedpw:*:*:*:*:*:*:*:*
 cpe:2.3:a:marcus_s._xenakis:directory.php:*:*:*:*:*:*:*:*
 cpe:2.3:a:marcus_s._xenakis:unix_manual:*:*:*:*:*:*:*:*
@@ -41869,6 +41873,7 @@ cpe:2.3:a:mcmurtrey_whitaker_and_associates:cart32:*:*:*:*:*:*:*:*
 cpe:2.3:a:mcnews:mcnews:*:*:*:*:*:*:*:*
 cpe:2.3:a:mcollina:mcp-ripgrep:*:*:*:*:*:*:*:*
 cpe:2.3:a:mcp-atlassian:mcp_atlassian:*:*:*:*:*:*:*:*
+cpe:2.3:a:mcp-use:mcp-use:*:*:*:*:*:*:*:*
 cpe:2.3:a:mcp_mapping_viewer_project:mcp_mapping_viewer:*:*:*:*:*:*:*:*
 cpe:2.3:a:mcp_server_for_data_exploration_project:mcp_server_for_data_exploration:*:*:*:*:*:*:*:*
 cpe:2.3:a:mcphubx:mcphub:*:*:*:*:*:*:*:*
@@ -53137,6 +53142,7 @@ cpe:2.3:a:phantomjs-cheniu_project:phantomjs-cheniu:*:*:*:*:*:*:*:*
 cpe:2.3:a:phantomjs-seo_project:phantomjs-seo:*:*:*:*:*:*:*:*
 cpe:2.3:a:phantomjs:phantomjs:*:*:*:*:*:*:*:*
 cpe:2.3:a:phaos:phaos:*:*:*:*:*:*:*:*
+cpe:2.3:a:pharmacy:pos_pharmacy_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:pharmacy\/medical_store_point_of_sale_system_project:pharmacy\/medical_store_point_of_sale_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:pharmacy_management_project:pharmacy_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:pharmacy_management_system_project:pharmacy_management_system:*:*:*:*:*:*:*:*
