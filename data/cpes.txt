@@ -4570,6 +4570,7 @@ cpe:2.3:a:apngdis_project:apngdis:*:*:*:*:*:*:*:*
 cpe:2.3:a:apnotic:password_pusher:*:*:*:*:*:*:*:*
 cpe:2.3:a:apnotic_llc:passwordpusher:*:*:*:*:*:*:*:*
 cpe:2.3:a:apnswift_project:apnswift:*:*:*:*:*:*:*:*
+cpe:2.3:a:apodexai:frontieragent:*:*:*:*:*:*:*:*
 cpe:2.3:a:apointzilla:appointment_calendar:*:*:*:*:*:*:*:*
 cpe:2.3:a:apollo13:rife_elementor_extensions_\&_templates:*:*:*:*:*:*:*:*
 cpe:2.3:a:apollo13themes:apollo13_framework_extensions:*:*:*:*:*:*:*:*
@@ -71344,6 +71345,7 @@ cpe:2.3:a:twibright:links:*:*:*:*:*:*:*:*
 cpe:2.3:a:twibright_labs:links:*:*:*:*:*:*:*:*
 cpe:2.3:a:twiddit_project:twiddit:*:*:*:*:*:*:*:*
 cpe:2.3:a:twig_development_team:twig:*:*:*:*:*:*:*:*
+cpe:2.3:a:twigpine:zero:*:*:*:*:*:*:*:*
 cpe:2.3:a:twiki:imagegalleryplugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:twiki:twiki:*:*:*:*:*:*:*:*
 cpe:2.3:a:twilight_utilities:twilight_utilities_web_server:*:*:*:*:*:*:*:*
