@@ -37620,6 +37620,7 @@ cpe:2.3:a:kingsoftstore:kingsoft_wps_office:*:*:*:*:*:*:*:*
 cpe:2.3:a:kingsoftstore:wps_office_free:*:*:*:*:*:*:*:*
 cpe:2.3:a:kingstemple:the_king\'s_temple_church_website:*:*:*:*:*:*:*:*
 cpe:2.3:a:kingston:fury_ctrl_rgb_control_software:*:*:*:*:*:*:*:*
+cpe:2.3:a:kinkando:dormitory-management-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:kino-kafkaesque:ssh-mcp-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:kinsey:infor-lawson:*:*:*:*:*:*:*:*
 cpe:2.3:a:kinson_chan_charray:cms:*:*:*:*:*:*:*:*
