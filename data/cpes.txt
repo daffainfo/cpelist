@@ -3936,6 +3936,7 @@ cpe:2.3:a:anujkumar:hospital_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:anujkumar:maid_hiring_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:anujkumar:online_nurse_hiring_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:anuko:time_tracker:*:*:*:*:*:*:*:*
+cpe:2.3:a:anurag-cod4fun:voting-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:anuragdeshmukh:cpt_shortcode_generator:*:*:*:*:*:*:*:*
 cpe:2.3:a:anusthanokarehasya:baglamukhi:*:*:*:*:*:*:*:*
 cpe:2.3:a:anuvaad-corpus_project:anuvaad-corpus:*:*:*:*:*:*:*:*
@@ -47395,6 +47396,7 @@ cpe:2.3:a:ngsec:stackdefender:*:*:*:*:*:*:*:*
 cpe:2.3:a:ngsurvey:ngsurvey:*:*:*:*:*:*:*:*
 cpe:2.3:a:ngtcp2:ngtcp2:*:*:*:*:*:*:*:*
 cpe:2.3:a:ngtoken_project:ngtoken:*:*:*:*:*:*:*:*
+cpe:2.3:a:ngzxing:intellectkindergarten_managamenet_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:nhairs:python_json_logger:*:*:*:*:*:*:*:*
 cpe:2.3:a:nheko-reborn:nheko:*:*:*:*:*:*:*:*
 cpe:2.3:a:nhi:health_insurance_web_service_component:*:*:*:*:*:*:*:*
