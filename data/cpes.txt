@@ -16660,6 +16660,7 @@ cpe:2.3:a:deepnetsecurity:dualshield:*:*:*:*:*:*:*:*
 cpe:2.3:a:deeppavlov:deeppavlov:*:*:*:*:*:*:*:*
 cpe:2.3:a:deepref_project:deepref:*:*:*:*:*:*:*:*
 cpe:2.3:a:deeproot_linux:deepofix:*:*:*:*:*:*:*:*
+cpe:2.3:a:deepseek-ai:deepgemm:*:*:*:*:*:*:*:*
 cpe:2.3:a:deepseek-ai:deepseek-harness:*:*:*:*:*:*:*:*
 cpe:2.3:a:deepseek:deepseek-harness:*:*:*:*:*:*:*:*
 cpe:2.3:a:deepseek:deepseek-r1:*:*:*:*:*:*:*:*
@@ -51718,6 +51719,7 @@ cpe:2.3:a:osehra:vista:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:gdal:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:geonetwork:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*
+cpe:2.3:a:osgeo:geotools:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:libgeotiff:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:mapserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:osgeo:owslib:*:*:*:*:*:*:*:*
@@ -65443,6 +65445,7 @@ cpe:2.3:a:sourcecodester:simple_traffic_offense_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:smart_attendance_system_with_qr_code_scanner:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:stock_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:student_grades_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:student_grading_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:student_project_allocation_and_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:student_record_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:student_result_management_system:*:*:*:*:*:*:*:*
