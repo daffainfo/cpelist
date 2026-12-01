@@ -5682,6 +5682,7 @@ cpe:2.3:a:asus:download_master:*:*:*:*:*:*:*:*
 cpe:2.3:a:asus:expertwifi:*:*:*:*:*:*:*:*
 cpe:2.3:a:asus:fan_xpert:*:*:*:*:*:*:*:*
 cpe:2.3:a:asus:gpu_tweak_ii:*:*:*:*:*:*:*:*
+cpe:2.3:a:asus:gpu_tweak_iii:*:*:*:*:*:*:*:*
 cpe:2.3:a:asus:gputweak_ii:*:*:*:*:*:*:*:*
 cpe:2.3:a:asus:hivivo:*:*:*:*:*:*:*:*
 cpe:2.3:a:asus:ipswcom_activex_component:*:*:*:*:*:*:*:*
