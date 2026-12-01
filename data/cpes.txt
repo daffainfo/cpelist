@@ -24,6 +24,7 @@ cpe:2.3:a:0verkill:0verkill:*:*:*:*:*:*:*:*
 cpe:2.3:a:0x2e:fusion:*:*:*:*:*:*:*:*
 cpe:2.3:a:0x4m4:hexstrike_ai:*:*:*:*:*:*:*:*
 cpe:2.3:a:0xacab:mat2:*:*:*:*:*:*:*:*
+cpe:2.3:a:0xerr0r:blocky:*:*:*:*:*:*:*:*
 cpe:2.3:a:0xshariq:github-mcp-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:1-script:1-book:*:*:*:*:*:*:*:*
 cpe:2.3:a:1-script:1-search:*:*:*:*:*:*:*:*
@@ -16329,6 +16330,7 @@ cpe:2.3:a:davidsneal:simple_share_buttons_adder:*:*:*:*:*:*:*:*
 cpe:2.3:a:davidstutz:bootstrap_multiselect:*:*:*:*:*:*:*:*
 cpe:2.3:a:davidsword:mobile_call_now_\&_map_buttons:*:*:*:*:*:*:*:*
 cpe:2.3:a:davidvongries:ultimate_dashboard:*:*:*:*:*:*:*:*
+cpe:2.3:a:davila7:claude-code-templates:*:*:*:*:*:*:*:*
 cpe:2.3:a:davin_mccall:dlogin:*:*:*:*:*:*:*:*
 cpe:2.3:a:davinci_project:davinci:*:*:*:*:*:*:*:*
 cpe:2.3:a:davistribe:google_doc_embedder:*:*:*:*:*:*:*:*
@@ -24270,6 +24272,7 @@ cpe:2.3:a:fylet:fylet_secure_large_file_sender:*:*:*:*:*:*:*:*
 cpe:2.3:a:fyrewurks:polka_dots:*:*:*:*:*:*:*:*
 cpe:2.3:a:fyrewurks:tiki_time:*:*:*:*:*:*:*:*
 cpe:2.3:a:g-fast:gfast:*:*:*:*:*:*:*:*
+cpe:2.3:a:g-mr:smartcall:*:*:*:*:*:*:*:*
 cpe:2.3:a:g-neric:php_generic_library_and_framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:g-sky:vehicle_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:g.rodola:pyftpdlib:*:*:*:*:*:*:*:*
@@ -38086,6 +38089,7 @@ cpe:2.3:a:kumaf:pyhtml2pdf:*:*:*:*:*:*:*:*
 cpe:2.3:a:kumahq:kuma:*:*:*:*:*:*:*:*
 cpe:2.3:a:kumbiaphp:kumbiaphp:*:*:*:*:*:*:*:*
 cpe:2.3:a:kumilabs:swift_file_transfer:*:*:*:*:*:*:*:*
+cpe:2.3:a:kunagent:kun:*:*:*:*:*:*:*:*
 cpe:2.3:a:kunai-project:kunai:*:*:*:*:*:*:*:*
 cpe:2.3:a:kunalnagar:custom_404_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:kunani:kunani_odbc_ftp_server:*:*:*:*:*:*:*:*
@@ -42297,6 +42301,7 @@ cpe:2.3:a:mermaid_project:mermaid:*:*:*:*:*:*:*:*
 cpe:2.3:a:mermaidjs:zenuml-core:*:*:*:*:*:*:*:*
 cpe:2.3:a:merseene:sci-mathematics-gimps:*:*:*:*:*:*:*:*
 cpe:2.3:a:mersenne:prime95:*:*:*:*:*:*:*:*
+cpe:2.3:a:mervinpraison:praisonai:*:*:*:*:*:*:*:*
 cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*
 cpe:2.3:a:mesa:mesadev\/rest:*:*:*:*:*:*:*:*
 cpe:2.3:a:mesa:mesadev\/saguaro:*:*:*:*:*:*:*:*
@@ -52949,6 +52954,7 @@ cpe:2.3:a:perforce:puppet_bolt:*:*:*:*:*:*:*:*
 cpe:2.3:a:performance_indicator_system_project:performance_indicator_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:perfree:go-fastdfs-web:*:*:*:*:*:*:*:*
 cpe:2.3:a:perfree:perfreeblog:*:*:*:*:*:*:*:*
+cpe:2.3:a:perfreeblog:perfreeblog:*:*:*:*:*:*:*:*
 cpe:2.3:a:perfsonar:monitoring_and_debugging_dashboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:perfsonar:perfsonar:*:*:*:*:*:*:*:*
 cpe:2.3:a:perials:simple_social_share:*:*:*:*:*:*:*:*
