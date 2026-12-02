@@ -51088,8 +51088,7 @@ cpe:2.3:a:oracle:peoplesoft_enterprise_fin_contracts:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_engineering_argentina:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_esettlements:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_expenses:*:*:*:*:*:*:*:*
-cpe:2.3:a:oracle:peoplesoft_enterprise_fin_general_ledger_argentina:*:*:*:*:*:*:*:*
-cpe:2.3:a:oracle:peoplesoft_enterprise_fin_general_ledger_brazil:*:*:*:*:*:*:*:*
+cpe:2.3:a:oracle:peoplesoft_enterprise_fin_general_ledger:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_grants:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_install:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_it_asset_management:*:*:*:*:*:*:*:*
