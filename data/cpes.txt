@@ -68075,9 +68075,11 @@ cpe:2.3:a:tanium:client:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:cloud_workloads:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:comply:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:connect:*:*:*:*:*:*:*:*
+cpe:2.3:a:tanium:core_content:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:core_content_-_mssql:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:deploy:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:discover:*:*:*:*:*:*:*:*
+cpe:2.3:a:tanium:emerging_issues_content:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:end-user-cx:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:end-user_notifications:*:*:*:*:*:*:*:*
 cpe:2.3:a:tanium:end_user_notifications:*:*:*:*:*:*:*:*
