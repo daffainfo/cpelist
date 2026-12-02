@@ -22400,6 +22400,7 @@ cpe:2.3:a:fb-creations:simple_catalogue:*:*:*:*:*:*:*:*
 cpe:2.3:a:fb_gorilla_project:fb_gorilla:*:*:*:*:*:*:*:*
 cpe:2.3:a:fbi:fbi:*:*:*:*:*:*:*:*
 cpe:2.3:a:fbida:fbida:*:*:*:*:*:*:*:*
+cpe:2.3:a:fbp:fulfillment_by_people:*:*:*:*:*:*:*:*
 cpe:2.3:a:fbpromotions_project:fbpromotions:*:*:*:*:*:*:*:*
 cpe:2.3:a:fca:uconnect:*:*:*:*:*:*:*:*
 cpe:2.3:a:fcba_zzm:smart_park_management_system:*:*:*:*:*:*:*:*
@@ -49060,7 +49061,6 @@ cpe:2.3:a:ombu:the_sorter:*:*:*:*:*:*:*:*
 cpe:2.3:a:omec-project:amf:*:*:*:*:*:*:*:*
 cpe:2.3:a:omega-rpg:omega-rpg:*:*:*:*:*:*:*:*
 cpe:2.3:a:omega_solution:coinex_crypto:*:*:*:*:*:*:*:*
-cpe:2.3:a:omega_solution:fbp_fulfillment_by_people:*:*:*:*:*:*:*:*
 cpe:2.3:a:omega_solution:hrm_os:*:*:*:*:*:*:*:*
 cpe:2.3:a:omega_solution:restro_pos:*:*:*:*:*:*:*:*
 cpe:2.3:a:omegaboard_project:omegaboard:*:*:*:*:*:*:*:*
