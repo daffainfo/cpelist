@@ -22396,6 +22396,7 @@ cpe:2.3:a:faxtalk:faxtalk_communicator:*:*:*:*:*:*:*:*
 cpe:2.3:a:faye-websocket_project:faye-websocket:*:*:*:*:*:*:*:*
 cpe:2.3:a:faye:websocket-driver:*:*:*:*:*:*:*:*
 cpe:2.3:a:faye_project:faye:*:*:*:*:*:*:*:*
+cpe:2.3:a:faysalridoy:orphanage-management-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:faz:faz.net:*:*:*:*:*:*:*:*
 cpe:2.3:a:fazecast:jserialcomm:*:*:*:*:*:*:*:*
 cpe:2.3:a:fb-creations:simple_catalogue:*:*:*:*:*:*:*:*
@@ -31226,6 +31227,7 @@ cpe:2.3:a:ibm:urbancode_build:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:urbancode_deploy:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:urbancode_velocity:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:verify_directory:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:verify_directory_integrator:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:verify_gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:verify_identity_access:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:verify_identity_access_container:*:*:*:*:*:*:*:*
@@ -62744,6 +62746,8 @@ cpe:2.3:a:shenzen:guoxin_synthesis_image_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhen_aitemi:m300_wi-fi_repeater:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhen_gongji_technology:xbrother_dynamic_environment_monitoring_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhen_hcc_technology:mpos_m6_plus:*:*:*:*:*:*:*:*
+cpe:2.3:a:shenzhen_hugsun_technology:hs86pro14:*:*:*:*:*:*:*:*
+cpe:2.3:a:shenzhen_hugsun_technology:ott_ota_management_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhen_huizhi_software_development:enterprise_resource_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhen_interconnection_harbor_network_technology:ofweek_online_exhibition:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhen_project:jf6000_cloud_media_collaboration_processing_platform_firmware:*:*:*:*:*:*:*:*
