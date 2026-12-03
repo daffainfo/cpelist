@@ -31410,6 +31410,7 @@ cpe:2.3:a:iceni:argus:*:*:*:*:*:*:*:*
 cpe:2.3:a:iceni:infix:*:*:*:*:*:*:*:*
 cpe:2.3:a:iceows:iceows:*:*:*:*:*:*:*:*
 cpe:2.3:a:icepay:rest_api:*:*:*:*:*:*:*:*
+cpe:2.3:a:icereed:paperless-gpt:*:*:*:*:*:*:*:*
 cpe:2.3:a:icewalkers:sipp:*:*:*:*:*:*:*:*
 cpe:2.3:a:icewarp:deep_castle_g2:*:*:*:*:*:*:*:*
 cpe:2.3:a:icewarp:email_server:*:*:*:*:*:*:*:*
@@ -41236,6 +41237,7 @@ cpe:2.3:a:marketingrapel:mkrapel_regiones_y_ciudades_de_chile_para_wc:*:*:*:*:*:
 cpe:2.3:a:marketo:sales_insight:*:*:*:*:*:*:*:*
 cpe:2.3:a:marketo_ma_project:marketo_ma:*:*:*:*:*:*:*:*
 cpe:2.3:a:marketplace_script_project:marketplace_script:*:*:*:*:*:*:*:*
+cpe:2.3:a:marketplacekit:marketplacekit:*:*:*:*:*:*:*:*
 cpe:2.3:a:marketpress:backwpup_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:markjaquith:subscribe_to_comments:*:*:*:*:*:*:*:*
 cpe:2.3:a:marklogic:marklogic:*:*:*:*:*:*:*:*
@@ -43149,6 +43151,7 @@ cpe:2.3:a:microsoft:frontpage_express:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:frontpage_server_extensions:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:fslogix:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:ftp_service:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:game_development_kit:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:gdi\+:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:git_credential_manager_core:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:github_copilot:*:*:*:*:*:*:*:*
@@ -46001,6 +46004,7 @@ cpe:2.3:a:nancy_wichmann:taxonomy_list:*:*:*:*:*:*:*:*
 cpe:2.3:a:nancyfx:nancy:*:*:*:*:*:*:*:*
 cpe:2.3:a:nanjing_xingyuantu_technology:sparkshop:*:*:*:*:*:*:*:*
 cpe:2.3:a:nano_arena_project:nano_arena:*:*:*:*:*:*:*:*
+cpe:2.3:a:nano_security:nano_antivirus:*:*:*:*:*:*:*:*
 cpe:2.3:a:nanoblogger:nanoblogger:*:*:*:*:*:*:*:*
 cpe:2.3:a:nanobot:nanobot:*:*:*:*:*:*:*:*
 cpe:2.3:a:nanoco:nanoclaw:*:*:*:*:*:*:*:*
@@ -46816,6 +46820,7 @@ cpe:2.3:a:netdirect:shopengine:*:*:*:*:*:*:*:*
 cpe:2.3:a:netdisco:netdisco:*:*:*:*:*:*:*:*
 cpe:2.3:a:netdvr:neye3c:*:*:*:*:*:*:*:*
 cpe:2.3:a:netease-youdao:lobsterai:*:*:*:*:*:*:*:*
+cpe:2.3:a:netease:acfilter64:*:*:*:*:*:*:*:*
 cpe:2.3:a:netease:cloudmusic:*:*:*:*:*:*:*:*
 cpe:2.3:a:netease:neacsafe64:*:*:*:*:*:*:*:*
 cpe:2.3:a:netease:netease_cloudalbum:*:*:*:*:*:*:*:*
@@ -51900,6 +51905,7 @@ cpe:2.3:a:outfront:spooky_login:*:*:*:*:*:*:*:*
 cpe:2.3:a:outgun:outgun:*:*:*:*:*:*:*:*
 cpe:2.3:a:outray:outray:*:*:*:*:*:*:*:*
 cpe:2.3:a:outreach_project_tool:opt_max:*:*:*:*:*:*:*:*
+cpe:2.3:a:outroll:vesta_control_panel:*:*:*:*:*:*:*:*
 cpe:2.3:a:outself:asgard_security_scanner:*:*:*:*:*:*:*:*
 cpe:2.3:a:outshine:phportfolio:*:*:*:*:*:*:*:*
 cpe:2.3:a:outsidesource:osd_subscribe:*:*:*:*:*:*:*:*
@@ -67034,6 +67040,7 @@ cpe:2.3:a:surpass_project:surpass:*:*:*:*:*:*:*:*
 cpe:2.3:a:surrealdb:surrealdb:*:*:*:*:*:*:*:*
 cpe:2.3:a:survey.com:survey.com_mobile:*:*:*:*:*:*:*:*
 cpe:2.3:a:survey_application_system_project:survey_application_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:survey_project:survey_project:*:*:*:*:*:*:*:*
 cpe:2.3:a:surveyjs:survey_creator:*:*:*:*:*:*:*:*
 cpe:2.3:a:surveyking:surveyking:*:*:*:*:*:*:*:*
 cpe:2.3:a:surveyking_project:surveyking:*:*:*:*:*:*:*:*
@@ -73053,6 +73060,7 @@ cpe:2.3:a:veyon:veyon:*:*:*:*:*:*:*:*
 cpe:2.3:a:vfairs:vfairs:*:*:*:*:*:*:*:*
 cpe:2.3:a:vfbpro:restrict_categories:*:*:*:*:*:*:*:*
 cpe:2.3:a:vfbpro:visual_form_builder:*:*:*:*:*:*:*:*
+cpe:2.3:a:vfixtechnology:bagisto-stripe:*:*:*:*:*:*:*:*
 cpe:2.3:a:vfront:vfront:*:*:*:*:*:*:*:*
 cpe:2.3:a:vfsjfilechooser2_project:vfsjfilechooser2:*:*:*:*:*:*:*:*
 cpe:2.3:a:vgallite:vgallite:*:*:*:*:*:*:*:*
