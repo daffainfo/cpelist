@@ -20478,6 +20478,7 @@ cpe:2.3:a:encode:uvicorn:*:*:*:*:*:*:*:*
 cpe:2.3:a:encryptedtoken_project:encryptedtoken:*:*:*:*:*:*:*:*
 cpe:2.3:a:encsecurity:datavault:*:*:*:*:*:*:*:*
 cpe:2.3:a:endalia:selection_portal:*:*:*:*:*:*:*:*
+cpe:2.3:a:endbug:add-and-commit:*:*:*:*:*:*:*:*
 cpe:2.3:a:endeavorsystems:openfisma:*:*:*:*:*:*:*:*
 cpe:2.3:a:enderfga:claw-orchestrator:*:*:*:*:*:*:*:*
 cpe:2.3:a:enderunix:isoqlog:*:*:*:*:*:*:*:*
@@ -50923,8 +50924,10 @@ cpe:2.3:a:oracle:jd_edwards_enterpriseone_ep:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_general_ledger:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_global_order_promising:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_hcm_foundation:*:*:*:*:*:*:*:*
+cpe:2.3:a:oracle:jd_edwards_enterpriseone_homebuilder:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_human_resources_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_job_cost:*:*:*:*:*:*:*:*
+cpe:2.3:a:oracle:jd_edwards_enterpriseone_localizations:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_orchestrator:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_procurement_and_subcontract_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_requirements_planning:*:*:*:*:*:*:*:*
@@ -51086,6 +51089,7 @@ cpe:2.3:a:oracle:peoplesoft_enterprise_fin_common_objects:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_common_objects_brazil:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_contracts:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_engineering_argentina:*:*:*:*:*:*:*:*
+cpe:2.3:a:oracle:peoplesoft_enterprise_fin_engineering_brazil:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_esettlements:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_expenses:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:peoplesoft_enterprise_fin_general_ledger:*:*:*:*:*:*:*:*
@@ -68283,6 +68287,7 @@ cpe:2.3:a:tcl:30Z_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:a:tcl:browser_tv_web_-_browsehere:*:*:*:*:*:*:*:*
 cpe:2.3:a:tcl:tcl:*:*:*:*:*:*:*:*
 cpe:2.3:a:tcl:tcl\/tk:*:*:*:*:*:*:*:*
+cpe:2.3:a:tcl:uniontv:*:*:*:*:*:*:*:*
 cpe:2.3:a:tcl_tk:tcl_tk:*:*:*:*:*:*:*:*
 cpe:2.3:a:tcl_tk:tk_toolkit:*:*:*:*:*:*:*:*
 cpe:2.3:a:tclap_project:tclap:*:*:*:*:*:*:*:*
