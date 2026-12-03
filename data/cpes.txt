@@ -17733,6 +17733,7 @@ cpe:2.3:a:dinsteincoin_project:dinsteincoin:*:*:*:*:*:*:*:*
 cpe:2.3:a:diocese_of_portsmouth:pd_calendar_today:*:*:*:*:*:*:*:*
 cpe:2.3:a:dionesoft:com_dioneformwizard:*:*:*:*:*:*:*:*
 cpe:2.3:a:dipakgajjar:wp_super_minify:*:*:*:*:*:*:*:*
+cpe:2.3:a:dipali-patil-11:orphanage_management_system_php:*:*:*:*:*:*:*:*
 cpe:2.3:a:diplib:diplib:*:*:*:*:*:*:*:*
 cpe:2.3:a:diplomat_\|_political_project:diplomat_\|_political:*:*:*:*:*:*:*:*
 cpe:2.3:a:diqiye:mypic:*:*:*:*:*:*:*:*
@@ -30278,6 +30279,7 @@ cpe:2.3:a:ibm:cloudscape:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:cockroachdb_postgresql_for_ibm_vpc:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:cognos_8_business_intelligence:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:cognos_analytics:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:cognos_analytics_cartridge:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:cognos_analytics_cartridge_for_ibm_cloud_pak_for_data:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:cognos_analytics_certified_containers:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:cognos_analytics_mobile:*:*:*:*:*:*:*:*
@@ -30487,6 +30489,7 @@ cpe:2.3:a:ibm:guardium_for_cloud_key_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:guardium_key_lifecycle_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:hacmp:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:hardware_management_console:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:hibernate_orm:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:hibernate_validator:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:high_availability_cluster_multiprocessing:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:hmc_v10310500:*:*:*:*:*:*:*:*
@@ -30509,6 +30512,7 @@ cpe:2.3:a:ibm:i_access_for_windows:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:ibm_db:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:ibmhsssb:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:ics_viewer:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:idb2_mirror_for_i:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:ilog_elixir:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:ilog_jviews_gantt:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:ims_enterprise_suite:*:*:*:*:*:*:*:*
@@ -39724,6 +39728,7 @@ cpe:2.3:a:live_composer_team:page_builder_live_composer:*:*:*:*:*:*:*:*
 cpe:2.3:a:live_for_speed:live_for_speed:*:*:*:*:*:*:*:*
 cpe:2.3:a:live_tv_browser_project:live_tv_browser:*:*:*:*:*:*:*:*
 cpe:2.3:a:liveaction:livesp:*:*:*:*:*:*:*:*
+cpe:2.3:a:livealvi:car-rental-service-php-project:*:*:*:*:*:*:*:*
 cpe:2.3:a:liveauctions:liveauctions.tv:*:*:*:*:*:*:*:*
 cpe:2.3:a:livebook-dev:livebook:*:*:*:*:*:*:*:*
 cpe:2.3:a:livebook:livebook:*:*:*:*:*:*:*:*
@@ -50351,6 +50356,7 @@ cpe:2.3:a:optimizingmatters:autooptimize:*:*:*:*:*:*:*:*
 cpe:2.3:a:optimocha:speed_booster_pack:*:*:*:*:*:*:*:*
 cpe:2.3:a:optimole:super_page_cache:*:*:*:*:*:*:*:*
 cpe:2.3:a:optimonk:optimonk\:popups\,_personalization_\&_a\/b_testing:*:*:*:*:*:*:*:*
+cpe:2.3:a:optimum-linkup:latest-optimum-school-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:optinly:optinly:*:*:*:*:*:*:*:*
 cpe:2.3:a:optinlyhq:gozen_forms:*:*:*:*:*:*:*:*
 cpe:2.3:a:optinmonster:optinmonster:*:*:*:*:*:*:*:*
@@ -50930,9 +50936,11 @@ cpe:2.3:a:oracle:jd_edwards_enterpriseone_homebuilder:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_human_resources_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_job_cost:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_localizations:*:*:*:*:*:*:*:*
+cpe:2.3:a:oracle:jd_edwards_enterpriseone_operational_sourcing:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_orchestrator:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_procurement_and_subcontract_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_requirements_planning:*:*:*:*:*:*:*:*
+cpe:2.3:a:oracle:jd_edwards_enterpriseone_sales_order_entry:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_solution_advisor:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_tools:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:jd_edwards_enterpriseone_us_payroll:*:*:*:*:*:*:*:*
