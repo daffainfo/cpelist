@@ -23075,6 +23075,7 @@ cpe:2.3:a:flos-freeware:notepad2:*:*:*:*:*:*:*:*
 cpe:2.3:a:flothemes:flo-launch:*:*:*:*:*:*:*:*
 cpe:2.3:a:flothemes:flo_forms:*:*:*:*:*:*:*:*
 cpe:2.3:a:flow_project:flow:*:*:*:*:*:*:*:*
+cpe:2.3:a:flowable:flowable-app-rest:*:*:*:*:*:*:*:*
 cpe:2.3:a:flowable:flowable-engine:*:*:*:*:*:*:*:*
 cpe:2.3:a:flowci:flow-core-x:*:*:*:*:*:*:*:*
 cpe:2.3:a:flowcraft_ux_design_studio:advanced_personalization:*:*:*:*:*:*:*:*
@@ -40548,6 +40549,7 @@ cpe:2.3:a:magazine3:schema_\&_structured_data_for_wp_\&_amp:*:*:*:*:*:*:*:*
 cpe:2.3:a:magazine3:web_stories_enhancer:*:*:*:*:*:*:*:*
 cpe:2.3:a:magazinegerz_project:magazinegerz:*:*:*:*:*:*:*:*
 cpe:2.3:a:magdevgroup:magnolia_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:mage-ai:mage_ai:*:*:*:*:*:*:*:*
 cpe:2.3:a:mage-people:bus_ticket_booking_with_seat_reservation:*:*:*:*:*:*:*:*
 cpe:2.3:a:mage-people:ecab_taxi_booking_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:mage-people:event_manager_and_tickets_selling_for_woocommerce:*:*:*:*:*:*:*:*
@@ -68941,6 +68943,7 @@ cpe:2.3:a:textmetrics:textmetrics:*:*:*:*:*:*:*:*
 cpe:2.3:a:textnow:2ndline:*:*:*:*:*:*:*:*
 cpe:2.3:a:textor_webmasters_ltd.:listrec.pl:*:*:*:*:*:*:*:*
 cpe:2.3:a:textpattern:textpattern:*:*:*:*:*:*:*:*
+cpe:2.3:a:textpattern_cms:textpattern_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:textplus:text_message_and_call_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:textract_project:textract:*:*:*:*:*:*:*:*
 cpe:2.3:a:textsend:textsend:*:*:*:*:*:*:*:*
@@ -78099,6 +78102,7 @@ cpe:2.3:a:youngzsoft:ccproxy:*:*:*:*:*:*:*:*
 cpe:2.3:a:youngzsoft:cmailserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:youphptube:youphptube:*:*:*:*:*:*:*:*
 cpe:2.3:a:youphptube:youphptube_encoder:*:*:*:*:*:*:*:*
+cpe:2.3:a:youpin898:uurent:*:*:*:*:*:*:*:*
 cpe:2.3:a:your-text-manager_project:your-text-manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:your_online_shop_project:your_online_shop:*:*:*:*:*:*:*:*
 cpe:2.3:a:youracclaim:acclaim:*:*:*:*:*:*:*:*
