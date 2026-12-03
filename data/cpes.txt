@@ -22193,6 +22193,7 @@ cpe:2.3:a:fancywp:starter_templates:*:*:*:*:*:*:*:*
 cpe:2.3:a:fangfa:fdcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:fanli2012:native-php-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:fanpress_cm_project:fanpress_cm:*:*:*:*:*:*:*:*
+cpe:2.3:a:fanruan:finedatalink:*:*:*:*:*:*:*:*
 cpe:2.3:a:fanschaintoken_project:fanschaintoken:*:*:*:*:*:*:*:*
 cpe:2.3:a:fanshawec:fol:*:*:*:*:*:*:*:*
 cpe:2.3:a:fantastic_blog_cms_project:fantastic_blog_cms:*:*:*:*:*:*:*:*
@@ -35536,6 +35537,7 @@ cpe:2.3:a:jetik:jetik_emlak_sistem_a:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetimob:imobiliaria:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetimpex:tm_woocommerce_compare_\&_wishlist:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetkvm:kvm:*:*:*:*:*:*:*:*
+cpe:2.3:a:jetlinks:jetlinks-community:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetmonsters:hotel_booking_lite:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetphotosoft.com:jetphoto:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetplugs:revision_manager_tmc:*:*:*:*:*:*:*:*
@@ -42890,6 +42892,7 @@ cpe:2.3:a:microsoft:azure_data_studio:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_database_for_postgresql_flexible_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_databricks:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_devops:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:azure_devtest_labs:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_diagnostics:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_diagnostics_\(lad\):*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_dns:*:*:*:*:*:*:*:*
@@ -54798,6 +54801,7 @@ cpe:2.3:a:play-with-docker:play_with_docker:*:*:*:*:*:*:*:*
 cpe:2.3:a:play2livepromo_project:play2livepromo:*:*:*:*:*:*:*:*
 cpe:2.3:a:play_with_docker_project:play_with_docker:*:*:*:*:*:*:*:*
 cpe:2.3:a:playcomo:little_dragons:*:*:*:*:*:*:*:*
+cpe:2.3:a:playedu:playedu:*:*:*:*:*:*:*:*
 cpe:2.3:a:playeduos:playedu:*:*:*:*:*:*:*:*
 cpe:2.3:a:playframework:play_framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:playgroundsessions:playground_sessions:*:*:*:*:*:*:*:*
