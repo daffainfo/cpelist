@@ -36970,6 +36970,7 @@ cpe:2.3:a:kame:ipcomp:*:*:*:*:*:*:*:*
 cpe:2.3:a:kame:kame:*:*:*:*:*:*:*:*
 cpe:2.3:a:kame:racoon:*:*:*:*:*:*:*:*
 cpe:2.3:a:kameleo:kameleo:*:*:*:*:*:*:*:*
+cpe:2.3:a:kamillelonek:yaml_elixir:*:*:*:*:*:*:*:*
 cpe:2.3:a:kaminari_project:kaminari:*:*:*:*:*:*:*:*
 cpe:2.3:a:kamivision:yi_iot:*:*:*:*:*:*:*:*
 cpe:2.3:a:kamkomesan_project:kamkomesan:*:*:*:*:*:*:*:*
