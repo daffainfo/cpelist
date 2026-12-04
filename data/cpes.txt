@@ -17096,6 +17096,7 @@ cpe:2.3:a:dellemc:elastic_cloud_storage:*:*:*:*:*:*:*:*
 cpe:2.3:a:delmaa.com:arabhost:*:*:*:*:*:*:*:*
 cpe:2.3:a:delmaredigital:payload-puck:*:*:*:*:*:*:*:*
 cpe:2.3:a:deloitte:ai_assist_for_customer:*:*:*:*:*:*:*:*
+cpe:2.3:a:deloitte:digital-t-suite_enterprise_tax_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:deloitte:eitdr_service:*:*:*:*:*:*:*:*
 cpe:2.3:a:delower186:wp_to_do:*:*:*:*:*:*:*:*
 cpe:2.3:a:delower:wp_to_do:*:*:*:*:*:*:*:*
@@ -30468,6 +30469,7 @@ cpe:2.3:a:ibm:financial_transaction_manager_for_ach_services_and_check_services_
 cpe:2.3:a:ibm:financial_transaction_manager_for_check_services:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:financial_transaction_manager_for_corporate_payment_services:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:financial_transaction_manager_for_multiplatform:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:financial_transaction_manager_for_swift_services:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:financial_transaction_manager_for_swift_services_for_multiplatforms:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:financial_transaction_manager_ftmfor_redhat_openshift:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:flashcopy_manager:*:*:*:*:*:*:*:*
@@ -77749,6 +77751,7 @@ cpe:2.3:a:yanf:yanf:*:*:*:*:*:*:*:*
 cpe:2.3:a:yangshare:warehouse_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:yangyouwang:crud:*:*:*:*:*:*:*:*
 cpe:2.3:a:yangzongzhuan:ruoyi-vue:*:*:*:*:*:*:*:*
+cpe:2.3:a:yangzxi:rbac-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:yanick_bourbeau:lightweight_news_portal:*:*:*:*:*:*:*:*
 cpe:2.3:a:yaniiliev:all_in_one_wp_migration_and_backup:*:*:*:*:*:*:*:*
 cpe:2.3:a:yaniv_aran-shamir:gigya:*:*:*:*:*:*:*:*
