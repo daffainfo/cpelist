@@ -31899,6 +31899,7 @@ cpe:2.3:a:imaginationtech:graphics_ddk:*:*:*:*:*:*:*:*
 cpe:2.3:a:imaginex-resource:imanage_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:imaging_data_commons:libdicom:*:*:*:*:*:*:*:*
 cpe:2.3:a:imagoscripts:deviant_art_clone:*:*:*:*:*:*:*:*
+cpe:2.3:a:imamhs:openobj3d:*:*:*:*:*:*:*:*
 cpe:2.3:a:imamura:newpost_catch:*:*:*:*:*:*:*:*
 cpe:2.3:a:imap_proxy:imap_proxy:*:*:*:*:*:*:*:*
 cpe:2.3:a:imapfilter_project:imapfilter:*:*:*:*:*:*:*:*
@@ -63650,6 +63651,7 @@ cpe:2.3:a:simm-comm:sci_photo_chat:*:*:*:*:*:*:*:*
 cpe:2.3:a:simmeth:lieferantenmanager:*:*:*:*:*:*:*:*
 cpe:2.3:a:simogeo:filemanager:*:*:*:*:*:*:*:*
 cpe:2.3:a:simon99:change_memory_limit:*:*:*:*:*:*:*:*
+cpe:2.3:a:simon:openobj3d:*:*:*:*:*:*:*:*
 cpe:2.3:a:simon:xmms2:*:*:*:*:*:*:*:*
 cpe:2.3:a:simon_brown:pebble:*:*:*:*:*:*:*:*
 cpe:2.3:a:simon_elvery:wp-footnotes:*:*:*:*:*:*:*:*
@@ -70479,6 +70481,7 @@ cpe:2.3:a:toshibatec:e-studio-855_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:a:toshibatec:e-studio-tf-182_with_network_printer_kit_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:a:tosi:tosibox_key:*:*:*:*:*:*:*:*
 cpe:2.3:a:tosmo_mambo:tosmo_mambo:*:*:*:*:*:*:*:*
+cpe:2.3:a:toss:es-toolkit:*:*:*:*:*:*:*:*
 cpe:2.3:a:total-soft:event_calendar:*:*:*:*:*:*:*:*
 cpe:2.3:a:total-soft:responsive_poll:*:*:*:*:*:*:*:*
 cpe:2.3:a:total-soft:ts_poll:*:*:*:*:*:*:*:*
