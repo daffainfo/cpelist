@@ -7578,6 +7578,7 @@ cpe:2.3:a:beaker-project:beaker:*:*:*:*:*:*:*:*
 cpe:2.3:a:beakerbrowser:beaker:*:*:*:*:*:*:*:*
 cpe:2.3:a:beakon:beakon:*:*:*:*:*:*:*:*
 cpe:2.3:a:beakon:learning_management_system_sharable_content_object_reference_model:*:*:*:*:*:*:*:*
+cpe:2.3:a:beam:beta9_gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:beam:beta9_worker:*:*:*:*:*:*:*:*
 cpe:2.3:a:bean_project:bean:*:*:*:*:*:*:*:*
 cpe:2.3:a:beanshell:beanshell:*:*:*:*:*:*:*:*
@@ -18327,6 +18328,7 @@ cpe:2.3:a:dotcontent:fluentcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:dotdeb:dotdeb_php:*:*:*:*:*:*:*:*
 cpe:2.3:a:dotecsa:ilex:*:*:*:*:*:*:*:*
 cpe:2.3:a:dotecsa:viburno:*:*:*:*:*:*:*:*
+cpe:2.3:a:dotenvx:dotenv:*:*:*:*:*:*:*:*
 cpe:2.3:a:dothattask:do_that_task:*:*:*:*:*:*:*:*
 cpe:2.3:a:dotit-corp:banque_zitouna:*:*:*:*:*:*:*:*
 cpe:2.3:a:dotmesh-io:dotmesh:*:*:*:*:*:*:*:*
@@ -21284,6 +21286,7 @@ cpe:2.3:a:evga:precision_x1:*:*:*:*:*:*:*:*
 cpe:2.3:a:evga:precision_xoc:*:*:*:*:*:*:*:*
 cpe:2.3:a:evgenius:evgenius_counter:*:*:*:*:*:*:*:*
 cpe:2.3:a:evilboard:evilboard:*:*:*:*:*:*:*:*
+cpe:2.3:a:evilmartians:autoprefixer:*:*:*:*:*:*:*:*
 cpe:2.3:a:evilmartians:imgproxy:*:*:*:*:*:*:*:*
 cpe:2.3:a:evilnapsis:inventio-lite:*:*:*:*:*:*:*:*
 cpe:2.3:a:evils-world:ew-musicplayer:*:*:*:*:*:*:*:*
@@ -75431,6 +75434,7 @@ cpe:2.3:a:winscp:winscp:*:*:*:*:*:*:*:*
 cpe:2.3:a:winsoftmagic:winremotepc_full:*:*:*:*:*:*:*:*
 cpe:2.3:a:winsoftmagic:winremotepc_lite:*:*:*:*:*:*:*:*
 cpe:2.3:a:winsparkle:winsparkle:*:*:*:*:*:*:*:*
+cpe:2.3:a:winstonjs:winston:*:*:*:*:*:*:*:*
 cpe:2.3:a:winterburns.co.uk:epersonnel:*:*:*:*:*:*:*:*
 cpe:2.3:a:winterchen:my-site:*:*:*:*:*:*:*:*
 cpe:2.3:a:winterchens:my-site:*:*:*:*:*:*:*:*
@@ -77774,6 +77778,7 @@ cpe:2.3:a:yard_radius:yard_radius:*:*:*:*:*:*:*:*
 cpe:2.3:a:yard_radius_project:yard_radius:*:*:*:*:*:*:*:*
 cpe:2.3:a:yardoc:yard:*:*:*:*:*:*:*:*
 cpe:2.3:a:yargs:yargs-parser:*:*:*:*:*:*:*:*
+cpe:2.3:a:yargs:yargs:*:*:*:*:*:*:*:*
 cpe:2.3:a:yarnpkg:website:*:*:*:*:*:*:*:*
 cpe:2.3:a:yarnpkg:yarn:*:*:*:*:*:*:*:*
 cpe:2.3:a:yaronkoren:mintydocs:*:*:*:*:*:*:*:*
