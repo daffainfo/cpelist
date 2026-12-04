@@ -73949,6 +73949,7 @@ cpe:2.3:a:w3:jigsaw:*:*:*:*:*:*:*:*
 cpe:2.3:a:w3:spell_checker:*:*:*:*:*:*:*:*
 cpe:2.3:a:w3:unicorn:*:*:*:*:*:*:*:*
 cpe:2.3:a:w3:webassembly:*:*:*:*:*:*:*:*
+cpe:2.3:a:w3_eden:premium_packages_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:w3b_cms:aka_w3blabor_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:w3bcms:gaestebuch_guestbook_module:*:*:*:*:*:*:*:*
 cpe:2.3:a:w3bcms:w3b\>cms:*:*:*:*:*:*:*:*
