@@ -34701,6 +34701,7 @@ cpe:2.3:a:jegstudio:gutenverse_news:*:*:*:*:*:*:*:*
 cpe:2.3:a:jegtheme:jeg_elementor_kit:*:*:*:*:*:*:*:*
 cpe:2.3:a:jehc:jehc-bpm:*:*:*:*:*:*:*:*
 cpe:2.3:a:jekbox_project:jekbox:*:*:*:*:*:*:*:*
+cpe:2.3:a:jekyll:jekyll-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:jekyllrb:jekyll:*:*:*:*:*:*:*:*
 cpe:2.3:a:jelle_de_vos:bandwebsite:*:*:*:*:*:*:*:*
 cpe:2.3:a:jellycms:jellycms:*:*:*:*:*:*:*:*
@@ -77916,6 +77917,7 @@ cpe:2.3:a:yikesplugins:easy_forms_for_mailchimp:*:*:*:*:*:*:*:*
 cpe:2.3:a:yikyakapp:yik_yak:*:*:*:*:*:*:*:*
 cpe:2.3:a:yimihome:ywoa:*:*:*:*:*:*:*:*
 cpe:2.3:a:yingzhipython_project:yingzhipython:*:*:*:*:*:*:*:*
+cpe:2.3:a:yinmrsir:chunyu-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:yintibao:fun_print:*:*:*:*:*:*:*:*
 cpe:2.3:a:yiovo:firefly_mall:*:*:*:*:*:*:*:*
 cpe:2.3:a:yiqicms_project:yiqicms:*:*:*:*:*:*:*:*
