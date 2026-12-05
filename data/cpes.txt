@@ -2275,6 +2275,7 @@ cpe:2.3:a:aiohttp_project:aiohttp:*:*:*:*:*:*:*:*
 cpe:2.3:a:aioseo:all_in_one_seo:*:*:*:*:*:*:*:*
 cpe:2.3:a:aioxmpp_project:aioxmpp:*:*:*:*:*:*:*:*
 cpe:2.3:a:aip-pub:acps-community:*:*:*:*:*:*:*:*
+cpe:2.3:a:aipentest:cyberstrikeai:*:*:*:*:*:*:*:*
 cpe:2.3:a:aipluspro:asset_inventory_plus:*:*:*:*:*:*:*:*
 cpe:2.3:a:aipower:aipower:*:*:*:*:*:*:*:*
 cpe:2.3:a:aiql:tuui:*:*:*:*:*:*:*:*
