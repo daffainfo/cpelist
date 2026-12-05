@@ -13572,6 +13572,7 @@ cpe:2.3:a:code-projects:online_book_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:online_bus_reservation_site:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:online_car_rental_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:online_class_and_exam_scheduling_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:code-projects:online_clothing_store:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:online_exam_mastering_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:online_examination:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:online_examination_system:*:*:*:*:*:*:*:*
@@ -70541,6 +70542,7 @@ cpe:2.3:a:totolink:a950rg:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:ac1200_t8:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:ac1200t10:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:ax3000:*:*:*:*:*:*:*:*
+cpe:2.3:a:totolink:ca1200-poe:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:ca750-poe:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:cp450:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:cp900_l:*:*:*:*:*:*:*:*
