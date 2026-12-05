@@ -21642,7 +21642,9 @@ cpe:2.3:a:eztechhelp_company:ezcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:eztools-software:web_on_windows_activex:*:*:*:*:*:*:*:*
 cpe:2.3:a:ezupload:ezupload:*:*:*:*:*:*:*:*
 cpe:2.3:a:ezusermanager:ezusermanager:*:*:*:*:*:*:*:*
+cpe:2.3:a:ezviz:cs-c2c:*:*:*:*:*:*:*:*
 cpe:2.3:a:ezviz:cs-c6-21wfr-8:*:*:*:*:*:*:*:*
+cpe:2.3:a:ezviz:cs-c6c:*:*:*:*:*:*:*:*
 cpe:2.3:a:ezviz:cv310-a0-1b2wfr_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:a:ezviz:ezviz_studio:*:*:*:*:*:*:*:*
 cpe:2.3:a:ezviz:internet_pt_camera:*:*:*:*:*:*:*:*
@@ -26926,6 +26928,7 @@ cpe:2.3:a:gyazo_project:gyazo:*:*:*:*:*:*:*:*
 cpe:2.3:a:gym_management_system_project:gym_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:gymmanagementsystem:gym_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:gyoza:new_fushimi:*:*:*:*:*:*:*:*
+cpe:2.3:a:gz-yami:mall4j:*:*:*:*:*:*:*:*
 cpe:2.3:a:gzequan:eq_enterprise_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:gzip:gzip:*:*:*:*:*:*:*:*
 cpe:2.3:a:gzscripts:availability_booking_calendar_php:*:*:*:*:*:*:*:*
@@ -48577,6 +48580,7 @@ cpe:2.3:a:nuxtlabs:nuxt:*:*:*:*:*:*:*:*
 cpe:2.3:a:nv-websocket-client_project:nv-websocket-client:*:*:*:*:*:*:*:*
 cpe:2.3:a:nvida:federated_learning_application_runtime_environment:*:*:*:*:*:*:*:*
 cpe:2.3:a:nvidia:9400m_driver:*:*:*:*:*:*:*:*
+cpe:2.3:a:nvidia:ais_operator:*:*:*:*:*:*:*:*
 cpe:2.3:a:nvidia:aistore:*:*:*:*:*:*:*:*
 cpe:2.3:a:nvidia:apex:*:*:*:*:*:*:*:*
 cpe:2.3:a:nvidia:base_command_manager:*:*:*:*:*:*:*:*
@@ -54465,6 +54469,7 @@ cpe:2.3:a:pingidentity:pingid_integration_kit:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:pingid_radius_pcv:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:pingid_ssh_integration:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:pingid_windows_login:*:*:*:*:*:*:*:*
+cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:pingone_mfa_integration_kit:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:radius_pcv:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:rsa_securid_integration_kit:*:*:*:*:*:*:*:*
@@ -62780,6 +62785,7 @@ cpe:2.3:a:shenzhen_huizhi_software_development:enterprise_resource_management_sy
 cpe:2.3:a:shenzhen_interconnection_harbor_network_technology:ofweek_online_exhibition:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhen_project:jf6000_cloud_media_collaboration_processing_platform_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhen_sixun_software:sixun_shanghui_group_business_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:shenzhen_xiaopai_technology:lc2310-csd53:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhenweitillage:access_management_specialist:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhim_project:aaptjs:*:*:*:*:*:*:*:*
 cpe:2.3:a:shepherdwind:velocity.js:*:*:*:*:*:*:*:*
@@ -65474,6 +65480,7 @@ cpe:2.3:a:sourcecodester:school_fees_payment_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:school_instramurals:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:school_log_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:school_registration_and_fee_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:secured_e-voting_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:sentiment_based_movie_rating_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:seo_meta_tag_extractor:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:service_provider_management_system:*:*:*:*:*:*:*:*
