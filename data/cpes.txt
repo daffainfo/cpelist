@@ -42883,6 +42883,7 @@ cpe:2.3:a:microsoft:azure_cloud_shell:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_command-line_interface:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_compute_gallery:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_compute_resource_provider:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:azure_confidential_clean_room:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_confidential_ledger:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_connected_machine_agent:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_container_apps:*:*:*:*:*:*:*:*
@@ -175201,6 +175202,7 @@ cpe:2.3:o:microsoft:windows_phone:*:*:*:*:*:*:*:*
 cpe:2.3:o:microsoft:windows_phone_7_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:microsoft:windows_rt:*:*:*:*:*:*:*:*
 cpe:2.3:o:microsoft:windows_rt_8.1:*:*:*:*:*:*:*:*
+cpe:2.3:o:microsoft:windows_sandbox:*:*:*:*:*:*:*:*
 cpe:2.3:o:microsoft:windows_server:*:*:*:*:*:*:*:*
 cpe:2.3:o:microsoft:windows_server_1709:*:*:*:*:*:*:*:*
 cpe:2.3:o:microsoft:windows_server_1803:*:*:*:*:*:*:*:*
