@@ -15235,6 +15235,7 @@ cpe:2.3:a:crm:platform_twenty:*:*:*:*:*:*:*:*
 cpe:2.3:a:crm_ctt:interleave:*:*:*:*:*:*:*:*
 cpe:2.3:a:crmeb:crmeb:*:*:*:*:*:*:*:*
 cpe:2.3:a:crmeb:crmeb_java:*:*:*:*:*:*:*:*
+cpe:2.3:a:crmeb:tuoluojiang:*:*:*:*:*:*:*:*
 cpe:2.3:a:crmperks:contact_form_entries:*:*:*:*:*:*:*:*
 cpe:2.3:a:crmperks:contact_form_entries_-_contact_form_7_wpforms_and_more:*:*:*:*:*:*:*:*
 cpe:2.3:a:crmperks:crm_perks_forms:*:*:*:*:*:*:*:*
@@ -52358,6 +52359,7 @@ cpe:2.3:a:pandatix:go_cvss:*:*:*:*:*:*:*:*
 cpe:2.3:a:pandavideo:panda_video:*:*:*:*:*:*:*:*
 cpe:2.3:a:pandax:pandax:*:*:*:*:*:*:*:*
 cpe:2.3:a:pandoc:pandoc:*:*:*:*:*:*:*:*
+cpe:2.3:a:pandora-analysis:pandora:*:*:*:*:*:*:*:*
 cpe:2.3:a:pandora-doomsday_project:pandora-doomsday:*:*:*:*:*:*:*:*
 cpe:2.3:a:pandora:kmplayer:*:*:*:*:*:*:*:*
 cpe:2.3:a:pandora:pandora:*:*:*:*:*:*:*:*
@@ -62887,6 +62889,7 @@ cpe:2.3:a:shopcartcgi:shopcartcgi:*:*:*:*:*:*:*:*
 cpe:2.3:a:shopconstruct:shopconstruct:*:*:*:*:*:*:*:*
 cpe:2.3:a:shopello_api_project:shopello_api:*:*:*:*:*:*:*:*
 cpe:2.3:a:shopex:ecshop:*:*:*:*:*:*:*:*
+cpe:2.3:a:shopex:onex_oms:*:*:*:*:*:*:*:*
 cpe:2.3:a:shopfiles:ebook_store:*:*:*:*:*:*:*:*
 cpe:2.3:a:shopify:hydrogen:*:*:*:*:*:*:*:*
 cpe:2.3:a:shopify:koa-shopify-auth:*:*:*:*:*:*:*:*
@@ -65516,6 +65519,7 @@ cpe:2.3:a:sourcecodester:smart_attendance_system_with_qr_code_scanner:*:*:*:*:*:
 cpe:2.3:a:sourcecodester:stock_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:student_grades_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:student_grading_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:student_grading_system_with_report_card_and_gwa:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:student_project_allocation_and_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:student_record_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:student_result_management_system:*:*:*:*:*:*:*:*
@@ -77618,6 +77622,7 @@ cpe:2.3:a:xtuple:postbooks:*:*:*:*:*:*:*:*
 cpe:2.3:a:xuanshao:spring-shiro-training:*:*:*:*:*:*:*:*
 cpe:2.3:a:xuebook:xuebook:*:*:*:*:*:*:*:*
 cpe:2.3:a:xuebrothers:myweb:*:*:*:*:*:*:*:*
+cpe:2.3:a:xuey490:fssadmin:*:*:*:*:*:*:*:*
 cpe:2.3:a:xujiangfei:admintwo:*:*:*:*:*:*:*:*
 cpe:2.3:a:xunfeng_project:xunfeng:*:*:*:*:*:*:*:*
 cpe:2.3:a:xunhuweb:wechat_social_login:*:*:*:*:*:*:*:*
@@ -90227,6 +90232,7 @@ cpe:2.3:h:d-link:dir-830l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-836l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-841:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-842:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-842r5:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-845:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-846:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-850l:*:*:*:*:*:*:*:*
