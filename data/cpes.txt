@@ -11650,6 +11650,7 @@ cpe:2.3:a:christopherthielen:check-peer-dependencies:*:*:*:*:*:*:*:*
 cpe:2.3:a:christophrado:cookie_notice_\&_consent:*:*:*:*:*:*:*:*
 cpe:2.3:a:christos_zoulas:file:*:*:*:*:*:*:*:*
 cpe:2.3:a:christos_zoulas:file_1:*:*:*:*:*:*:*:*
+cpe:2.3:a:chrisvel:tududi:*:*:*:*:*:*:*:*
 cpe:2.3:a:chrisyee:momentopress_for_momento360:*:*:*:*:*:*:*:*
 cpe:2.3:a:chromedriver126_project:chromedriver126:*:*:*:*:*:*:*:*
 cpe:2.3:a:chromedriver_project:chromedriver:*:*:*:*:*:*:*:*
@@ -44773,6 +44774,7 @@ cpe:2.3:a:mollie:mollie_payments_for_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:mollify:mollify:*:*:*:*:*:*:*:*
 cpe:2.3:a:molotovcherry:android-imagemagick7:*:*:*:*:*:*:*:*
 cpe:2.3:a:moltis-org:moltis:*:*:*:*:*:*:*:*
+cpe:2.3:a:molunerfinn:picgo:*:*:*:*:*:*:*:*
 cpe:2.3:a:molyx:molyx_board:*:*:*:*:*:*:*:*
 cpe:2.3:a:momentjs:luxon:*:*:*:*:*:*:*:*
 cpe:2.3:a:momentjs:moment:*:*:*:*:*:*:*:*
@@ -56935,6 +56937,7 @@ cpe:2.3:a:qt:qthttpserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:qt:qtmqtt:*:*:*:*:*:*:*:*
 cpe:2.3:a:qt:qtmultimedia:*:*:*:*:*:*:*:*
 cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*
+cpe:2.3:a:qt:qtwebengine:*:*:*:*:*:*:*:*
 cpe:2.3:a:qt:qtwebkit:*:*:*:*:*:*:*:*
 cpe:2.3:a:qt:qtwebsockets:*:*:*:*:*:*:*:*
 cpe:2.3:a:qt:qxmlsimplereader:*:*:*:*:*:*:*:*
@@ -68567,6 +68570,7 @@ cpe:2.3:a:tecvoz:cmnc-200_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:a:teddy_project:teddy:*:*:*:*:*:*:*:*
 cpe:2.3:a:tedfelix:acpid2:*:*:*:*:*:*:*:*
 cpe:2.3:a:tedfelix:acpid:*:*:*:*:*:*:*:*
+cpe:2.3:a:tedlianghk:jqp-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:teejay:maypole:*:*:*:*:*:*:*:*
 cpe:2.3:a:teekai:teekai_forum:*:*:*:*:*:*:*:*
 cpe:2.3:a:teekai:teekai_tracking_online:*:*:*:*:*:*:*:*
@@ -78616,6 +78620,7 @@ cpe:2.3:a:zhongfucheng3y:austin:*:*:*:*:*:*:*:*
 cpe:2.3:a:zhonglun:cloudpos:*:*:*:*:*:*:*:*
 cpe:2.3:a:zhongyu09:openchatbi:*:*:*:*:*:*:*:*
 cpe:2.3:a:zhou_bo:message_forwarder:*:*:*:*:*:*:*:*
+cpe:2.3:a:zhouc02:php_library_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:zhtiantian:challengertx:*:*:*:*:*:*:*:*
 cpe:2.3:a:zhtiantian:kuailecaidengmi:*:*:*:*:*:*:*:*
 cpe:2.3:a:zhuige:jiangqie_free_mini_program:*:*:*:*:*:*:*:*
