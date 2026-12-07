@@ -42910,6 +42910,7 @@ cpe:2.3:a:microsoft:azure_data_studio:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_database_for_postgresql_flexible_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_databricks:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_devops:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:azure_devops_cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_devtest_labs:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_diagnostics:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_diagnostics_\(lad\):*:*:*:*:*:*:*:*
@@ -43288,6 +43289,7 @@ cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.taghelpers:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.viewfeatures:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.webapicompatshim:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.aspnetcore.webutilities:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.odata:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.sqlclient:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.diagnostics.runtime:*:*:*:*:*:*:*:*
