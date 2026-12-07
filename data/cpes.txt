@@ -706,6 +706,7 @@ cpe:2.3:a:absint:stackanalyzer:*:*:*:*:*:*:*:*
 cpe:2.3:a:absinthe-graphql:absinthe.plug:*:*:*:*:*:*:*:*
 cpe:2.3:a:absinthe-graphql:absinthe:*:*:*:*:*:*:*:*
 cpe:2.3:a:absinthe-graphql:absinthe_plug:*:*:*:*:*:*:*:*
+cpe:2.3:a:absinthe-graphql:absinthe_relay:*:*:*:*:*:*:*:*
 cpe:2.3:a:absis:absis:*:*:*:*:*:*:*:*
 cpe:2.3:a:absofort:aconon_mail_enterprise_sql:*:*:*:*:*:*:*:*
 cpe:2.3:a:absolunet:kafe:*:*:*:*:*:*:*:*
@@ -57665,6 +57666,7 @@ cpe:2.3:a:rayhan1:ai_content_writing_assistant:*:*:*:*:*:*:*:*
 cpe:2.3:a:rayhan:easy_countdowner:*:*:*:*:*:*:*:*
 cpe:2.3:a:raylib:raylib:*:*:*:*:*:*:*:*
 cpe:2.3:a:rays_grid_project:rays_grid:*:*:*:*:*:*:*:*
+cpe:2.3:a:raysan5:raylib:*:*:*:*:*:*:*:*
 cpe:2.3:a:raysoft:video_cam_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:raysync:raysync:*:*:*:*:*:*:*:*
 cpe:2.3:a:raytha:raytha:*:*:*:*:*:*:*:*
@@ -69035,6 +69037,7 @@ cpe:2.3:a:the-guild:graphql-tools:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-guild:graphql_mesh:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-guild:graphql_mesh_cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-guild:graphql_mesh_http:*:*:*:*:*:*:*:*
+cpe:2.3:a:the-open-agent:openagent:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-rat-cms:the-rat-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-sz:netchat:*:*:*:*:*:*:*:*
 cpe:2.3:a:the_address_book:the_address_book:*:*:*:*:*:*:*:*
