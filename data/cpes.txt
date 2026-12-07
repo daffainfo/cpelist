@@ -9083,6 +9083,7 @@ cpe:2.3:a:braincert:virtual_classroom_api:*:*:*:*:*:*:*:*
 cpe:2.3:a:braindecode:braindecode:*:*:*:*:*:*:*:*
 cpe:2.3:a:brainjar:asp_football_pool:*:*:*:*:*:*:*:*
 cpe:2.3:a:brainlowcode:brain_low-code:*:*:*:*:*:*:*:*
+cpe:2.3:a:brainstorm_force:suremembers_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:brainstormforce:astra:*:*:*:*:*:*:*:*
 cpe:2.3:a:brainstormforce:astra_widgets:*:*:*:*:*:*:*:*
 cpe:2.3:a:brainstormforce:cards_for_beaver_builder:*:*:*:*:*:*:*:*
