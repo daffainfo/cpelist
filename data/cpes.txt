@@ -51453,6 +51453,7 @@ cpe:2.3:a:oracle:trading_community:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:traffic_director:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:transportation_execution:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:transportation_management:*:*:*:*:*:*:*:*
+cpe:2.3:a:oracle:trusted_answer_search:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:tuxedo:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:tuxedo_system_and_applications_monitor:*:*:*:*:*:*:*:*
 cpe:2.3:a:oracle:unified_audit:*:*:*:*:*:*:*:*
