@@ -43294,6 +43294,7 @@ cpe:2.3:a:microsoft:microsoft.aspnetcore.webutilities:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.odata:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.sqlclient:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.diagnostics.runtime:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.dotnet.hotreload.watch.aspire:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.extensions.validation:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.powershell.archive:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft_365:*:*:*:*:*:*:*:*
@@ -44849,6 +44850,7 @@ cpe:2.3:a:mongodb:mongomirror:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:mongosh:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:mongosql_transition_readiness_tool:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:node.js:*:*:*:*:*:*:*:*
+cpe:2.3:a:mongodb:node.js_driver:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:odbc_driver:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:ops_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:ops_manager_server:*:*:*:*:*:*:*:*
