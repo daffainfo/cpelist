@@ -43456,6 +43456,7 @@ cpe:2.3:a:microsoft:powertoys:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:print_3d:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:printer_metadata_troubleshooter_tool:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:producer:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:profile_data_roaming_service:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:project:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:project_2016:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:project_multilingual_user_interface_pack:*:*:*:*:*:*:*:*
@@ -90120,6 +90121,8 @@ cpe:2.3:h:d-link:dcs-935l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dcs-936l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dcs-942l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dcs-942lb1:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dcs931l:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dcs932l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dgs-1100-05:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dgs-1100-05pd:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dgs-1100-08:*:*:*:*:*:*:*:*
