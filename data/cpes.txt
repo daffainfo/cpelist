@@ -18843,6 +18843,7 @@ cpe:2.3:a:duplicator_project:duplicator:*:*:*:*:*:*:*:*
 cpe:2.3:a:duplicity_project:duplicity:*:*:*:*:*:*:*:*
 cpe:2.3:a:duraspace:dspace:*:*:*:*:*:*:*:*
 cpe:2.3:a:duraspace:vitro:*:*:*:*:*:*:*:*
+cpe:2.3:a:dushan1980:jqp-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:dustincowell:free_simple_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:dustincowell:free_simple_software:*:*:*:*:*:*:*:*
 cpe:2.3:a:dutchcoders:transfer.sh:*:*:*:*:*:*:*:*
