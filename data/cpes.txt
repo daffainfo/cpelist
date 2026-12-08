@@ -42947,6 +42947,7 @@ cpe:2.3:a:microsoft:azure_key_vault_secrets:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_key_vault_security_domain:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_keyvault_administration:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_kinect_software_development_kit:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:azure_kubernetes_configuration_service:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_kubernetes_service:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_kubernetes_service_confidential_containers:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_language:*:*:*:*:*:*:*:*
@@ -43131,6 +43132,7 @@ cpe:2.3:a:microsoft:endpoint_protection:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:enhanced_mitigation_experience_toolkit:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:enterprise_library:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:entourage:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:entra_application_proxy:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:entra_connect:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:entra_id:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:entra_jira_sso_plugin:*:*:*:*:*:*:*:*
