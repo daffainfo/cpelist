@@ -43293,6 +43293,7 @@ cpe:2.3:a:microsoft:microsoft.aspnetcore.webutilities:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.odata:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.sqlclient:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.diagnostics.runtime:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.extensions.validation:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.powershell.archive:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft_365:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft_advertising_universal_event_tracking:*:*:*:*:*:*:*:*
