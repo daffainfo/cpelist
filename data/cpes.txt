@@ -43294,6 +43294,7 @@ cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.taghelpers:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.viewfeatures:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.webapicompatshim:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.aspnetcore.server.httpsys:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.webutilities:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.odata:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.sqlclient:*:*:*:*:*:*:*:*
