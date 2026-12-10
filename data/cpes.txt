@@ -6249,6 +6249,7 @@ cpe:2.3:a:autodesk:realdwg:*:*:*:*:*:*:*:*
 cpe:2.3:a:autodesk:revit:*:*:*:*:*:*:*:*
 cpe:2.3:a:autodesk:revit_architecture:*:*:*:*:*:*:*:*
 cpe:2.3:a:autodesk:revit_lt:*:*:*:*:*:*:*:*
+cpe:2.3:a:autodesk:revit_mcp_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:autodesk:revit_structure:*:*:*:*:*:*:*:*
 cpe:2.3:a:autodesk:shared_components:*:*:*:*:*:*:*:*
 cpe:2.3:a:autodesk:sketchbook:*:*:*:*:*:*:*:*
@@ -21761,6 +21762,8 @@ cpe:2.3:a:f4dev:f4_improvements:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:3_dns:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:access_for_android:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:access_policy_manager_clients:*:*:*:*:*:*:*:*
+cpe:2.3:a:f5:ai_guardrails:*:*:*:*:*:*:*:*
+cpe:2.3:a:f5:ai_red_team:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:apm_clients:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:arx:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:arx_data_manager:*:*:*:*:*:*:*:*
@@ -42904,6 +42907,7 @@ cpe:2.3:a:microsoft:azure_batch:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_billing:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_c_shared_utility:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_cache_for_redis:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:azure_center_for_sap_solutions:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_cloud_shell:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_command-line_interface:*:*:*:*:*:*:*:*
