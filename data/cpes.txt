@@ -90245,6 +90245,7 @@ cpe:2.3:h:d-link:dir-651:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-652:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-655:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-655c:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-685:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-806_1200m11ac:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-808l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-809:*:*:*:*:*:*:*:*
@@ -90274,6 +90275,7 @@ cpe:2.3:h:d-link:dir-825m:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-826l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-826l_wireless_n600_cloud_router:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-830l:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-830m:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-836l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-841:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-842:*:*:*:*:*:*:*:*
