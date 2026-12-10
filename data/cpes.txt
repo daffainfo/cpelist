@@ -16127,6 +16127,7 @@ cpe:2.3:a:dash:dash_core:*:*:*:*:*:*:*:*
 cpe:2.3:a:dash_project:dash:*:*:*:*:*:*:*:*
 cpe:2.3:a:dashbit:nimble_zta:*:*:*:*:*:*:*:*
 cpe:2.3:a:dashbitco:lazy_html:*:*:*:*:*:*:*:*
+cpe:2.3:a:dashbitco:nimble_csv:*:*:*:*:*:*:*:*
 cpe:2.3:a:dasherr_project:dasherr:*:*:*:*:*:*:*:*
 cpe:2.3:a:dashlane:dashlane:*:*:*:*:*:*:*:*
 cpe:2.3:a:dashy:dashy:*:*:*:*:*:*:*:*
@@ -22227,6 +22228,7 @@ cpe:2.3:a:fancybox_project:fancybox:*:*:*:*:*:*:*:*
 cpe:2.3:a:fancyfon:famoc:*:*:*:*:*:*:*:*
 cpe:2.3:a:fancythemes:optin_forms:*:*:*:*:*:*:*:*
 cpe:2.3:a:fancywp:starter_templates:*:*:*:*:*:*:*:*
+cpe:2.3:a:fangcun-ai:skillward:*:*:*:*:*:*:*:*
 cpe:2.3:a:fangfa:fdcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:fanli2012:native-php-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:fanpress_cm_project:fanpress_cm:*:*:*:*:*:*:*:*
@@ -48221,6 +48223,7 @@ cpe:2.3:a:nouthemes:leopard:*:*:*:*:*:*:*:*
 cpe:2.3:a:nouthemese:leopard:*:*:*:*:*:*:*:*
 cpe:2.3:a:nova-a:planmanager:*:*:*:*:*:*:*:*
 cpe:2.3:a:nova-cms:nova_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:nova-hunting:nova-proximity:*:*:*:*:*:*:*:*
 cpe:2.3:a:nova921:nova_92.1_fm:*:*:*:*:*:*:*:*
 cpe:2.3:a:novaboard:novaboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:novaces:concerto_web:*:*:*:*:*:*:*:*
@@ -95215,6 +95218,7 @@ cpe:2.3:h:flir:brickstream_2300_3d:*:*:*:*:*:*:*:*
 cpe:2.3:h:flir:brickstream_2300_3d\+:*:*:*:*:*:*:*:*
 cpe:2.3:h:flir:dvtel_camera:*:*:*:*:*:*:*:*
 cpe:2.3:h:flir:flir_ax8:*:*:*:*:*:*:*:*
+cpe:2.3:h:flocksafety:bravo_compute_box:*:*:*:*:*:*:*:*
 cpe:2.3:h:floureon:sp012:*:*:*:*:*:*:*:*
 cpe:2.3:h:flowpoint:flowpoint_dsl_router:*:*:*:*:*:*:*:*
 cpe:2.3:h:fly-phone:photo_pro:*:*:*:*:*:*:*:*
@@ -154670,6 +154674,7 @@ cpe:2.3:o:flir:brickstream_2300_3d_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:flir:brickstream_2300_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:flir:dvtel_camera_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:flir:flir_ax8_firmware:*:*:*:*:*:*:*:*
+cpe:2.3:o:flocksafety:bravo_compute_box_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:flocksafety:gunshot_detection_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:flocksafety:license_plate_reader_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:fly-phone:photo_pro_firmware:*:*:*:*:*:*:*:*
