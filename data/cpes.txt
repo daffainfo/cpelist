@@ -33619,6 +33619,7 @@ cpe:2.3:a:iobit:itop_screen_recorder:*:*:*:*:*:*:*:*
 cpe:2.3:a:iobit:itop_screenshot:*:*:*:*:*:*:*:*
 cpe:2.3:a:iobit:itop_vpn:*:*:*:*:*:*:*:*
 cpe:2.3:a:iobit:malware_fighter:*:*:*:*:*:*:*:*
+cpe:2.3:a:iobit:protected_folder:*:*:*:*:*:*:*:*
 cpe:2.3:a:iobit:smart_defrag:*:*:*:*:*:*:*:*
 cpe:2.3:a:iobit:uninstaller:*:*:*:*:*:*:*:*
 cpe:2.3:a:iobit:unlocker:*:*:*:*:*:*:*:*
