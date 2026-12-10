@@ -21764,6 +21764,7 @@ cpe:2.3:a:f5:access_for_android:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:access_policy_manager_clients:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:ai_guardrails:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:ai_red_team:*:*:*:*:*:*:*:*
+cpe:2.3:a:f5:ai_security_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:apm_clients:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:arx:*:*:*:*:*:*:*:*
 cpe:2.3:a:f5:arx_data_manager:*:*:*:*:*:*:*:*
@@ -43301,6 +43302,7 @@ cpe:2.3:a:microsoft:message_compiler:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:message_queuing:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:messenger_plus\!_live:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:metadirectory_services:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.aspnetcore.identity.ui:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.abstractions:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.apiexplorer:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.core:*:*:*:*:*:*:*:*
@@ -43316,6 +43318,7 @@ cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.viewfeatures:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.webapicompatshim:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.server.httpsys:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.aspnetcore.signalr.stackexchangeredis:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.webutilities:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.odata:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.sqlclient:*:*:*:*:*:*:*:*
@@ -43602,6 +43605,7 @@ cpe:2.3:a:microsoft:system.net.http.winhttphandler:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:system.net.http:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:system.net.security:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:system.net.websockets.client:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:system.security.cryptography.pkcs:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:system.text.encodings.web:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:system_center_2019:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:system_center_2022:*:*:*:*:*:*:*:*
