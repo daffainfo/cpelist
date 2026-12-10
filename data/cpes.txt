@@ -7983,6 +7983,7 @@ cpe:2.3:a:bid_project:bid:*:*:*:*:*:*:*:*
 cpe:2.3:a:bidwatcher:bidwatcher:*:*:*:*:*:*:*:*
 cpe:2.3:a:biebernoticias:bieber_news_now:*:*:*:*:*:*:*:*
 cpe:2.3:a:bienlein_project:bienlein:*:*:*:*:*:*:*:*
+cpe:2.3:a:bifteki-crew:godotplay:*:*:*:*:*:*:*:*
 cpe:2.3:a:big:imgboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:big_blue:guestbook:*:*:*:*:*:*:*:*
 cpe:2.3:a:big_sam:big_sam:*:*:*:*:*:*:*:*
@@ -8161,6 +8162,7 @@ cpe:2.3:a:bitcoinknots:bitcoin_knots:*:*:*:*:*:*:*:*
 cpe:2.3:a:bitcoinsv:bitcoin_sv:*:*:*:*:*:*:*:*
 cpe:2.3:a:bitcomet:bitcomet:*:*:*:*:*:*:*:*
 cpe:2.3:a:bitcricket:ip_calculator:*:*:*:*:*:*:*:*
+cpe:2.3:a:bitcrowd:chromic_pdf:*:*:*:*:*:*:*:*
 cpe:2.3:a:bitdamaged:geoblog:*:*:*:*:*:*:*:*
 cpe:2.3:a:bitdefender:antimalware_software_development_kit:*:*:*:*:*:*:*:*
 cpe:2.3:a:bitdefender:antivirus:*:*:*:*:*:*:*:*
@@ -12918,6 +12920,7 @@ cpe:2.3:a:cksource:ckeditor:*:*:*:*:*:*:*:*
 cpe:2.3:a:cksource:ckeditor_4:*:*:*:*:*:*:*:*
 cpe:2.3:a:cksource:ckeditor_5_premium_features:*:*:*:*:*:*:*:*
 cpe:2.3:a:cksource:ckfinder:*:*:*:*:*:*:*:*
+cpe:2.3:a:ckvv:mcp-server-music:*:*:*:*:*:*:*:*
 cpe:2.3:a:claderaform:calderawp_license_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:clam_anti-virus:clamav:*:*:*:*:*:*:*:*
 cpe:2.3:a:clam_anti-virus:clamxav:*:*:*:*:*:*:*:*
@@ -15916,6 +15919,7 @@ cpe:2.3:a:daext:autolinks_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:daext:league_table:*:*:*:*:*:*:*:*
 cpe:2.3:a:daext:live_news:*:*:*:*:*:*:*:*
 cpe:2.3:a:daffodil_software:daffodil_crm:*:*:*:*:*:*:*:*
+cpe:2.3:a:dafoam:dafoam_mcp_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:dafolo:dafolocontrol:*:*:*:*:*:*:*:*
 cpe:2.3:a:dafoster:rdiscount:*:*:*:*:*:*:*:*
 cpe:2.3:a:dag.wieers:dstat:*:*:*:*:*:*:*:*
@@ -24979,6 +24983,7 @@ cpe:2.3:a:getadblock:adblock:*:*:*:*:*:*:*:*
 cpe:2.3:a:getadigital:nested-object-assign:*:*:*:*:*:*:*:*
 cpe:2.3:a:getadmiral:ad_blocking_detector:*:*:*:*:*:*:*:*
 cpe:2.3:a:getaffiligator:affiligator:*:*:*:*:*:*:*:*
+cpe:2.3:a:getagentseal:agentseal:*:*:*:*:*:*:*:*
 cpe:2.3:a:getahead:direct_web_remoting:*:*:*:*:*:*:*:*
 cpe:2.3:a:getambassador:emissary-ingress:*:*:*:*:*:*:*:*
 cpe:2.3:a:getarcane:arcane:*:*:*:*:*:*:*:*
@@ -41104,6 +41109,7 @@ cpe:2.3:a:manzurulhaque:banner_slider:*:*:*:*:*:*:*:*
 cpe:2.3:a:mao10:mao10cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:mao888:bluebell-plus:*:*:*:*:*:*:*:*
 cpe:2.3:a:maotoumao:musicfreedesktop:*:*:*:*:*:*:*:*
+cpe:2.3:a:maoxiaoke:mcp-media-processor:*:*:*:*:*:*:*:*
 cpe:2.3:a:map_multi_marker_project:map_multi_marker:*:*:*:*:*:*:*:*
 cpe:2.3:a:mapbender:mapbender:*:*:*:*:*:*:*:*
 cpe:2.3:a:mapbox:mapbox.js:*:*:*:*:*:*:*:*
@@ -55807,6 +55813,7 @@ cpe:2.3:a:prismjs:previewers:*:*:*:*:*:*:*:*
 cpe:2.3:a:prismjs:prism:*:*:*:*:*:*:*:*
 cpe:2.3:a:prismlauncher:prism_launcher:*:*:*:*:*:*:*:*
 cpe:2.3:a:prismmicrosys:eventtracker:*:*:*:*:*:*:*:*
+cpe:2.3:a:prismorsec:prismor:*:*:*:*:*:*:*:*
 cpe:2.3:a:prismtechstudios:modern_footnotes:*:*:*:*:*:*:*:*
 cpe:2.3:a:prisna:google_website_translator:*:*:*:*:*:*:*:*
 cpe:2.3:a:prisna:prisna_gwt-google_website_translator:*:*:*:*:*:*:*:*
@@ -90210,6 +90217,7 @@ cpe:2.3:h:d-link:dir-120:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-130:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-140l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-1935:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-2150:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-2640-us:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-2640-us_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-300:*:*:*:*:*:*:*:*
