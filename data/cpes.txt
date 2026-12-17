@@ -22,6 +22,7 @@ cpe:2.3:a:0kims:snarkjs:*:*:*:*:*:*:*:*
 cpe:2.3:a:0mk_shortener_project:0mk_shortener:*:*:*:*:*:*:*:*
 cpe:2.3:a:0verkill:0verkill:*:*:*:*:*:*:*:*
 cpe:2.3:a:0x2e:fusion:*:*:*:*:*:*:*:*
+cpe:2.3:a:0x4m4:hexstrike-ai:*:*:*:*:*:*:*:*
 cpe:2.3:a:0x4m4:hexstrike_ai:*:*:*:*:*:*:*:*
 cpe:2.3:a:0xacab:mat2:*:*:*:*:*:*:*:*
 cpe:2.3:a:0xerr0r:blocky:*:*:*:*:*:*:*:*
@@ -150,6 +151,7 @@ cpe:2.3:a:1und1:1\&1_online_storage:*:*:*:*:*:*:*:*
 cpe:2.3:a:1up:oneupuploaderbundle:*:*:*:*:*:*:*:*
 cpe:2.3:a:1xinternet:simple_klaro:*:*:*:*:*:*:*:*
 cpe:2.3:a:201206030:novel:*:*:*:*:*:*:*:*
+cpe:2.3:a:2017yanr02:cuberoot:*:*:*:*:*:*:*:*
 cpe:2.3:a:202-ecommerce:administrative_mandate:*:*:*:*:*:*:*:*
 cpe:2.3:a:202-ecommerce:paypal:*:*:*:*:*:*:*:*
 cpe:2.3:a:20_20_applications:20_20_auto_gallery:*:*:*:*:*:*:*:*
@@ -1020,6 +1022,7 @@ cpe:2.3:a:acnoo:acnoo_flutter_api:*:*:*:*:*:*:*:*
 cpe:2.3:a:acnoo:flutter_api:*:*:*:*:*:*:*:*
 cpe:2.3:a:acobot_live_chat_\&_contact_form_project:acobot_live_chat_\&_contact_form:*:*:*:*:*:*:*:*
 cpe:2.3:a:acon:acon:*:*:*:*:*:*:*:*
+cpe:2.3:a:acornjs:acorn:*:*:*:*:*:*:*:*
 cpe:2.3:a:acoustica:acoustica_mp3_cd_burner:*:*:*:*:*:*:*:*
 cpe:2.3:a:acoustica:beatcraft:*:*:*:*:*:*:*:*
 cpe:2.3:a:acoustica:mixcraft:*:*:*:*:*:*:*:*
@@ -1874,6 +1877,7 @@ cpe:2.3:a:adsdx:adsdx:*:*:*:*:*:*:*:*
 cpe:2.3:a:adserversolutions:ad_management_software:*:*:*:*:*:*:*:*
 cpe:2.3:a:adserversolutions:affiliate_software_java:*:*:*:*:*:*:*:*
 cpe:2.3:a:adserversolutions:banner_exchange_software:*:*:*:*:*:*:*:*
+cpe:2.3:a:adslr:hv_mb4p:*:*:*:*:*:*:*:*
 cpe:2.3:a:adsplugin:adsmonetizer:*:*:*:*:*:*:*:*
 cpe:2.3:a:adt-taxis:adt_taxis:*:*:*:*:*:*:*:*
 cpe:2.3:a:adtensor_project:adtensor:*:*:*:*:*:*:*:*
@@ -2315,6 +2319,7 @@ cpe:2.3:a:airlift:aircompressor:*:*:*:*:*:*:*:*
 cpe:2.3:a:airmagnet:enterprise:*:*:*:*:*:*:*:*
 cpe:2.3:a:airmailapp:airmail:*:*:*:*:*:*:*:*
 cpe:2.3:a:airmore:airmore:*:*:*:*:*:*:*:*
+cpe:2.3:a:airockchip:rknn-toolkit2:*:*:*:*:*:*:*:*
 cpe:2.3:a:airpig2011:iec104:*:*:*:*:*:*:*:*
 cpe:2.3:a:airship.ai:acropolis:*:*:*:*:*:*:*:*
 cpe:2.3:a:airshowbuzz:asb.tv:*:*:*:*:*:*:*:*
@@ -2668,6 +2673,7 @@ cpe:2.3:a:alhem:c\+\+_sockets_library:*:*:*:*:*:*:*:*
 cpe:2.3:a:ali2woo:ali2woo:*:*:*:*:*:*:*:*
 cpe:2.3:a:ali2woo:aliexpress_dropshipping_with_alinext:*:*:*:*:*:*:*:*
 cpe:2.3:a:ali_bousahid:nodezilla:*:*:*:*:*:*:*:*
+cpe:2.3:a:ali_irani:auto_upload_images:*:*:*:*:*:*:*:*
 cpe:2.3:a:ali_kenan:aky_blog:*:*:*:*:*:*:*:*
 cpe:2.3:a:ali_visual_project:ali_visual:*:*:*:*:*:*:*:*
 cpe:2.3:a:aliacom:open_business_management:*:*:*:*:*:*:*:*
@@ -6813,6 +6819,7 @@ cpe:2.3:a:awin:awin_data_feed:*:*:*:*:*:*:*:*
 cpe:2.3:a:awingsoft:awakening_winds3d_player:*:*:*:*:*:*:*:*
 cpe:2.3:a:awingsoft:awakening_winds3d_viewer:*:*:*:*:*:*:*:*
 cpe:2.3:a:awingsoft:awakening_winds3d_viewer_plugin:*:*:*:*:*:*:*:*
+cpe:2.3:a:awinogrodzki:next-firebase-auth-edge:*:*:*:*:*:*:*:*
 cpe:2.3:a:awordpresslife:modal_popup_box:*:*:*:*:*:*:*:*
 cpe:2.3:a:awpcp:another_wordpress_classifieds_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:awplife:album_gallery:*:*:*:*:*:*:*:*
@@ -7198,6 +7205,7 @@ cpe:2.3:a:baijunyao:thinkphp-bjyadmin:*:*:*:*:*:*:*:*
 cpe:2.3:a:bainternet:shortcodes_ui:*:*:*:*:*:*:*:*
 cpe:2.3:a:baison:channel_middleware_product:*:*:*:*:*:*:*:*
 cpe:2.3:a:baison:e3_omni-channel_retail_platform:*:*:*:*:*:*:*:*
+cpe:2.3:a:baiwumm:vue3-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:bajie:java_http_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:bajorat-media:pb_oembed_html5_audio:*:*:*:*:*:*:*:*
 cpe:2.3:a:bajorat-media:pb_seo_friendly_images:*:*:*:*:*:*:*:*
@@ -7693,6 +7701,7 @@ cpe:2.3:a:belchior_foundry:vcard_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:belden:hios_switch:*:*:*:*:*:*:*:*
 cpe:2.3:a:belitsoft:checklist:*:*:*:*:*:*:*:*
 cpe:2.3:a:belkin:bluetooth_software:*:*:*:*:*:*:*:*
+cpe:2.3:a:belkin:f7d4301:*:*:*:*:*:*:*:*
 cpe:2.3:a:belkin:switch2:*:*:*:*:*:*:*:*
 cpe:2.3:a:belkin:wemo_home_automation_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:a:belkin:wireless_usb_utility:*:*:*:*:*:*:*:*
@@ -7790,6 +7799,7 @@ cpe:2.3:a:berqier:berqwp:*:*:*:*:*:*:*:*
 cpe:2.3:a:berqier_ltd:berqwp:*:*:*:*:*:*:*:*
 cpe:2.3:a:berriai:litellm:*:*:*:*:*:*:*:*
 cpe:2.3:a:berry-lang:berry:*:*:*:*:*:*:*:*
+cpe:2.3:a:berserk-hub150:skillhawk:*:*:*:*:*:*:*:*
 cpe:2.3:a:berta:berta_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:bertanddip:craigms:*:*:*:*:*:*:*:*
 cpe:2.3:a:bertha:bertha_ai:*:*:*:*:*:*:*:*
@@ -7986,6 +7996,7 @@ cpe:2.3:a:bienlein_project:bienlein:*:*:*:*:*:*:*:*
 cpe:2.3:a:bifteki-crew:godotplay:*:*:*:*:*:*:*:*
 cpe:2.3:a:big:imgboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:big_blue:guestbook:*:*:*:*:*:*:*:*
+cpe:2.3:a:big_ideas_computing:dbfront:*:*:*:*:*:*:*:*
 cpe:2.3:a:big_sam:big_sam:*:*:*:*:*:*:*:*
 cpe:2.3:a:big_webmaster:big_webmaster_guestbook_script:*:*:*:*:*:*:*:*
 cpe:2.3:a:bigace:bigace:*:*:*:*:*:*:*:*
@@ -7998,6 +8009,7 @@ cpe:2.3:a:bigbluebutton:bigbluebutton:*:*:*:*:*:*:*:*
 cpe:2.3:a:bigbluebutton:greenlight:*:*:*:*:*:*:*:*
 cpe:2.3:a:bigbuy:dropshipping_connector_for_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:bigcadvancedtoken_project:bigcadvancedtoken:*:*:*:*:*:*:*:*
+cpe:2.3:a:bigcapitalhq:bigcapital:*:*:*:*:*:*:*:*
 cpe:2.3:a:bigcat88:pillow-heif:*:*:*:*:*:*:*:*
 cpe:2.3:a:bigcommerce:bigcommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:bigcontact_contact_page_project:bigcontact_contact_page:*:*:*:*:*:*:*:*
@@ -8351,6 +8363,8 @@ cpe:2.3:a:blackms:aistack:*:*:*:*:*:*:*:*
 cpe:2.3:a:blackorpheus:clanmemberskript:*:*:*:*:*:*:*:*
 cpe:2.3:a:blackprint:blackprint_engine:*:*:*:*:*:*:*:*
 cpe:2.3:a:blackrainbow:nimbus:*:*:*:*:*:*:*:*
+cpe:2.3:a:blackvue:dr590x-2ch:*:*:*:*:*:*:*:*
+cpe:2.3:a:blackvue:k970x_plus:*:*:*:*:*:*:*:*
 cpe:2.3:a:blackwave:dive_assistant:*:*:*:*:*:*:*:*
 cpe:2.3:a:blade-group:shadow:*:*:*:*:*:*:*:*
 cpe:2.3:a:bladeenc:bladeenc:*:*:*:*:*:*:*:*
@@ -8511,6 +8525,7 @@ cpe:2.3:a:blue_world_communications:lasso_web_data_engine:*:*:*:*:*:*:*:*
 cpe:2.3:a:blueaccesstech:cobalt_x1:*:*:*:*:*:*:*:*
 cpe:2.3:a:blueastral:page_builder\:_live_composer:*:*:*:*:*:*:*:*
 cpe:2.3:a:bluebirdjs:bluebird:*:*:*:*:*:*:*:*
+cpe:2.3:a:bluebubblesapp:bluebubbles-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:bluecatnetworks:adonis:*:*:*:*:*:*:*:*
 cpe:2.3:a:bluecatnetworks:adonis_management_console:*:*:*:*:*:*:*:*
 cpe:2.3:a:bluecatnetworks:device_registration_portal:*:*:*:*:*:*:*:*
@@ -9871,6 +9886,7 @@ cpe:2.3:a:buttonizer:buttonizer:*:*:*:*:*:*:*:*
 cpe:2.3:a:buttonizer:call_\/_chat_\/_contact_button:*:*:*:*:*:*:*:*
 cpe:2.3:a:buttons_x_project:buttons_x:*:*:*:*:*:*:*:*
 cpe:2.3:a:buttuglysoftware:cleancache:*:*:*:*:*:*:*:*
+cpe:2.3:a:buuntu:fastapi-react:*:*:*:*:*:*:*:*
 cpe:2.3:a:bux:bux.to_clone_script:*:*:*:*:*:*:*:*
 cpe:2.3:a:buy-addons:bavideotab:*:*:*:*:*:*:*:*
 cpe:2.3:a:buy-addons:bazoom_magnifier:*:*:*:*:*:*:*:*
@@ -11484,12 +11500,14 @@ cpe:2.3:a:chemex:chemex:*:*:*:*:*:*:*:*
 cpe:2.3:a:chemical_dictionary:chemical_dictionary:*:*:*:*:*:*:*:*
 cpe:2.3:a:chemssou_blink_project:chemssou_blink:*:*:*:*:*:*:*:*
 cpe:2.3:a:chendotjs:lotos_webserver:*:*:*:*:*:*:*:*
+cpe:2.3:a:chenfan0:fideo-live-record:*:*:*:*:*:*:*:*
 cpe:2.3:a:chengdu_everbrite_network_technology:beike_shop:*:*:*:*:*:*:*:*
 cpe:2.3:a:chengdu_everbrite_network_technology:beikeshop:*:*:*:*:*:*:*:*
 cpe:2.3:a:chengdu_feiyuxing_technology:vec10gp:*:*:*:*:*:*:*:*
 cpe:2.3:a:chengdu_feiyuxing_technology:vw2100:*:*:*:*:*:*:*:*
 cpe:2.3:a:chengdu_qilu_technology:ludashi:*:*:*:*:*:*:*:*
 cpe:2.3:a:chenhg5:cc-connect:*:*:*:*:*:*:*:*
+cpe:2.3:a:chenqimiao:qm-music:*:*:*:*:*:*:*:*
 cpe:2.3:a:chenyme:grok2api:*:*:*:*:*:*:*:*
 cpe:2.3:a:chernobile:chernobile:*:*:*:*:*:*:*:*
 cpe:2.3:a:cherokee-project:cherokee:*:*:*:*:*:*:*:*
@@ -13282,6 +13300,7 @@ cpe:2.3:a:cloudfoundry:uaa-release:*:*:*:*:*:*:*:*
 cpe:2.3:a:cloudfoundry:uaa:*:*:*:*:*:*:*:*
 cpe:2.3:a:cloudfoundry:uaa_release:*:*:*:*:*:*:*:*
 cpe:2.3:a:cloudfoundry:user_account_and_authentication:*:*:*:*:*:*:*:*
+cpe:2.3:a:cloudgyb:questionnaire:*:*:*:*:*:*:*:*
 cpe:2.3:a:cloudhypervisor:cloud_hypervisor:*:*:*:*:*:*:*:*
 cpe:2.3:a:cloudilyaerp:bet_e-portal:*:*:*:*:*:*:*:*
 cpe:2.3:a:cloudinary:cloudinary:*:*:*:*:*:*:*:*
@@ -14343,6 +14362,7 @@ cpe:2.3:a:commvault:commcell_console:*:*:*:*:*:*:*:*
 cpe:2.3:a:commvault:commnet_browser:*:*:*:*:*:*:*:*
 cpe:2.3:a:commvault:commserve:*:*:*:*:*:*:*:*
 cpe:2.3:a:commvault:commvault:*:*:*:*:*:*:*:*
+cpe:2.3:a:commvault:commvault_cloud:*:*:*:*:*:*:*:*
 cpe:2.3:a:commvault:continuous_data_replicator:*:*:*:*:*:*:*:*
 cpe:2.3:a:commvault:continuous_data_replicator_vss_provider:*:*:*:*:*:*:*:*
 cpe:2.3:a:commvault:edge:*:*:*:*:*:*:*:*
@@ -15668,6 +15688,7 @@ cpe:2.3:a:cxbsoft:post-office:*:*:*:*:*:*:*:*
 cpe:2.3:a:cxbsoft:url-shorting:*:*:*:*:*:*:*:*
 cpe:2.3:a:cxong:tinydir:*:*:*:*:*:*:*:*
 cpe:2.3:a:cxuu:cxuucms:*:*:*:*:*:*:*:*
+cpe:2.3:a:cxworld:capframex:*:*:*:*:*:*:*:*
 cpe:2.3:a:cyan_soft:cyanprintip_basic:*:*:*:*:*:*:*:*
 cpe:2.3:a:cyan_soft:cyanprintip_easy_opi:*:*:*:*:*:*:*:*
 cpe:2.3:a:cyan_soft:cyanprintip_professional:*:*:*:*:*:*:*:*
@@ -17357,6 +17378,7 @@ cpe:2.3:a:detronetdip:e-commerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:deutsche_post:stampit_web:*:*:*:*:*:*:*:*
 cpe:2.3:a:deutschepost:mailoptimizer:*:*:*:*:*:*:*:*
 cpe:2.3:a:dev-editor:dev-editor:*:*:*:*:*:*:*:*
+cpe:2.3:a:dev-syphax:lanserve:*:*:*:*:*:*:*:*
 cpe:2.3:a:dev-team_typoheads:webkitpdf:*:*:*:*:*:*:*:*
 cpe:2.3:a:dev.dans-art:add_customer_for_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:dev.institute:restrict_user_access:*:*:*:*:*:*:*:*
@@ -17926,6 +17948,7 @@ cpe:2.3:a:django-basic-auth-ip-whitelist_project:django-basic-auth-ip-whitelist:
 cpe:2.3:a:django-celery-results_project:django-celery-results:*:*:*:*:*:*:*:*
 cpe:2.3:a:django-cms:django_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:django-epiceditor_project:django-epiceditor:*:*:*:*:*:*:*:*
+cpe:2.3:a:django-files:django-files:*:*:*:*:*:*:*:*
 cpe:2.3:a:django-filter_project:django-filter:*:*:*:*:*:*:*:*
 cpe:2.3:a:django-haystack:django-haystack:*:*:*:*:*:*:*:*
 cpe:2.3:a:django-helpdesk_project:django-helpdesk:*:*:*:*:*:*:*:*
@@ -18251,6 +18274,7 @@ cpe:2.3:a:dolphin-browser:dolphin_for_pad:*:*:*:*:*:*:*:*
 cpe:2.3:a:dolphin:dolphin_browser:*:*:*:*:*:*:*:*
 cpe:2.3:a:dolphinphp:dolphinphp:*:*:*:*:*:*:*:*
 cpe:2.3:a:dolphinphp_project:dolphinphp:*:*:*:*:*:*:*:*
+cpe:2.3:a:dolthub:dolt:*:*:*:*:*:*:*:*
 cpe:2.3:a:dolusoft:omaspot:*:*:*:*:*:*:*:*
 cpe:2.3:a:dom-iterator:dom-iterator:*:*:*:*:*:*:*:*
 cpe:2.3:a:dom4j_project:dom4j:*:*:*:*:*:*:*:*
@@ -19026,6 +19050,7 @@ cpe:2.3:a:e-lins:h820:*:*:*:*:*:*:*:*
 cpe:2.3:a:e-lins:h820q0:*:*:*:*:*:*:*:*
 cpe:2.3:a:e-lins:h820q:*:*:*:*:*:*:*:*
 cpe:2.3:a:e-lins:h900:*:*:*:*:*:*:*:*
+cpe:2.3:a:e-m-b-a:emba:*:*:*:*:*:*:*:*
 cpe:2.3:a:e-mail_extractor:e-mail_extractor:*:*:*:*:*:*:*:*
 cpe:2.3:a:e-merge:e-merge_winace:*:*:*:*:*:*:*:*
 cpe:2.3:a:e-merge:unace:*:*:*:*:*:*:*:*
@@ -19544,6 +19569,7 @@ cpe:2.3:a:edac-utils_project:edac-utils:*:*:*:*:*:*:*:*
 cpe:2.3:a:edatcat:edatcat_shopping_cart_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:edb-debugger_project:edb-debugger:*:*:*:*:*:*:*:*
 cpe:2.3:a:eddtoken_project:eddtoken:*:*:*:*:*:*:*:*
+cpe:2.3:a:eddycjy:go-gin-example:*:*:*:*:*:*:*:*
 cpe:2.3:a:eddyverbruggen:cordova-plugin-x-socialsharing:*:*:*:*:*:*:*:*
 cpe:2.3:a:edetw:u-office_force:*:*:*:*:*:*:*:*
 cpe:2.3:a:edex-ui_project:edex-ui:*:*:*:*:*:*:*:*
@@ -21291,6 +21317,7 @@ cpe:2.3:a:everest_poker_project:everest_poker:*:*:*:*:*:*:*:*
 cpe:2.3:a:everestthemes:arya_multipurpose:*:*:*:*:*:*:*:*
 cpe:2.3:a:everestthemes:arya_multipurpose_theme:*:*:*:*:*:*:*:*
 cpe:2.3:a:everestthemes:everest_backup:*:*:*:*:*:*:*:*
+cpe:2.3:a:everestthemes:everest_backup_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:everestthemes:everest_news:*:*:*:*:*:*:*:*
 cpe:2.3:a:everestthemes:gucherry_blog:*:*:*:*:*:*:*:*
 cpe:2.3:a:everestthemes:mocho_blog:*:*:*:*:*:*:*:*
@@ -22246,6 +22273,8 @@ cpe:2.3:a:fantomas42:django-blog-zinnia:*:*:*:*:*:*:*:*
 cpe:2.3:a:fanuc:roboguide:*:*:*:*:*:*:*:*
 cpe:2.3:a:fanucamerica:robotics_virtual_robot_controller:*:*:*:*:*:*:*:*
 cpe:2.3:a:fanupdate:fanupdate:*:*:*:*:*:*:*:*
+cpe:2.3:a:fanvil:i16s:*:*:*:*:*:*:*:*
+cpe:2.3:a:fanvil:v64:*:*:*:*:*:*:*:*
 cpe:2.3:a:faplanet_project:faplanet:*:*:*:*:*:*:*:*
 cpe:2.3:a:fapolicyd_project:fapolicyd:*:*:*:*:*:*:*:*
 cpe:2.3:a:faq-frequenty_asked_questions_project:faq-frequently_asked_questions:*:*:*:*:*:*:*:*
@@ -22675,6 +22704,7 @@ cpe:2.3:a:file_transfer_ifamily_project:file_transfer_ifamily:*:*:*:*:*:*:*:*
 cpe:2.3:a:file_upload_manager:file_upload_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:filebased:guestbook:*:*:*:*:*:*:*:*
 cpe:2.3:a:filebroker_project:filebroker:*:*:*:*:*:*:*:*
+cpe:2.3:a:filebrowser:file_browser:*:*:*:*:*:*:*:*
 cpe:2.3:a:filebrowser:filebrowser:*:*:*:*:*:*:*:*
 cpe:2.3:a:filebrowser_project:filebrowser:*:*:*:*:*:*:*:*
 cpe:2.3:a:filebrowserquantum:filebrowser_quantum:*:*:*:*:*:*:*:*
@@ -23834,6 +23864,7 @@ cpe:2.3:a:freeftpd:freeftpd:*:*:*:*:*:*:*:*
 cpe:2.3:a:freeguppy:guppy:*:*:*:*:*:*:*:*
 cpe:2.3:a:freehost:freehost:*:*:*:*:*:*:*:*
 cpe:2.3:a:freehtmldesigns:site_offline:*:*:*:*:*:*:*:*
+cpe:2.3:a:freeimage:freeimage:*:*:*:*:*:*:*:*
 cpe:2.3:a:freeimage_project:freeimage:*:*:*:*:*:*:*:*
 cpe:2.3:a:freeipa:freeipa:*:*:*:*:*:*:*:*
 cpe:2.3:a:freekrai.net:my_amazon_store_manager:*:*:*:*:*:*:*:*
@@ -26388,6 +26419,7 @@ cpe:2.3:a:gotowp:gotowp:*:*:*:*:*:*:*:*
 cpe:2.3:a:gotribe:gotribe-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:gotribe:gotribe:*:*:*:*:*:*:*:*
 cpe:2.3:a:gots:civa:*:*:*:*:*:*:*:*
+cpe:2.3:a:gotson:komga:*:*:*:*:*:*:*:*
 cpe:2.3:a:gouae:dwd_realty:*:*:*:*:*:*:*:*
 cpe:2.3:a:gougucms:gougucms:*:*:*:*:*:*:*:*
 cpe:2.3:a:gougucms:pythagorean_oa_office_system:*:*:*:*:*:*:*:*
@@ -26720,6 +26752,7 @@ cpe:2.3:a:groupsession:groupsession:*:*:*:*:*:*:*:*
 cpe:2.3:a:groupsession:groupsession_bycloud:*:*:*:*:*:*:*:*
 cpe:2.3:a:groupsession:groupsession_zion:*:*:*:*:*:*:*:*
 cpe:2.3:a:growatt:cloud_portal:*:*:*:*:*:*:*:*
+cpe:2.3:a:growchief:growchief:*:*:*:*:*:*:*:*
 cpe:2.3:a:growl_project:growl:*:*:*:*:*:*:*:*
 cpe:2.3:a:growth:growthexperiments:*:*:*:*:*:*:*:*
 cpe:2.3:a:growth:ispmanager:*:*:*:*:*:*:*:*
@@ -26868,6 +26901,7 @@ cpe:2.3:a:guillaume_fontaine:php_rrd_browser:*:*:*:*:*:*:*:*
 cpe:2.3:a:guillaume_gauvrit:pyshop:*:*:*:*:*:*:*:*
 cpe:2.3:a:guillaume_meister:php_spammanager:*:*:*:*:*:*:*:*
 cpe:2.3:a:guillaumegardey:biborb:*:*:*:*:*:*:*:*
+cpe:2.3:a:guillaumepotier:validator.js:*:*:*:*:*:*:*:*
 cpe:2.3:a:guillemantdavid:full_auto_tags_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:guillermo_vargas:com_xmap:*:*:*:*:*:*:*:*
 cpe:2.3:a:guimard:apache\:\:session\:\:generate\:\:sha256:*:*:*:*:*:*:*:*
@@ -27651,6 +27685,7 @@ cpe:2.3:a:helm:helm:*:*:*:*:*:*:*:*
 cpe:2.3:a:helm_hosting:helm_hosting_control_panel:*:*:*:*:*:*:*:*
 cpe:2.3:a:helmet_store_showroom_project:helmet_store_showroom:*:*:*:*:*:*:*:*
 cpe:2.3:a:helmet_store_showroom_site_project:helmet_store_showroom_site:*:*:*:*:*:*:*:*
+cpe:2.3:a:helmetjs:helmet:*:*:*:*:*:*:*:*
 cpe:2.3:a:helmholz:myrex24.virtual:*:*:*:*:*:*:*:*
 cpe:2.3:a:helmholz:myrex24:*:*:*:*:*:*:*:*
 cpe:2.3:a:helmholz:myrex24_v2:*:*:*:*:*:*:*:*
@@ -28407,6 +28442,7 @@ cpe:2.3:a:honor:pc_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:honor:phoneservice:*:*:*:*:*:*:*:*
 cpe:2.3:a:honzaskypala:zalomeni:*:*:*:*:*:*:*:*
 cpe:2.3:a:hookturn:advanced_forms_for_acf:*:*:*:*:*:*:*:*
+cpe:2.3:a:hooparam:ownphotos:*:*:*:*:*:*:*:*
 cpe:2.3:a:hoosk:hoosk:*:*:*:*:*:*:*:*
 cpe:2.3:a:hoosoft:hoo_addons_for_elementor:*:*:*:*:*:*:*:*
 cpe:2.3:a:hoosoft:magee_shortcodes:*:*:*:*:*:*:*:*
@@ -29715,6 +29751,7 @@ cpe:2.3:a:httrack:httrack:*:*:*:*:*:*:*:*
 cpe:2.3:a:httrack:winhttrack:*:*:*:*:*:*:*:*
 cpe:2.3:a:hu-manity:cookie_notice_\&_compliance_for_gdpr_\/_ccpa:*:*:*:*:*:*:*:*
 cpe:2.3:a:hu60:hu60wap6:*:*:*:*:*:*:*:*
+cpe:2.3:a:hua1995116:webchat:*:*:*:*:*:*:*:*
 cpe:2.3:a:huajay:easy_test_online_learning_and_testing_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:huaju:easytest_online_learning_test_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:huakecms:huakecms:*:*:*:*:*:*:*:*
@@ -29912,6 +29949,7 @@ cpe:2.3:a:humansignal:label_studio_ml_backend:*:*:*:*:*:*:*:*
 cpe:2.3:a:humayun_shabbir:php-cms_project:*:*:*:*:*:*:*:*
 cpe:2.3:a:humayun_shabbir_bhutta:asp_product_catalog:*:*:*:*:*:*:*:*
 cpe:2.3:a:humhub:calendar:*:*:*:*:*:*:*:*
+cpe:2.3:a:humhub:cfiles:*:*:*:*:*:*:*:*
 cpe:2.3:a:humhub:custom_pages:*:*:*:*:*:*:*:*
 cpe:2.3:a:humhub:files:*:*:*:*:*:*:*:*
 cpe:2.3:a:humhub:humhub:*:*:*:*:*:*:*:*
@@ -31988,6 +32026,7 @@ cpe:2.3:a:imo:imo:*:*:*:*:*:*:*:*
 cpe:2.3:a:imoonlab:yolov13:*:*:*:*:*:*:*:*
 cpe:2.3:a:imop:long:*:*:*:*:*:*:*:*
 cpe:2.3:a:imotta:pyrmont_plugin:*:*:*:*:*:*:*:*
+cpe:2.3:a:imou:lc-ta4d:*:*:*:*:*:*:*:*
 cpe:2.3:a:imoulife:imou_go:*:*:*:*:*:*:*:*
 cpe:2.3:a:imoulife:imou_life:*:*:*:*:*:*:*:*
 cpe:2.3:a:imoulife:life:*:*:*:*:*:*:*:*
@@ -32048,6 +32087,7 @@ cpe:2.3:a:in2code:powermail:*:*:*:*:*:*:*:*
 cpe:2.3:a:in4velocity:in4suite_erp:*:*:*:*:*:*:*:*
 cpe:2.3:a:inactive_user_deleter_project:inactive_user_deleter:*:*:*:*:*:*:*:*
 cpe:2.3:a:inageya:inageya:*:*:*:*:*:*:*:*
+cpe:2.3:a:inaka:katana_code:*:*:*:*:*:*:*:*
 cpe:2.3:a:inatronic:drivedeck:*:*:*:*:*:*:*:*
 cpe:2.3:a:inavitas:solar_log:*:*:*:*:*:*:*:*
 cpe:2.3:a:inbit:inbit_messenger:*:*:*:*:*:*:*:*
@@ -33593,6 +33633,7 @@ cpe:2.3:a:invitation_project:invitation:*:*:*:*:*:*:*:*
 cpe:2.3:a:invite_anyone_project:invite_anyone:*:*:*:*:*:*:*:*
 cpe:2.3:a:invitebox:invitebox:*:*:*:*:*:*:*:*
 cpe:2.3:a:invohost:invohost:*:*:*:*:*:*:*:*
+cpe:2.3:a:invoice_ninja:invoice_ninja:*:*:*:*:*:*:*:*
 cpe:2.3:a:invoice_project:invoice:*:*:*:*:*:*:*:*
 cpe:2.3:a:invoiceninja:invoice_ninja:*:*:*:*:*:*:*:*
 cpe:2.3:a:invoiceplane:invoiceplane:*:*:*:*:*:*:*:*
@@ -33869,6 +33910,7 @@ cpe:2.3:a:irssi:buf.pl:*:*:*:*:*:*:*:*
 cpe:2.3:a:irssi:docker_image:*:*:*:*:*:*:*:*
 cpe:2.3:a:irssi:irssi:*:*:*:*:*:*:*:*
 cpe:2.3:a:irssi_docker_project:irssi_docker:*:*:*:*:*:*:*:*
+cpe:2.3:a:irsync:irsync:*:*:*:*:*:*:*:*
 cpe:2.3:a:irzip_project:irzip:*:*:*:*:*:*:*:*
 cpe:2.3:a:is-http2_project:is-http2:*:*:*:*:*:*:*:*
 cpe:2.3:a:is-my-json-valid_project:is-my-json-valid:*:*:*:*:*:*:*:*
@@ -34140,6 +34182,7 @@ cpe:2.3:a:itsourcecode:information_system_society_membership_system:*:*:*:*:*:*:
 cpe:2.3:a:itsourcecode:insurance_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:laravel_accounting_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:laravel_property_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:itsourcecode:laundry_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:laundry_management_system_project_in_php_with_source_code:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:learning_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:learning_management_system_project_in_php:*:*:*:*:*:*:*:*
@@ -36002,6 +36045,7 @@ cpe:2.3:a:jonijnm:com_kide:*:*:*:*:*:*:*:*
 cpe:2.3:a:jonkemp:ultimate_noindex_nofollow_tool:*:*:*:*:*:*:*:*
 cpe:2.3:a:jonschlinkert:anymatch:*:*:*:*:*:*:*:*
 cpe:2.3:a:jonschlinkert:braces:*:*:*:*:*:*:*:*
+cpe:2.3:a:jonschlinkert:gray-matter:*:*:*:*:*:*:*:*
 cpe:2.3:a:jonschlinkert:micromatch:*:*:*:*:*:*:*:*
 cpe:2.3:a:jonschlinkert:parse-git-config:*:*:*:*:*:*:*:*
 cpe:2.3:a:jonschlinkert:picomatch:*:*:*:*:*:*:*:*
@@ -36462,6 +36506,7 @@ cpe:2.3:a:jsforce:jsforce:*:*:*:*:*:*:*:*
 cpe:2.3:a:jsgui-lang-essentials_project:jsgui-lang-essentials:*:*:*:*:*:*:*:*
 cpe:2.3:a:jshamcrest_project:jshamcrest:*:*:*:*:*:*:*:*
 cpe:2.3:a:jshelpdesk:jshelpdesk:*:*:*:*:*:*:*:*
+cpe:2.3:a:jshemas:opengraphscraper:*:*:*:*:*:*:*:*
 cpe:2.3:a:jshop_e-commerce:jshop_professional:*:*:*:*:*:*:*:*
 cpe:2.3:a:jshop_e-commerce:jshop_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:jsish:jsish:*:*:*:*:*:*:*:*
@@ -37179,6 +37224,7 @@ cpe:2.3:a:katacontainers:runtime:*:*:*:*:*:*:*:*
 cpe:2.3:a:katalog.hurricane:katalog_stron_hurricane:*:*:*:*:*:*:*:*
 cpe:2.3:a:katalog_plyt_audio:katalog_plyt_audio:*:*:*:*:*:*:*:*
 cpe:2.3:a:katan:web_server:*:*:*:*:*:*:*:*
+cpe:2.3:a:katanemo:plano:*:*:*:*:*:*:*:*
 cpe:2.3:a:kate_mobile:vk_kate_mobile:*:*:*:*:*:*:*:*
 cpe:2.3:a:katello:katello-configure:*:*:*:*:*:*:*:*
 cpe:2.3:a:katello:katello:*:*:*:*:*:*:*:*
@@ -37211,6 +37257,7 @@ cpe:2.3:a:kayako:samourai:*:*:*:*:*:*:*:*
 cpe:2.3:a:kayako:supportsuite:*:*:*:*:*:*:*:*
 cpe:2.3:a:kayalang:kaya:*:*:*:*:*:*:*:*
 cpe:2.3:a:kayastudio:kaya_qr_code_generator:*:*:*:*:*:*:*:*
+cpe:2.3:a:kaybi-gh:k7:*:*:*:*:*:*:*:*
 cpe:2.3:a:kaylon:powermarks:*:*:*:*:*:*:*:*
 cpe:2.3:a:kayrasoft:kayrasoft:*:*:*:*:*:*:*:*
 cpe:2.3:a:kaysongroup:php_event_calendar:*:*:*:*:*:*:*:*
@@ -37685,6 +37732,7 @@ cpe:2.3:a:kingstemple:the_king\'s_temple_church_website:*:*:*:*:*:*:*:*
 cpe:2.3:a:kingston:fury_ctrl_rgb_control_software:*:*:*:*:*:*:*:*
 cpe:2.3:a:kinkando:dormitory-management-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:kino-kafkaesque:ssh-mcp-server:*:*:*:*:*:*:*:*
+cpe:2.3:a:kinode:sovereign_os:*:*:*:*:*:*:*:*
 cpe:2.3:a:kinsey:infor-lawson:*:*:*:*:*:*:*:*
 cpe:2.3:a:kinson_chan_charray:cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:kiosklogix:designerpro:*:*:*:*:*:*:*:*
@@ -37824,6 +37872,7 @@ cpe:2.3:a:knot-dns:knot_dns:*:*:*:*:*:*:*:*
 cpe:2.3:a:knot-resolver:knot_resolver:*:*:*:*:*:*:*:*
 cpe:2.3:a:knovos:discovery:*:*:*:*:*:*:*:*
 cpe:2.3:a:knowage-suite:knowage:*:*:*:*:*:*:*:*
+cpe:2.3:a:knowagelabs:knowage-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:knowband:one_page_checkout\,_social_login_\&_mailchimp:*:*:*:*:*:*:*:*
 cpe:2.3:a:knowband:spinwheel:*:*:*:*:*:*:*:*
 cpe:2.3:a:knowband:supercheckout:*:*:*:*:*:*:*:*
@@ -37865,6 +37914,7 @@ cpe:2.3:a:kobi_zamir:pyfribidi:*:*:*:*:*:*:*:*
 cpe:2.3:a:kobzarev:index_now:*:*:*:*:*:*:*:*
 cpe:2.3:a:kochm:mendeley_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:kochsuite_component:kochsuite_component:*:*:*:*:*:*:*:*
+cpe:2.3:a:kocoro-lab:shannon:*:*:*:*:*:*:*:*
 cpe:2.3:a:kodak:image_viewer:*:*:*:*:*:*:*:*
 cpe:2.3:a:kodak:insite:*:*:*:*:*:*:*:*
 cpe:2.3:a:kodcloud:kodbox:*:*:*:*:*:*:*:*
@@ -37897,6 +37947,7 @@ cpe:2.3:a:kohanaframework:kohana:*:*:*:*:*:*:*:*
 cpe:2.3:a:kohsei-works:yes\/no_chart:*:*:*:*:*:*:*:*
 cpe:2.3:a:kohya_ss:kohya_ss:*:*:*:*:*:*:*:*
 cpe:2.3:a:koji_project:koji:*:*:*:*:*:*:*:*
+cpe:2.3:a:kojou116-eng:system:*:*:*:*:*:*:*:*
 cpe:2.3:a:kokke:tiny-regex-c:*:*:*:*:*:*:*:*
 cpe:2.3:a:kokoroe_members_card_project:kokoroe_members_card:*:*:*:*:*:*:*:*
 cpe:2.3:a:kokuyo:camiapp:*:*:*:*:*:*:*:*
@@ -38658,6 +38709,7 @@ cpe:2.3:a:leira:roles_\&_capabilities:*:*:*:*:*:*:*:*
 cpe:2.3:a:leiyuxi:cy-fast:*:*:*:*:*:*:*:*
 cpe:2.3:a:leksbot:leksbot:*:*:*:*:*:*:*:*
 cpe:2.3:a:lektor:lektor:*:*:*:*:*:*:*:*
+cpe:2.3:a:lelong182:filemanager:*:*:*:*:*:*:*:*
 cpe:2.3:a:lemeconsultoria:galera:*:*:*:*:*:*:*:*
 cpe:2.3:a:lemocms:lemocms:*:*:*:*:*:*:*:*
 cpe:2.3:a:lemon-s_php:gazou_bbs_plus:*:*:*:*:*:*:*:*
@@ -39157,6 +39209,7 @@ cpe:2.3:a:libsass:libsass:*:*:*:*:*:*:*:*
 cpe:2.3:a:libsbc_project:libsbc:*:*:*:*:*:*:*:*
 cpe:2.3:a:libsbml_project:libsbml:*:*:*:*:*:*:*:*
 cpe:2.3:a:libsbmlsim_project:libsbmlsim:*:*:*:*:*:*:*:*
+cpe:2.3:a:libsdl-org:sdl_image:*:*:*:*:*:*:*:*
 cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*
 cpe:2.3:a:libsdl:sdl2_image:*:*:*:*:*:*:*:*
 cpe:2.3:a:libsdl:sdl:*:*:*:*:*:*:*:*
@@ -39458,6 +39511,7 @@ cpe:2.3:a:linkz_pro:linkz_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:linley_henzell:crawl:*:*:*:*:*:*:*:*
 cpe:2.3:a:linley_henzell:dungeon_crawl:*:*:*:*:*:*:*:*
 cpe:2.3:a:linlinjava:litemall:*:*:*:*:*:*:*:*
+cpe:2.3:a:linnovate:mean:*:*:*:*:*:*:*:*
 cpe:2.3:a:linotp:linotp:*:*:*:*:*:*:*:*
 cpe:2.3:a:linotp:virtual_appliance:*:*:*:*:*:*:*:*
 cpe:2.3:a:linpha:linpha:*:*:*:*:*:*:*:*
@@ -40396,6 +40450,7 @@ cpe:2.3:a:lws:lws_tools:*:*:*:*:*:*:*:*
 cpe:2.3:a:lxde:gpicview:*:*:*:*:*:*:*:*
 cpe:2.3:a:lxde:lightweight_x11_desktop_environment:*:*:*:*:*:*:*:*
 cpe:2.3:a:lxdm_project:lxdm:*:*:*:*:*:*:*:*
+cpe:2.3:a:lxf746:any-auto-register:*:*:*:*:*:*:*:*
 cpe:2.3:a:lxlabs:hypervm:*:*:*:*:*:*:*:*
 cpe:2.3:a:lxml:lxml:*:*:*:*:*:*:*:*
 cpe:2.3:a:lxr_project:lxr:*:*:*:*:*:*:*:*
@@ -40426,6 +40481,7 @@ cpe:2.3:a:lynxtechnology:twonky_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:lyonbros:turtl:*:*:*:*:*:*:*:*
 cpe:2.3:a:lyrasis:dspace:*:*:*:*:*:*:*:*
 cpe:2.3:a:lyrasis:fcrepo:*:*:*:*:*:*:*:*
+cpe:2.3:a:lyrictian:gin-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:lyricvideocreator:lyric_video_creator:*:*:*:*:*:*:*:*
 cpe:2.3:a:lyrion:lyrion_music_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:lyris:list_manager:*:*:*:*:*:*:*:*
@@ -40569,6 +40625,7 @@ cpe:2.3:a:madipass:madipass_martinique:*:*:*:*:*:*:*:*
 cpe:2.3:a:madiri_salman_aashish:user-drop-down-roles-in-registration:*:*:*:*:*:*:*:*
 cpe:2.3:a:madirisalmanaashish:adding_drop_down_roles_in_registration:*:*:*:*:*:*:*:*
 cpe:2.3:a:madirish_webmail:madirish_webmail:*:*:*:*:*:*:*:*
+cpe:2.3:a:madong-code:madong-admin-saas:*:*:*:*:*:*:*:*
 cpe:2.3:a:madrasthemes:mas_companies_for_wp_job_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:madrasthemes:mas_elementor:*:*:*:*:*:*:*:*
 cpe:2.3:a:madrasthemes:mas_static_content:*:*:*:*:*:*:*:*
@@ -41591,6 +41648,8 @@ cpe:2.3:a:matti_kiviharju:rekry_component:*:*:*:*:*:*:*:*
 cpe:2.3:a:mattias_hutterer:taxonomy_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:mattiebee:dye:*:*:*:*:*:*:*:*
 cpe:2.3:a:mattmckenny:stout_google_calendar:*:*:*:*:*:*:*:*
+cpe:2.3:a:mattn:http-server:*:*:*:*:*:*:*:*
+cpe:2.3:a:mattpocock:sandcastle:*:*:*:*:*:*:*:*
 cpe:2.3:a:mattroyal:woocommerce_maintenance_mode:*:*:*:*:*:*:*:*
 cpe:2.3:a:matts_whois:matts_whois:*:*:*:*:*:*:*:*
 cpe:2.3:a:matu:matu_ftp:*:*:*:*:*:*:*:*
@@ -42824,6 +42883,7 @@ cpe:2.3:a:microsoft:.net_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:.net_windows_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:20007_office_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:365:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:365_agents_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:365_apps:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:365_copilot:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:365_copilot_chat:*:*:*:*:*:*:*:*
@@ -42866,6 +42926,7 @@ cpe:2.3:a:microsoft:asp.net_model_view_controller:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:asp.net_mvc:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:asp.net_signalr:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:asp.net_webpages:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:aspire_cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:aspnetcore:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:atlas_framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:authentication_library:*:*:*:*:*:*:*:*
@@ -42876,6 +42937,7 @@ cpe:2.3:a:microsoft:av1_video_extension:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure-iot-sdk-c:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure-storage-blob-batch:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure-umqtt-c:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:azure.storage.blobs:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure\/msal-node:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_active_directory:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_active_directory_b2c:*:*:*:*:*:*:*:*
@@ -42945,6 +43007,7 @@ cpe:2.3:a:microsoft:azure_database_for_postgresql_flexible_server:*:*:*:*:*:*:*:
 cpe:2.3:a:microsoft:azure_databricks:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_devops:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_devops_cli:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:azure_devops_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_devtest_labs:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_diagnostics:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_diagnostics_\(lad\):*:*:*:*:*:*:*:*
@@ -42988,6 +43051,7 @@ cpe:2.3:a:microsoft:azure_log_analytics_nozzle:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_logic_apps:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_machine_learning:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_machine_learning_software_development_kit:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:azure_managed_grafana:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_managed_instance_for_apache_cassandra:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_managed_redis:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_marketplace:*:*:*:*:*:*:*:*
@@ -43239,8 +43303,6 @@ cpe:2.3:a:microsoft:host_integration_server_2004:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:host_integration_server_2006:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:hotmail:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:hpc_pack:*:*:*:*:*:*:*:*
-cpe:2.3:a:microsoft:hpc_pack_2016:*:*:*:*:*:*:*:*
-cpe:2.3:a:microsoft:hpc_pack_2019:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:html_help:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:html_help_workshop:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:hyperlink_object_library:*:*:*:*:*:*:*:*
@@ -43248,6 +43310,7 @@ cpe:2.3:a:microsoft:icm_color_management_module:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:identity_linux_broker:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:identity_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:identity_model:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:identity_web:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:identitymodel:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:identitymodel_extensions:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:ie:*:*:*:*:*:*:*:*
@@ -43305,12 +43368,14 @@ cpe:2.3:a:microsoft:malware_protection_engine:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:malware_protection_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:management_odata_iis_extension:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:maven_for_java:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:mcp_gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:media_foundation_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:media_player:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:message_compiler:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:message_queuing:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:messenger_plus\!_live:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:metadirectory_services:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.aspnetcore.authentication.negotiate:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.identity.ui:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.abstractions:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.apiexplorer:*:*:*:*:*:*:*:*
@@ -43327,6 +43392,8 @@ cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.viewfeatures:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc.webapicompatshim:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.mvc:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.server.httpsys:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.aspnetcore.signalr.common:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.aspnetcore.signalr.core:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.signalr.stackexchangeredis:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.aspnetcore.webutilities:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.data.odata:*:*:*:*:*:*:*:*
@@ -43335,6 +43402,7 @@ cpe:2.3:a:microsoft:microsoft.diagnostics.runtime:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.dotnet.hotreload.watch.aspire:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.extensions.validation:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.powershell.archive:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.testplatform.cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft_365:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft_advertising_universal_event_tracking:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft_data_access_components:*:*:*:*:*:*:*:*
@@ -43702,6 +43770,7 @@ cpe:2.3:a:microsoft:visual_studio_tools_for_applications_2019:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:visual_studio_tools_for_applications_2019_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:visual_studio_tools_for_applications_2022:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:visual_studio_tools_for_applications_2022_sdk:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:vm_conversion:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:vm_repair:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:vp9_video_extensions:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:vscode-kubernetes-tools:*:*:*:*:*:*:*:*
@@ -44022,6 +44091,7 @@ cpe:2.3:a:mindskip:xzs-mysql:*:*:*:*:*:*:*:*
 cpe:2.3:a:mindskip:xzs:*:*:*:*:*:*:*:*
 cpe:2.3:a:mindspore:mindspore:*:*:*:*:*:*:*:*
 cpe:2.3:a:mindstellar:osclass:*:*:*:*:*:*:*:*
+cpe:2.3:a:mindstellar:shopclass:*:*:*:*:*:*:*:*
 cpe:2.3:a:mindstien:my_geo_posts_free:*:*:*:*:*:*:*:*
 cpe:2.3:a:mindstorm:smartftp_daemon:*:*:*:*:*:*:*:*
 cpe:2.3:a:mindtouch:dekiwiki:*:*:*:*:*:*:*:*
@@ -44875,6 +44945,7 @@ cpe:2.3:a:mongodb:database_tools:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:entity_framework_core_provider:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:go_driver:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:java_driver:*:*:*:*:*:*:*:*
+cpe:2.3:a:mongodb:jdbc_driver:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:js-bson:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:kubernetes_operator:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:laravel_mongodb:*:*:*:*:*:*:*:*
@@ -44882,6 +44953,7 @@ cpe:2.3:a:mongodb:libbson:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:libmongocrypt:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:mongo_crypt_v1.so:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:mongocryptd:*:*:*:*:*:*:*:*
+cpe:2.3:a:mongodb:mongodb.libmongocrypt:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:mongodb:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:mongodb_client_encryption:*:*:*:*:*:*:*:*
 cpe:2.3:a:mongodb:mongodb_enterprise_kubernetes_operator:*:*:*:*:*:*:*:*
@@ -45379,6 +45451,7 @@ cpe:2.3:a:msaad1999:klik_socialmediawebsite:*:*:*:*:*:*:*:*
 cpe:2.3:a:msaad1999:php-login-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:msaifulcsse:ticket-travel-management-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:mscdex:ssh2:*:*:*:*:*:*:*:*
+cpe:2.3:a:mscdexssh2_project:ssh2:*:*:*:*:*:*:*:*
 cpe:2.3:a:mscsoftware:msc_nastran:*:*:*:*:*:*:*:*
 cpe:2.3:a:msearch:unicode_msearch:*:*:*:*:*:*:*:*
 cpe:2.3:a:msedgeredirect_project:msedgeredirect:*:*:*:*:*:*:*:*
@@ -45392,6 +45465,7 @@ cpe:2.3:a:msi:app_player:*:*:*:*:*:*:*:*
 cpe:2.3:a:msi:center:*:*:*:*:*:*:*:*
 cpe:2.3:a:msi:center_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:msi:dragon_center:*:*:*:*:*:*:*:*
+cpe:2.3:a:msi:gaming_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:msi:micro-star_international_feature_navigator:*:*:*:*:*:*:*:*
 cpe:2.3:a:msi:true_color:*:*:*:*:*:*:*:*
 cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*
@@ -45993,6 +46067,7 @@ cpe:2.3:a:nablarch_project:nablarch:*:*:*:*:*:*:*:*
 cpe:2.3:a:nabocorp:nabopoll:*:*:*:*:*:*:*:*
 cpe:2.3:a:nac:nacpremium:*:*:*:*:*:*:*:*
 cpe:2.3:a:nac_telecommunication_systems:nacpremium:*:*:*:*:*:*:*:*
+cpe:2.3:a:naccl:nblog:*:*:*:*:*:*:*:*
 cpe:2.3:a:nadeo:game_engine:*:*:*:*:*:*:*:*
 cpe:2.3:a:nadeo:trackmania:*:*:*:*:*:*:*:*
 cpe:2.3:a:nadeo:virtual_skipper:*:*:*:*:*:*:*:*
@@ -46941,6 +47016,7 @@ cpe:2.3:a:netflixtech:wp_autocomplete_search:*:*:*:*:*:*:*:*
 cpe:2.3:a:netforo:netforo:*:*:*:*:*:*:*:*
 cpe:2.3:a:netfortis:trixbox:*:*:*:*:*:*:*:*
 cpe:2.3:a:netfortris:trixbox:*:*:*:*:*:*:*:*
+cpe:2.3:a:netfoundry:ziti_admin_console:*:*:*:*:*:*:*:*
 cpe:2.3:a:netfoundry:zrok:*:*:*:*:*:*:*:*
 cpe:2.3:a:netfrontlife:netfront_life_browser:*:*:*:*:*:*:*:*
 cpe:2.3:a:netfunkdesign:adbuddy\+_\(adblocker_detection\):*:*:*:*:*:*:*:*
@@ -47023,6 +47099,7 @@ cpe:2.3:a:netiq:snmp_trap_receiver:*:*:*:*:*:*:*:*
 cpe:2.3:a:netiq:unix_agent_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:netiq:unix_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:netis:eap930:*:*:*:*:*:*:*:*
+cpe:2.3:a:netis:nc63:*:*:*:*:*:*:*:*
 cpe:2.3:a:netis:wf2409e:*:*:*:*:*:*:*:*
 cpe:2.3:a:netjapan:tsushima_travel_guide:*:*:*:*:*:*:*:*
 cpe:2.3:a:netjuke:netjuke:*:*:*:*:*:*:*:*
@@ -47455,6 +47532,7 @@ cpe:2.3:a:nexusjnr:jbook:*:*:*:*:*:*:*:*
 cpe:2.3:a:nexusphp:nexusphp:*:*:*:*:*:*:*:*
 cpe:2.3:a:nexusphp_project:nexusphp:*:*:*:*:*:*:*:*
 cpe:2.3:a:nexxuscoin:nexxustoken:*:*:*:*:*:*:*:*
+cpe:2.3:a:nfdump:nfdump:*:*:*:*:*:*:*:*
 cpe:2.3:a:nfdump_project:nfdump:*:*:*:*:*:*:*:*
 cpe:2.3:a:nfec.de:rechnungszentrale:*:*:*:*:*:*:*:*
 cpe:2.3:a:nfine:nfine_rapid_development_platform:*:*:*:*:*:*:*:*
@@ -48818,6 +48896,7 @@ cpe:2.3:a:oasys_project:oasys:*:*:*:*:*:*:*:*
 cpe:2.3:a:oasyssoft:e-business_designer:*:*:*:*:*:*:*:*
 cpe:2.3:a:oatmeal_studios:mail_file:*:*:*:*:*:*:*:*
 cpe:2.3:a:oatpp:oat\+\+:*:*:*:*:*:*:*:*
+cpe:2.3:a:oatpp:oatpp:*:*:*:*:*:*:*:*
 cpe:2.3:a:oauth-ruby_project:oauth-ruby:*:*:*:*:*:*:*:*
 cpe:2.3:a:oauth2-server_project:oauth2-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:oauth2_proxy_project:oauth2_proxy:*:*:*:*:*:*:*:*
@@ -49449,7 +49528,6 @@ cpe:2.3:a:onlyoffice:google_translate:*:*:*:*:*:*:*:*
 cpe:2.3:a:onlyoffice:onlyoffice-humhub:*:*:*:*:*:*:*:*
 cpe:2.3:a:onlyoffice:onlyoffice:*:*:*:*:*:*:*:*
 cpe:2.3:a:onlyoffice:server:*:*:*:*:*:*:*:*
-cpe:2.3:a:onlyoffice:workspace:*:*:*:*:*:*:*:*
 cpe:2.3:a:onlyscript.info:online_universal_payment_system_script:*:*:*:*:*:*:*:*
 cpe:2.3:a:onnogroen:com_webeecomment:*:*:*:*:*:*:*:*
 cpe:2.3:a:onnuri_infotek:activepost_standard:*:*:*:*:*:*:*:*
@@ -49490,6 +49568,7 @@ cpe:2.3:a:oobabooga:textgen:*:*:*:*:*:*:*:*
 cpe:2.3:a:oocomments:oocomments:*:*:*:*:*:*:*:*
 cpe:2.3:a:oocx:tfplan2md:*:*:*:*:*:*:*:*
 cpe:2.3:a:oodie:odfaq:*:*:*:*:*:*:*:*
+cpe:2.3:a:oomol-lab:open-connector:*:*:*:*:*:*:*:*
 cpe:2.3:a:oomphinc:view_all_post\'s_pages:*:*:*:*:*:*:*:*
 cpe:2.3:a:oomphinc:wp_print_friendly:*:*:*:*:*:*:*:*
 cpe:2.3:a:ooohboi_steroids_for_elementor_project:ooohboi_steroids_for_elementor:*:*:*:*:*:*:*:*
@@ -49536,6 +49615,7 @@ cpe:2.3:a:open-formulieren:open-forms:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-ftpd:open-ftpd:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-gorotto:open-gorotto:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-graph_project:open-graph:*:*:*:*:*:*:*:*
+cpe:2.3:a:open-gsd:gsd-core:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-iscsi_project:open-iscsi:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-medium:open-medium_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-metadata:openmetadata:*:*:*:*:*:*:*:*
@@ -49840,6 +49920,7 @@ cpe:2.3:a:openhpi:openhpi:*:*:*:*:*:*:*:*
 cpe:2.3:a:openhwgroup:cva6:*:*:*:*:*:*:*:*
 cpe:2.3:a:openi-cms_group:openi-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:openiam:openiam:*:*:*:*:*:*:*:*
+cpe:2.3:a:openiap:iapkit:*:*:*:*:*:*:*:*
 cpe:2.3:a:openid:openid4java:*:*:*:*:*:*:*:*
 cpe:2.3:a:openid:openid:*:*:*:*:*:*:*:*
 cpe:2.3:a:openid:openid_connect:*:*:*:*:*:*:*:*
@@ -50013,6 +50094,7 @@ cpe:2.3:a:openscad:openscad:*:*:*:*:*:*:*:*
 cpe:2.3:a:opensea_project:opeansea:*:*:*:*:*:*:*:*
 cpe:2.3:a:openseamap:online_chart:*:*:*:*:*:*:*:*
 cpe:2.3:a:opensearch:observability:*:*:*:*:*:*:*:*
+cpe:2.3:a:opensearch:opensearch:*:*:*:*:*:*:*:*
 cpe:2.3:a:opensecurity:mobile_security_framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:opensef_project:opensef:*:*:*:*:*:*:*:*
 cpe:2.3:a:openser:openser:*:*:*:*:*:*:*:*
@@ -51601,6 +51683,7 @@ cpe:2.3:a:orchardcore:orchardcore:*:*:*:*:*:*:*:*
 cpe:2.3:a:orchardproject:orchard:*:*:*:*:*:*:*:*
 cpe:2.3:a:orchest:orchest:*:*:*:*:*:*:*:*
 cpe:2.3:a:orchestrated:corona_virus_\(covid-19\)_banner_\&_live_data:*:*:*:*:*:*:*:*
+cpe:2.3:a:orchestratorinc:agent-orchestrator:*:*:*:*:*:*:*:*
 cpe:2.3:a:orchid:platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:orckestra:c1_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:ordasoft:advertisement_board:*:*:*:*:*:*:*:*
@@ -51771,6 +51854,7 @@ cpe:2.3:a:orion_project:orion:*:*:*:*:*:*:*:*
 cpe:2.3:a:orion_studios:cinematicmp3:*:*:*:*:*:*:*:*
 cpe:2.3:a:orionsec:orion_ops:*:*:*:*:*:*:*:*
 cpe:2.3:a:orionserver:orion_application_server:*:*:*:*:*:*:*:*
+cpe:2.3:a:oritera:cairn:*:*:*:*:*:*:*:*
 cpe:2.3:a:orjinweb:orjinweb_e-commerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:orjinyazilim:ats_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:orjson:orjson:*:*:*:*:*:*:*:*
@@ -51987,6 +52071,8 @@ cpe:2.3:a:outsystems:lifetime_management_console:*:*:*:*:*:*:*:*
 cpe:2.3:a:outsystems:outsystems:*:*:*:*:*:*:*:*
 cpe:2.3:a:outsystems:platform_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:outsystems:service_studio:*:*:*:*:*:*:*:*
+cpe:2.3:a:outsystems:ultimate_pdf:*:*:*:*:*:*:*:*
+cpe:2.3:a:outsystems:ultimatepdf_externallogic:*:*:*:*:*:*:*:*
 cpe:2.3:a:outtheboxthemes:beam_me_up_scotty:*:*:*:*:*:*:*:*
 cpe:2.3:a:outtolunchproductions:simple_headline_rotator:*:*:*:*:*:*:*:*
 cpe:2.3:a:ovaledge:ovaledge:*:*:*:*:*:*:*:*
@@ -52074,6 +52160,7 @@ cpe:2.3:a:owndms:ownticket:*:*:*:*:*:*:*:*
 cpe:2.3:a:ownrs:ownrs:*:*:*:*:*:*:*:*
 cpe:2.3:a:owntone:owntone_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:owntone_project:owntone:*:*:*:*:*:*:*:*
+cpe:2.3:a:owntracks:recorder:*:*:*:*:*:*:*:*
 cpe:2.3:a:ows:scald:*:*:*:*:*:*:*:*
 cpe:2.3:a:ox_project:ox:*:*:*:*:*:*:*:*
 cpe:2.3:a:oxfam_australia:emergencies_personnel_information_system:*:*:*:*:*:*:*:*
@@ -52286,11 +52373,7 @@ cpe:2.3:a:paloaltonetworks:cloud_ngfw:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:common_scripts:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:cortex_xdr_agent:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:cortex_xdr_broker_vm:*:*:*:*:*:*:*:*
-cpe:2.3:a:paloaltonetworks:cortex_xsiam:*:*:*:*:*:*:*:*
-cpe:2.3:a:paloaltonetworks:cortex_xsiam_commvaultsecurityiq_marketplace:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:cortex_xsoar:*:*:*:*:*:*:*:*
-cpe:2.3:a:paloaltonetworks:cortex_xsoar_commonscripts:*:*:*:*:*:*:*:*
-cpe:2.3:a:paloaltonetworks:cortex_xsoar_commvaultsecurityiq_marketplace:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:demisto:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:expedition:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:expedition_migration_tool:*:*:*:*:*:*:*:*
@@ -52306,6 +52389,7 @@ cpe:2.3:a:paloaltonetworks:idira_privileged_session_manager_for_ssh:*:*:*:*:*:*:
 cpe:2.3:a:paloaltonetworks:idira_secrets_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:idira_secrets_manager_credential_providers:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:idira_secrets_manager_edge:*:*:*:*:*:*:*:*
+cpe:2.3:a:paloaltonetworks:microsoft_teams:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:minemeld:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:netconnect:*:*:*:*:*:*:*:*
 cpe:2.3:a:paloaltonetworks:pan-os:*:*:*:*:*:*:*:*
@@ -52730,6 +52814,7 @@ cpe:2.3:a:payload:payload:*:*:*:*:*:*:*:*
 cpe:2.3:a:payloadcms:payload:*:*:*:*:*:*:*:*
 cpe:2.3:a:paymattic:simple_payment_donations_\&_subscriptions:*:*:*:*:*:*:*:*
 cpe:2.3:a:payment_for_webform_project:payment_for_webform:*:*:*:*:*:*:*:*
+cpe:2.3:a:paymentnepal:paymentnepal-opencart:*:*:*:*:*:*:*:*
 cpe:2.3:a:paymentplugins:stripe_for_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:paymentprocessorscript:ppscript:*:*:*:*:*:*:*:*
 cpe:2.3:a:paymentsplugin:wp_full_stripe_free:*:*:*:*:*:*:*:*
@@ -54546,6 +54631,7 @@ cpe:2.3:a:pinnaclesys:pinnacle_hollywood_effects:*:*:*:*:*:*:*:*
 cpe:2.3:a:pinnaclesys:pinnacle_studio:*:*:*:*:*:*:*:*
 cpe:2.3:a:pinnaclesys:rapid:*:*:*:*:*:*:*:*
 cpe:2.3:a:pinnaclesys:studio:*:*:*:*:*:*:*:*
+cpe:2.3:a:pinpoint-apm:pinpoint:*:*:*:*:*:*:*:*
 cpe:2.3:a:pinpoint.world:pinpoint_booking_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:pinpoint:pinpoint_booking_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:pinssible:phonegram_-_instagram_download:*:*:*:*:*:*:*:*
@@ -54585,6 +54671,7 @@ cpe:2.3:a:pistar:pi-star_digital_voice_dashboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:pithikos:websocket_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:pithos_project:pithos:*:*:*:*:*:*:*:*
 cpe:2.3:a:pitivi:pitivi:*:*:*:*:*:*:*:*
+cpe:2.3:a:piupuer:gin-web:*:*:*:*:*:*:*:*
 cpe:2.3:a:pivot:pivot:*:*:*:*:*:*:*:*
 cpe:2.3:a:pivotal:application_service:*:*:*:*:*:*:*:*
 cpe:2.3:a:pivotal:apps_manager:*:*:*:*:*:*:*:*
@@ -54961,6 +55048,7 @@ cpe:2.3:a:plotly:dash:*:*:*:*:*:*:*:*
 cpe:2.3:a:plotly:plotly.js:*:*:*:*:*:*:*:*
 cpe:2.3:a:plotly:plotly.js_graphing:*:*:*:*:*:*:*:*
 cpe:2.3:a:plotsoft:pdfill_pdf_editor:*:*:*:*:*:*:*:*
+cpe:2.3:a:plougher:squashfs-tools:*:*:*:*:*:*:*:*
 cpe:2.3:a:plow_project:plow:*:*:*:*:*:*:*:*
 cpe:2.3:a:plp:line_printer_control:*:*:*:*:*:*:*:*
 cpe:2.3:a:plptools:plptools:*:*:*:*:*:*:*:*
@@ -55198,6 +55286,7 @@ cpe:2.3:a:poll_maker_team:poll_maker:*:*:*:*:*:*:*:*
 cpe:2.3:a:pollbytotalsoft:ts_poll:*:*:*:*:*:*:*:*
 cpe:2.3:a:polldaddy_polls_\&_ratings_plugin_project:polldaddy_polls_\&_ratings:*:*:*:*:*:*:*:*
 cpe:2.3:a:pollvote:pollvote:*:*:*:*:*:*:*:*
+cpe:2.3:a:polonel:trudesk:*:*:*:*:*:*:*:*
 cpe:2.3:a:polopoly:polopoly:*:*:*:*:*:*:*:*
 cpe:2.3:a:polrproject:polr:*:*:*:*:*:*:*:*
 cpe:2.3:a:poly:lens:*:*:*:*:*:*:*:*
@@ -56113,6 +56202,7 @@ cpe:2.3:a:promotic:promotic:*:*:*:*:*:*:*:*
 cpe:2.3:a:promotion_slider_project:promotion_slider:*:*:*:*:*:*:*:*
 cpe:2.3:a:promotionalshop:promotional_items:*:*:*:*:*:*:*:*
 cpe:2.3:a:promptworks:redcloth:*:*:*:*:*:*:*:*
+cpe:2.3:a:promtengineer:localgpt-vision:*:*:*:*:*:*:*:*
 cpe:2.3:a:pronestor:planner:*:*:*:*:*:*:*:*
 cpe:2.3:a:pronestor:pronestor_health_monitoring:*:*:*:*:*:*:*:*
 cpe:2.3:a:prontotools:login_logout_shortcode:*:*:*:*:*:*:*:*
@@ -56552,6 +56642,7 @@ cpe:2.3:a:pxz_project:pxz:*:*:*:*:*:*:*:*
 cpe:2.3:a:py-lmdb_project:py-lmdb:*:*:*:*:*:*:*:*
 cpe:2.3:a:py-membres:py-membres:*:*:*:*:*:*:*:*
 cpe:2.3:a:py-pdf:pypdf:*:*:*:*:*:*:*:*
+cpe:2.3:a:py-vobject:vobject:*:*:*:*:*:*:*:*
 cpe:2.3:a:py-xml_project:py-xml:*:*:*:*:*:*:*:*
 cpe:2.3:a:py2play:py2play:*:*:*:*:*:*:*:*
 cpe:2.3:a:py7zr_project:py7zr:*:*:*:*:*:*:*:*
@@ -56638,6 +56729,7 @@ cpe:2.3:a:pyramidsolutions:netstax_ethernet\/ip_scanner_dll_kit:*:*:*:*:*:*:*:*
 cpe:2.3:a:pyrdfa3_project:pyrdfa3:*:*:*:*:*:*:*:*
 cpe:2.3:a:pyro_project:pyro:*:*:*:*:*:*:*:*
 cpe:2.3:a:pyrocms:pyrocms:*:*:*:*:*:*:*:*
+cpe:2.3:a:pyrogram:pyrogram:*:*:*:*:*:*:*:*
 cpe:2.3:a:pyrophobia:pyrophobia:*:*:*:*:*:*:*:*
 cpe:2.3:a:pyropus:getmail:*:*:*:*:*:*:*:*
 cpe:2.3:a:pyrosoft_inc:netpanzer:*:*:*:*:*:*:*:*
@@ -57550,6 +57642,7 @@ cpe:2.3:a:ramoncastro:siestta:*:*:*:*:*:*:*:*
 cpe:2.3:a:ramp:altimeter:*:*:*:*:*:*:*:*
 cpe:2.3:a:ramsite:r1_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:ramui:ramui_forum:*:*:*:*:*:*:*:*
+cpe:2.3:a:rancher-sandbox:rancher-desktop:*:*:*:*:*:*:*:*
 cpe:2.3:a:rancher:norman:*:*:*:*:*:*:*:*
 cpe:2.3:a:rancher:rancher:*:*:*:*:*:*:*:*
 cpe:2.3:a:rancher:rke2:*:*:*:*:*:*:*:*
@@ -57764,6 +57857,7 @@ cpe:2.3:a:razormist:student_record_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:razormist:student_result_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:razormist:telecom_billing_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:razormist:tourist_reservation_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:razorpay:razorpay-prestashop:*:*:*:*:*:*:*:*
 cpe:2.3:a:razorpay:razorpay_payment_button:*:*:*:*:*:*:*:*
 cpe:2.3:a:rb_internal_links_project:rb_internal_links:*:*:*:*:*:*:*:*
 cpe:2.3:a:rbaskets:request_baskets:*:*:*:*:*:*:*:*
@@ -57822,6 +57916,7 @@ cpe:2.3:a:react_draft_wysiwyg_project:react_draft_wysiwyg:*:*:*:*:*:*:*:*
 cpe:2.3:a:react_editable_json_tree_project:react_editable_json_tree:*:*:*:*:*:*:*:*
 cpe:2.3:a:react_webcam_project:react_webcam:*:*:*:*:*:*:*:*
 cpe:2.3:a:reactiveui:refit:*:*:*:*:*:*:*:*
+cpe:2.3:a:reactivex:rxjs:*:*:*:*:*:*:*:*
 cpe:2.3:a:reactor_netty:reactor_netty:*:*:*:*:*:*:*:*
 cpe:2.3:a:reactphp:http:*:*:*:*:*:*:*:*
 cpe:2.3:a:read_and_understood_project:read_and_understood:*:*:*:*:*:*:*:*
@@ -58973,6 +59068,7 @@ cpe:2.3:a:resumes_management_and_job_application_website_application_project:res
 cpe:2.3:a:retain:retain_live_chat:*:*:*:*:*:*:*:*
 cpe:2.3:a:retainly:retntoken:*:*:*:*:*:*:*:*
 cpe:2.3:a:retale:retale_-_weekly_ads_\&_deals:*:*:*:*:*:*:*:*
+cpe:2.3:a:reticlehq:reticle:*:*:*:*:*:*:*:*
 cpe:2.3:a:retool:retool:*:*:*:*:*:*:*:*
 cpe:2.3:a:retra-system_project:retra-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:retrieve:vbook:*:*:*:*:*:*:*:*
@@ -59073,6 +59169,7 @@ cpe:2.3:a:rhq-project:rhq:*:*:*:*:*:*:*:*
 cpe:2.3:a:rhubcom:turbomeeting:*:*:*:*:*:*:*:*
 cpe:2.3:a:rhukster:dom-sanitizer:*:*:*:*:*:*:*:*
 cpe:2.3:a:rhymix:rhymix:*:*:*:*:*:*:*:*
+cpe:2.3:a:rhysmorgan134:react-carplay:*:*:*:*:*:*:*:*
 cpe:2.3:a:rhythm:tcptrack:*:*:*:*:*:*:*:*
 cpe:2.3:a:rianxosencabos_cms:rianxosencabos_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:ribafs:mini_cms_ribafs:*:*:*:*:*:*:*:*
@@ -60253,6 +60350,7 @@ cpe:2.3:a:rudrasoftech:edusec:*:*:*:*:*:*:*:*
 cpe:2.3:a:rufus_project:rufus:*:*:*:*:*:*:*:*
 cpe:2.3:a:ruifang-tech:rebuild:*:*:*:*:*:*:*:*
 cpe:2.3:a:ruijie:eg105g-p:*:*:*:*:*:*:*:*
+cpe:2.3:a:ruijie:reyeeos:*:*:*:*:*:*:*:*
 cpe:2.3:a:ruijie:rg-es205gc:*:*:*:*:*:*:*:*
 cpe:2.3:a:ruijie:rg-es206gc-p:*:*:*:*:*:*:*:*
 cpe:2.3:a:ruijie:rg-es208gc:*:*:*:*:*:*:*:*
@@ -60567,6 +60665,7 @@ cpe:2.3:a:sajjadhsagor:wp_edit_username:*:*:*:*:*:*:*:*
 cpe:2.3:a:sakailms:sakai:*:*:*:*:*:*:*:*
 cpe:2.3:a:sakaiproject:sakai:*:*:*:*:*:*:*:*
 cpe:2.3:a:sakanaai:text-to-lora:*:*:*:*:*:*:*:*
+cpe:2.3:a:sakar1601:college-management-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sakura:ts_webfonts_for_sakura:*:*:*:*:*:*:*:*
 cpe:2.3:a:sal_project:sal:*:*:*:*:*:*:*:*
 cpe:2.3:a:salat_times_project:salat_times:*:*:*:*:*:*:*:*
@@ -62902,6 +63001,7 @@ cpe:2.3:a:shinephp:thank_you_counter_button:*:*:*:*:*:*:*:*
 cpe:2.3:a:shinjichiba:scmpx:*:*:*:*:*:*:*:*
 cpe:2.3:a:shinken-monitoring:shinken_monitoring:*:*:*:*:*:*:*:*
 cpe:2.3:a:shinnku:upset-gal-web:*:*:*:*:*:*:*:*
+cpe:2.3:a:shinobi-systems:shinobi:*:*:*:*:*:*:*:*
 cpe:2.3:a:shinobi:shinobi_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:shinsegaemall:froyo:*:*:*:*:*:*:*:*
 cpe:2.3:a:shipment_100-design_material_download_system_project:shipment_100-design_material_download_system:*:*:*:*:*:*:*:*
@@ -63030,6 +63130,7 @@ cpe:2.3:a:shutterstock_clone_project:shutterstock_clone:*:*:*:*:*:*:*:*
 cpe:2.3:a:shuttur:ecommerce-laravel-bootstrap:*:*:*:*:*:*:*:*
 cpe:2.3:a:shuup:shuup:*:*:*:*:*:*:*:*
 cpe:2.3:a:shvl_project:shvl:*:*:*:*:*:*:*:*
+cpe:2.3:a:shy3130:tick-stock-panel:*:*:*:*:*:*:*:*
 cpe:2.3:a:shynet:shynet:*:*:*:*:*:*:*:*
 cpe:2.3:a:si_captcha_anti-spam_project:si_captcha_anti-spam:*:*:*:*:*:*:*:*
 cpe:2.3:a:siadmin:siadmin:*:*:*:*:*:*:*:*
@@ -63438,6 +63539,7 @@ cpe:2.3:a:siemens:sinumerik_pcu_base_win7_software\/ipc:*:*:*:*:*:*:*:*
 cpe:2.3:a:siemens:sinvr\/sivms_video_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:siemens:sinvr_3_central_control_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:siemens:sinvr_3_video_server:*:*:*:*:*:*:*:*
+cpe:2.3:a:siemens:sipass:*:*:*:*:*:*:*:*
 cpe:2.3:a:siemens:sipass_integrated:*:*:*:*:*:*:*:*
 cpe:2.3:a:siemens:siport:*:*:*:*:*:*:*:*
 cpe:2.3:a:siemens:siport_mp:*:*:*:*:*:*:*:*
@@ -64211,6 +64313,7 @@ cpe:2.3:a:skeleton_theme_project:skeleton_theme:*:*:*:*:*:*:*:*
 cpe:2.3:a:skeltoac:automattic_stats:*:*:*:*:*:*:*:*
 cpe:2.3:a:sketch:sketch:*:*:*:*:*:*:*:*
 cpe:2.3:a:skill:commerce_skrill:*:*:*:*:*:*:*:*
+cpe:2.3:a:skilltrust:skill-detector:*:*:*:*:*:*:*:*
 cpe:2.3:a:skilmatch_staffing_systems:joblister3:*:*:*:*:*:*:*:*
 cpe:2.3:a:skim-rs:skim:*:*:*:*:*:*:*:*
 cpe:2.3:a:skin_conditions_and_diseases_project:skin_conditions_and_diseases:*:*:*:*:*:*:*:*
@@ -65402,6 +65505,7 @@ cpe:2.3:a:sourcecodester:best_house_rental_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:best_online_news_portal:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:best_pos_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:best_student_result_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:bill_payment_reminder:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:block_inserter_for_dynamic_content:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:blog_site:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:car_driving_school_management_system:*:*:*:*:*:*:*:*
@@ -65426,6 +65530,7 @@ cpe:2.3:a:sourcecodester:customer_review_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:customer_support_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:daily_calories_monitoring_tool:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:daily_expenses_monitoring_app:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:document_tracking_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:downloading_client_database_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:drag_and_drop_image_upload:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:drug_recommendation_system:*:*:*:*:*:*:*:*
@@ -65440,6 +65545,7 @@ cpe:2.3:a:sourcecodester:employee_task_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:employee_visitor_gatepass_logging_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:establishment_billing_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:event_registration_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:expense_tracker:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:faq_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:file_management_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:flashcard_quiz_app:*:*:*:*:*:*:*:*
@@ -65530,6 +65636,7 @@ cpe:2.3:a:sourcecodester:pizzafy_e-commerce_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:pizzafy_ecommerce_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:point_of_sales_and_inventory_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:prison_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:product_expiry_monitoring_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:product_review_rating_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:product_show_room:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:profile_registration_without_reload_refresh:*:*:*:*:*:*:*:*
@@ -65592,6 +65699,7 @@ cpe:2.3:a:sourcecodester:vehicle_service_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:warehouse_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:water_billing_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:webbased_student_clearance_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:website_link_extractor:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:yoga_class_registration_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:zipped_folder_manager_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester_banking_system_project:sourcecodester_banking_system:*:*:*:*:*:*:*:*
@@ -66225,6 +66333,7 @@ cpe:2.3:a:stage_file_proxy_project:stage_file_proxy:*:*:*:*:*:*:*:*
 cpe:2.3:a:stageshow_project:stageshow:*:*:*:*:*:*:*:*
 cpe:2.3:a:stagil:stagil_navigation:*:*:*:*:*:*:*:*
 cpe:2.3:a:stakater:forecastle:*:*:*:*:*:*:*:*
+cpe:2.3:a:stakpak:agent:*:*:*:*:*:*:*:*
 cpe:2.3:a:stalin_project:stalin:*:*:*:*:*:*:*:*
 cpe:2.3:a:stalker-game:s.t.a.l.k.e.r.\:_shadow_of_chernobyl:*:*:*:*:*:*:*:*
 cpe:2.3:a:stalker:cgpmcafee:*:*:*:*:*:*:*:*
@@ -67247,6 +67356,7 @@ cpe:2.3:a:sustainable_softworks:ipnetsentryx:*:*:*:*:*:*:*:*
 cpe:2.3:a:sustainsys:saml2:*:*:*:*:*:*:*:*
 cpe:2.3:a:susu-sum_project:susu-sum:*:*:*:*:*:*:*:*
 cpe:2.3:a:susumu_terao:terapad:*:*:*:*:*:*:*:*
+cpe:2.3:a:suwayomi:suwayomi-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:suyogs:mcp-server-kubernetes:*:*:*:*:*:*:*:*
 cpe:2.3:a:svaarala:duktape:*:*:*:*:*:*:*:*
 cpe:2.3:a:svcreation:get_tube:*:*:*:*:*:*:*:*
@@ -69098,6 +69208,7 @@ cpe:2.3:a:the-guild:graphql-tools:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-guild:graphql_mesh:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-guild:graphql_mesh_cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-guild:graphql_mesh_http:*:*:*:*:*:*:*:*
+cpe:2.3:a:the-momentum:open-wearables:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-open-agent:openagent:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-rat-cms:the-rat-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-sz:netchat:*:*:*:*:*:*:*:*
@@ -70109,6 +70220,7 @@ cpe:2.3:a:tinyagi:tinyagi:*:*:*:*:*:*:*:*
 cpe:2.3:a:tinyauth:tinyauth:*:*:*:*:*:*:*:*
 cpe:2.3:a:tinybb:tinybb:*:*:*:*:*:*:*:*
 cpe:2.3:a:tinybeans:private_family_album:*:*:*:*:*:*:*:*
+cpe:2.3:a:tinybirdco:mcp-tinybird:*:*:*:*:*:*:*:*
 cpe:2.3:a:tinybutstrong:tinybutstrong:*:*:*:*:*:*:*:*
 cpe:2.3:a:tinycc:tinycc:*:*:*:*:*:*:*:*
 cpe:2.3:a:tinychat:room_spy:*:*:*:*:*:*:*:*
@@ -70364,6 +70476,7 @@ cpe:2.3:a:tomita_project:tomita:*:*:*:*:*:*:*:*
 cpe:2.3:a:tomlister:payflex_payment_gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:tommietott:likebot:*:*:*:*:*:*:*:*
 cpe:2.3:a:tommietott:sensly_online_presence:*:*:*:*:*:*:*:*
+cpe:2.3:a:tommylemon:apiauto:*:*:*:*:*:*:*:*
 cpe:2.3:a:tomphttp:tomp_bare_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:toms-seiten.at:toms_gastenbuch:*:*:*:*:*:*:*:*
 cpe:2.3:a:tomsawyer:get_extension_factory:*:*:*:*:*:*:*:*
@@ -71040,6 +71153,7 @@ cpe:2.3:a:trendnet:tew-wlc100:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew733gr:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tv-ip751wic:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendylogics:crypto_currency_tracker:*:*:*:*:*:*:*:*
+cpe:2.3:a:trentm:bunyan:*:*:*:*:*:*:*:*
 cpe:2.3:a:tresata:tree-orion:*:*:*:*:*:*:*:*
 cpe:2.3:a:trestle-auth_project:trestle-auth:*:*:*:*:*:*:*:*
 cpe:2.3:a:tresys:refpolicy:*:*:*:*:*:*:*:*
@@ -72974,6 +73088,7 @@ cpe:2.3:a:vendormate:vendormate_mobile:*:*:*:*:*:*:*:*
 cpe:2.3:a:vendure:vendure:*:*:*:*:*:*:*:*
 cpe:2.3:a:venganzasdelpasado:venganzas_del_pasado:*:*:*:*:*:*:*:*
 cpe:2.3:a:venice_project:venice:*:*:*:*:*:*:*:*
+cpe:2.3:a:venipa:ytmdesktop2:*:*:*:*:*:*:*:*
 cpe:2.3:a:venki:supravizio_bpm:*:*:*:*:*:*:*:*
 cpe:2.3:a:veno_file_manager_project:veno_file_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:venom_board:venom_board:*:*:*:*:*:*:*:*
@@ -73192,6 +73307,7 @@ cpe:2.3:a:vicftps:vicftps:*:*:*:*:*:*:*:*
 cpe:2.3:a:vicidial:call_center_suite:*:*:*:*:*:*:*:*
 cpe:2.3:a:vicidial:vicidial:*:*:*:*:*:*:*:*
 cpe:2.3:a:vickyagravat:codemirror_blocks:*:*:*:*:*:*:*:*
+cpe:2.3:a:vicnovais:odata-sequelize:*:*:*:*:*:*:*:*
 cpe:2.3:a:victor_cms_project:victor_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:victor_freitas:wpupper_share_buttons:*:*:*:*:*:*:*:*
 cpe:2.3:a:victoralagwu:cmssite:*:*:*:*:*:*:*:*
@@ -73265,6 +73381,7 @@ cpe:2.3:a:vidyo:vidyo_desktop:*:*:*:*:*:*:*:*
 cpe:2.3:a:viedemerde:vdm_officiel:*:*:*:*:*:*:*:*
 cpe:2.3:a:vienuke:vieboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:vietphp:vietphp:*:*:*:*:*:*:*:*
+cpe:2.3:a:viettel_cyber_security:vcs-ajiant:*:*:*:*:*:*:*:*
 cpe:2.3:a:view_frontend_statistics_project:view_frontend_statistics:*:*:*:*:*:*:*:*
 cpe:2.3:a:view_password_project:view_password:*:*:*:*:*:*:*:*
 cpe:2.3:a:viewcomponent:view_component:*:*:*:*:*:*:*:*
@@ -73323,6 +73440,7 @@ cpe:2.3:a:villatheme:woocommerce_multi_currency:*:*:*:*:*:*:*:*
 cpe:2.3:a:villatheme:woocommerce_photo_reviews:*:*:*:*:*:*:*:*
 cpe:2.3:a:villatheme:woocommerce_thank_you_page_customizer:*:*:*:*:*:*:*:*
 cpe:2.3:a:villatheme:wpbulky:*:*:*:*:*:*:*:*
+cpe:2.3:a:ville_helin:wla_dx:*:*:*:*:*:*:*:*
 cpe:2.3:a:viloliving:vilo:*:*:*:*:*:*:*:*
 cpe:2.3:a:vilyon:gallery_factory_lite:*:*:*:*:*:*:*:*
 cpe:2.3:a:vim:gvim:*:*:*:*:*:*:*:*
@@ -74191,6 +74309,7 @@ cpe:2.3:a:waspthemes:custom_css_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:waspthemes:visual_css_style_editor:*:*:*:*:*:*:*:*
 cpe:2.3:a:waspthemes:yellowpencil:*:*:*:*:*:*:*:*
 cpe:2.3:a:waspthemes:yellowpencil_visual_css_style_editor:*:*:*:*:*:*:*:*
+cpe:2.3:a:wassim249:fastapi-langgraph-agent-production-ready-template:*:*:*:*:*:*:*:*
 cpe:2.3:a:wassup_real_time_analytics_project:wassup_real_time_analytics:*:*:*:*:*:*:*:*
 cpe:2.3:a:watch4net:apg:*:*:*:*:*:*:*:*
 cpe:2.3:a:watcha:watcha:*:*:*:*:*:*:*:*
@@ -74265,6 +74384,10 @@ cpe:2.3:a:wavlink:wl-nu516u1-a:*:*:*:*:*:*:*:*
 cpe:2.3:a:wavlink:wl-wn530be1-a:*:*:*:*:*:*:*:*
 cpe:2.3:a:wavlink:wl-wn530be2-a:*:*:*:*:*:*:*:*
 cpe:2.3:a:wavlink:wl-wn530hg4b:*:*:*:*:*:*:*:*
+cpe:2.3:a:wavlink:wl-wn570ha1-b:*:*:*:*:*:*:*:*
+cpe:2.3:a:wavlink:wl-wn570ha1b:*:*:*:*:*:*:*:*
+cpe:2.3:a:wavlink:wl-wn570ha2:*:*:*:*:*:*:*:*
+cpe:2.3:a:wavlink:wl-wn575a3-b:*:*:*:*:*:*:*:*
 cpe:2.3:a:wavlink:wl-wn579a3-a:*:*:*:*:*:*:*:*
 cpe:2.3:a:wavlink:wl-wn592ax6:*:*:*:*:*:*:*:*
 cpe:2.3:a:wavlink:wl_wnj575a3:*:*:*:*:*:*:*:*
@@ -75279,6 +75402,7 @@ cpe:2.3:a:white_dune_project:white_dune:*:*:*:*:*:*:*:*
 cpe:2.3:a:white_label_branding_for_elementor_page_builder_project:white_label_branding_for_elementor_page_builder:*:*:*:*:*:*:*:*
 cpe:2.3:a:white_shark_systems_project:white_shark_systems:*:*:*:*:*:*:*:*
 cpe:2.3:a:whitebearsolutions:wbsairback:*:*:*:*:*:*:*:*
+cpe:2.3:a:whiteguo233:openbiliclaw:*:*:*:*:*:*:*:*
 cpe:2.3:a:whitehsbg:jndiexploit:*:*:*:*:*:*:*:*
 cpe:2.3:a:whitesourcesoftware:whitesource:*:*:*:*:*:*:*:*
 cpe:2.3:a:whitestudio:easy_form_builder:*:*:*:*:*:*:*:*
@@ -75324,6 +75448,7 @@ cpe:2.3:a:wiccle:iwiccle:*:*:*:*:*:*:*:*
 cpe:2.3:a:wiccle:wiccle_web_builder:*:*:*:*:*:*:*:*
 cpe:2.3:a:wickedplugins:wicked_folders:*:*:*:*:*:*:*:*
 cpe:2.3:a:wicket-jquery-ui_project:wicket-jquery-ui:*:*:*:*:*:*:*:*
+cpe:2.3:a:wicklowwolf:bookbounty:*:*:*:*:*:*:*:*
 cpe:2.3:a:wiclear:wiclear:*:*:*:*:*:*:*:*
 cpe:2.3:a:widcomm:bluetooth_communication_software:*:*:*:*:*:*:*:*
 cpe:2.3:a:widcomm:bluetooth_for_windows:*:*:*:*:*:*:*:*
@@ -76671,6 +76796,7 @@ cpe:2.3:a:wpmanageninja:fluent_support:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:fluentauth:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:fluentcrm:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:fluentsmtp:*:*:*:*:*:*:*:*
+cpe:2.3:a:wpmanageninja:fluentsnippets_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:ninja_job_board:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:ninja_tables:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:pdf_generator_for_fluent_forms:*:*:*:*:*:*:*:*
@@ -77837,6 +77963,7 @@ cpe:2.3:a:yandex_metrica_counter_project:yandex_metric_counter:*:*:*:*:*:*:*:*
 cpe:2.3:a:yanf:yanf:*:*:*:*:*:*:*:*
 cpe:2.3:a:yangshare:warehouse_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:yangyouwang:crud:*:*:*:*:*:*:*:*
+cpe:2.3:a:yangzongzhuan:ruoyi-cloud:*:*:*:*:*:*:*:*
 cpe:2.3:a:yangzongzhuan:ruoyi-vue:*:*:*:*:*:*:*:*
 cpe:2.3:a:yangzxi:rbac-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:yanick_bourbeau:lightweight_news_portal:*:*:*:*:*:*:*:*
@@ -77983,6 +78110,7 @@ cpe:2.3:a:yii2-jqgrid-widget_project:yii2-jqgrid-widget:*:*:*:*:*:*:*:*
 cpe:2.3:a:yii2-statemachine:yii2-statemachine:*:*:*:*:*:*:*:*
 cpe:2.3:a:yii2_fileapi_widget_project:yii2_fileapi_widget:*:*:*:*:*:*:*:*
 cpe:2.3:a:yii2cmf_project:yii2cmf:*:*:*:*:*:*:*:*
+cpe:2.3:a:yii2mod:yii2-editable:*:*:*:*:*:*:*:*
 cpe:2.3:a:yii_software:yii:*:*:*:*:*:*:*:*
 cpe:2.3:a:yiicms_project:yiicms:*:*:*:*:*:*:*:*
 cpe:2.3:a:yiiframework:gii:*:*:*:*:*:*:*:*
@@ -78343,6 +78471,7 @@ cpe:2.3:a:yushine:innoshop:*:*:*:*:*:*:*:*
 cpe:2.3:a:yuuichi_teranishi:eldav:*:*:*:*:*:*:*:*
 cpe:2.3:a:yuuki_yoshizawa:exporia:*:*:*:*:*:*:*:*
 cpe:2.3:a:yuzopro:yuzo:*:*:*:*:*:*:*:*
+cpe:2.3:a:yuzutech:kroki:*:*:*:*:*:*:*:*
 cpe:2.3:a:yves:sereal\:\:decoder:*:*:*:*:*:*:*:*
 cpe:2.3:a:yves:sereal\:\:encoder:*:*:*:*:*:*:*:*
 cpe:2.3:a:yves_chedemois:cck:*:*:*:*:*:*:*:*
@@ -90083,6 +90212,8 @@ cpe:2.3:h:cypress:cyw920735q60evb-01:*:*:*:*:*:*:*:*
 cpe:2.3:h:cypress:psoc_4:*:*:*:*:*:*:*:*
 cpe:2.3:h:cyrix:linux:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:202l:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:aquila_pro_ai_m32:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:aquila_pro_ai_m60:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:covr-2600r:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:covr-3902:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dap-1320:*:*:*:*:*:*:*:*
@@ -90230,6 +90361,7 @@ cpe:2.3:h:d-link:dir-3060:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-330:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-400:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-505:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-505l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-505l_shareport_mobile_companion:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-550a:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-600:*:*:*:*:*:*:*:*
@@ -90261,6 +90393,7 @@ cpe:2.3:h:d-link:dir-651:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-652:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-655:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-655c:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-665:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-685:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-806_1200m11ac:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-808l:*:*:*:*:*:*:*:*
@@ -90275,6 +90408,7 @@ cpe:2.3:h:d-link:dir-817lw:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-818l\(w\):*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-818lw:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-820l:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-820lw:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-822-us:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-822:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-822a:*:*:*:*:*:*:*:*
@@ -93820,6 +93954,7 @@ cpe:2.3:h:draytek:vigor3220:*:*:*:*:*:*:*:*
 cpe:2.3:h:draytek:vigor3900:*:*:*:*:*:*:*:*
 cpe:2.3:h:draytek:vigor3910:*:*:*:*:*:*:*:*
 cpe:2.3:h:draytek:vigor3912:*:*:*:*:*:*:*:*
+cpe:2.3:h:draytek:vigor3912s:*:*:*:*:*:*:*:*
 cpe:2.3:h:draytek:vigor_2700_router:*:*:*:*:*:*:*:*
 cpe:2.3:h:draytek:vigor_2925:*:*:*:*:*:*:*:*
 cpe:2.3:h:draytek:vigor_2925n:*:*:*:*:*:*:*:*
@@ -121405,6 +121540,7 @@ cpe:2.3:h:linksys:wrt160nl:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:wrt1900acs:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:wrt300n:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:wrt310n:*:*:*:*:*:*:*:*
+cpe:2.3:h:linksys:wrt320n:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:wrt350n:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:wrt54g:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:wrt54g_v5:*:*:*:*:*:*:*:*
@@ -134236,6 +134372,8 @@ cpe:2.3:h:seowonintech:swr-300c:*:*:*:*:*:*:*:*
 cpe:2.3:h:sequi:portbloque_s:*:*:*:*:*:*:*:*
 cpe:2.3:h:sercomm:agcombo_vd625:*:*:*:*:*:*:*:*
 cpe:2.3:h:sercomm:h500s:*:*:*:*:*:*:*:*
+cpe:2.3:h:servertech:pro1:*:*:*:*:*:*:*:*
+cpe:2.3:h:servertech:pro2:*:*:*:*:*:*:*:*
 cpe:2.3:h:servision:hvg400:*:*:*:*:*:*:*:*
 cpe:2.3:h:sfr:sfr_box_router:*:*:*:*:*:*:*:*
 cpe:2.3:h:sguda:u-lock:*:*:*:*:*:*:*:*
@@ -146854,6 +146992,7 @@ cpe:2.3:o:binatoneglobal:mbp4855_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:binatoneglobal:mbp669_connect_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:binatoneglobal:mbp6855_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:binom3:universal_multifunctional_electric_power_quality_meter_firmware:*:*:*:*:*:*:*:*
+cpe:2.3:o:biosig:libbiosig:*:*:*:*:*:*:*:*
 cpe:2.3:o:biostar:bios_update_utility:*:*:*:*:*:*:*:*
 cpe:2.3:o:biotronik:cardiomessenger_ii-s_gsm_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:biotronik:cardiomessenger_ii-s_t-line_firmware:*:*:*:*:*:*:*:*
@@ -182094,6 +182233,10 @@ cpe:2.3:o:redhat:enterprise_linux_resilient_storage:*:*:*:*:*:*:*:*
 cpe:2.3:o:redhat:enterprise_linux_resilient_storage_eus:*:*:*:*:*:*:*:*
 cpe:2.3:o:redhat:enterprise_linux_server:*:*:*:*:*:*:*:*
 cpe:2.3:o:redhat:enterprise_linux_server_aus:*:*:*:*:*:*:*:*
+cpe:2.3:o:redhat:enterprise_linux_server_els:*:*:*:*:*:*:*:*
+cpe:2.3:o:redhat:enterprise_linux_server_els_for_ibm_power_big_endian:*:*:*:*:*:*:*:*
+cpe:2.3:o:redhat:enterprise_linux_server_els_for_ibm_power_little_endian:*:*:*:*:*:*:*:*
+cpe:2.3:o:redhat:enterprise_linux_server_els_for_ibm_z_systems:*:*:*:*:*:*:*:*
 cpe:2.3:o:redhat:enterprise_linux_server_eus:*:*:*:*:*:*:*:*
 cpe:2.3:o:redhat:enterprise_linux_server_eus_from_rhui:*:*:*:*:*:*:*:*
 cpe:2.3:o:redhat:enterprise_linux_server_for_ibm_z_systems:*:*:*:*:*:*:*:*
@@ -185129,6 +185272,8 @@ cpe:2.3:o:sercomm:h500s_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:sercomm:s3-ac2100_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:serenityos:serenity:*:*:*:*:*:*:*:*
 cpe:2.3:o:serenityos:serenityos:*:*:*:*:*:*:*:*
+cpe:2.3:o:servertech:pro1_firmware:*:*:*:*:*:*:*:*
+cpe:2.3:o:servertech:pro2_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:servision:hvg_video_gateway_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:sfr:sfr_box_router_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:sgi:advanced_linux_environment:*:*:*:*:*:*:*:*
