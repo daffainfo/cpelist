@@ -5285,6 +5285,7 @@ cpe:2.3:a:artembovkun:slider_comparison_image_before_and_after:*:*:*:*:*:*:*:*
 cpe:2.3:a:artetics:com_artportal:*:*:*:*:*:*:*:*
 cpe:2.3:a:artezio:kanban_board:*:*:*:*:*:*:*:*
 cpe:2.3:a:artha_project:artha:*:*:*:*:*:*:*:*
+cpe:2.3:a:arthajonar:voucher-management-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:arthousewebdesign:brain_power:*:*:*:*:*:*:*:*
 cpe:2.3:a:arthur_konze_webdesign:akocomment:*:*:*:*:*:*:*:*
 cpe:2.3:a:arthur_konze_webdesign:akogallery:*:*:*:*:*:*:*:*
@@ -8020,6 +8021,7 @@ cpe:2.3:a:bigfix:discovery_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:bigfork:silverstripe_form_capture:*:*:*:*:*:*:*:*
 cpe:2.3:a:bigfun:bigfun:*:*:*:*:*:*:*:*
 cpe:2.3:a:biggidroid:simple_php_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:bigin:scriptor:*:*:*:*:*:*:*:*
 cpe:2.3:a:bigint_project:bigint:*:*:*:*:*:*:*:*
 cpe:2.3:a:biglle:vote_for_us_extension:*:*:*:*:*:*:*:*
 cpe:2.3:a:bignum_project:bignum:*:*:*:*:*:*:*:*
@@ -14028,6 +14030,7 @@ cpe:2.3:a:codevibrant:wp_blog_post_layouts:*:*:*:*:*:*:*:*
 cpe:2.3:a:codevibrant:wp_blogpost_layouts:*:*:*:*:*:*:*:*
 cpe:2.3:a:codewalkers:ltwcalendar:*:*:*:*:*:*:*:*
 cpe:2.3:a:codewand:phpbrowse:*:*:*:*:*:*:*:*
+cpe:2.3:a:codewhale-hq:codewhale:*:*:*:*:*:*:*:*
 cpe:2.3:a:codewidgets:online_event_registration_template:*:*:*:*:*:*:*:*
 cpe:2.3:a:codewidgets:pay_roll_-_time_sheet:*:*:*:*:*:*:*:*
 cpe:2.3:a:codewidgets:punch_card:*:*:*:*:*:*:*:*
@@ -15314,6 +15317,7 @@ cpe:2.3:a:crocoblock:jetwidgets_for_elementor:*:*:*:*:*:*:*:*
 cpe:2.3:a:crocontrol:asterix:*:*:*:*:*:*:*:*
 cpe:2.3:a:cromosoft:facil_helpdesk:*:*:*:*:*:*:*:*
 cpe:2.3:a:cromosoft:simple_plantilla_php:*:*:*:*:*:*:*:*
+cpe:2.3:a:cromwell:cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:cron-utils_project:cron-utils:*:*:*:*:*:*:*:*
 cpe:2.3:a:cron_project:cron:*:*:*:*:*:*:*:*
 cpe:2.3:a:cronic_project:cronic:*:*:*:*:*:*:*:*
@@ -17263,6 +17267,7 @@ cpe:2.3:a:denk:actueel_financieel_nieuws:*:*:*:*:*:*:*:*
 cpe:2.3:a:denkgroot:spina:*:*:*:*:*:*:*:*
 cpe:2.3:a:denki:juggle\!_free:*:*:*:*:*:*:*:*
 cpe:2.3:a:dennis_bruecke:jquery_countdown:*:*:*:*:*:*:*:*
+cpe:2.3:a:dennis_bush:uftp:*:*:*:*:*:*:*:*
 cpe:2.3:a:dennis_royer:dr_wiki:*:*:*:*:*:*:*:*
 cpe:2.3:a:dennisre:audio_converter:*:*:*:*:*:*:*:*
 cpe:2.3:a:deno:deno:*:*:*:*:*:*:*:*
@@ -31001,6 +31006,7 @@ cpe:2.3:a:ibm:sbma_smi_provider:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:scale_out_network_attached_storage:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:sdi:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:sdk:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:sdk_java_technology_edition:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:secure_external_authentication_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:secure_proxy:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:secureway:*:*:*:*:*:*:*:*
@@ -37288,6 +37294,7 @@ cpe:2.3:a:kbvault_mysql_project:kbvault_mysql:*:*:*:*:*:*:*:*
 cpe:2.3:a:kc_area_credit_union:kc_area_credit_union_mobile_banking:*:*:*:*:*:*:*:*
 cpe:2.3:a:kc_computing:site_notes:*:*:*:*:*:*:*:*
 cpe:2.3:a:kc_group_e-commerce_software_project:kc_group_e-commerce_software:*:*:*:*:*:*:*:*
+cpe:2.3:a:kcal-app:kcal:*:*:*:*:*:*:*:*
 cpe:2.3:a:kcapifony_project:kcapifony:*:*:*:*:*:*:*:*
 cpe:2.3:a:kchapelier:qoijs:*:*:*:*:*:*:*:*
 cpe:2.3:a:kcodes:netusb.ko:*:*:*:*:*:*:*:*
@@ -47460,6 +47467,7 @@ cpe:2.3:a:nextapp:echo:*:*:*:*:*:*:*:*
 cpe:2.3:a:nextapp:file_explorer:*:*:*:*:*:*:*:*
 cpe:2.3:a:nextauth.js:next-auth:*:*:*:*:*:*:*:*
 cpe:2.3:a:nextbbs:nextbbs:*:*:*:*:*:*:*:*
+cpe:2.3:a:nextblock:cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:nextbricks:bricksore:*:*:*:*:*:*:*:*
 cpe:2.3:a:nextchat:nextchat:*:*:*:*:*:*:*:*
 cpe:2.3:a:nextclickventures:realtyscript:*:*:*:*:*:*:*:*
@@ -50086,6 +50094,7 @@ cpe:2.3:a:openresty:lua-nginx-module:*:*:*:*:*:*:*:*
 cpe:2.3:a:openresty:openresty:*:*:*:*:*:*:*:*
 cpe:2.3:a:openrobotics:robot_operating_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:opensagres:xdocreport:*:*:*:*:*:*:*:*
+cpe:2.3:a:opensandbox-group:opensandbox:*:*:*:*:*:*:*:*
 cpe:2.3:a:opensatkit:opensatkit:*:*:*:*:*:*:*:*
 cpe:2.3:a:opensc-project:opensc:*:*:*:*:*:*:*:*
 cpe:2.3:a:opensc:opensc:*:*:*:*:*:*:*:*
@@ -52812,6 +52821,7 @@ cpe:2.3:a:paygreen:paygreen_-_ancienne:*:*:*:*:*:*:*:*
 cpe:2.3:a:payhere:payhere_payment_gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:payload:payload:*:*:*:*:*:*:*:*
 cpe:2.3:a:payloadcms:payload:*:*:*:*:*:*:*:*
+cpe:2.3:a:payloadcms:payloadcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:paymattic:simple_payment_donations_\&_subscriptions:*:*:*:*:*:*:*:*
 cpe:2.3:a:payment_for_webform_project:payment_for_webform:*:*:*:*:*:*:*:*
 cpe:2.3:a:paymentnepal:paymentnepal-opencart:*:*:*:*:*:*:*:*
@@ -60480,6 +60490,7 @@ cpe:2.3:a:ryan_lath:zina:*:*:*:*:*:*:*:*
 cpe:2.3:a:ryan_marshall:rostermain:*:*:*:*:*:*:*:*
 cpe:2.3:a:ryan_ohara:piranha:*:*:*:*:*:*:*:*
 cpe:2.3:a:ryan_walberg:php_gift_registry:*:*:*:*:*:*:*:*
+cpe:2.3:a:ryanaidilp:sistem_absensi_pegawai:*:*:*:*:*:*:*:*
 cpe:2.3:a:ryanchristenson:babeiz:*:*:*:*:*:*:*:*
 cpe:2.3:a:ryandfir:unfurl:*:*:*:*:*:*:*:*
 cpe:2.3:a:ryansolid:dom_expressions:*:*:*:*:*:*:*:*
@@ -70183,6 +70194,7 @@ cpe:2.3:a:timstrifler:exclusive_addons_for_elementor:*:*:*:*:*:*:*:*
 cpe:2.3:a:timuz:bike_racing_2014:*:*:*:*:*:*:*:*
 cpe:2.3:a:tin:tin:*:*:*:*:*:*:*:*
 cpe:2.3:a:tina4:tina4_stack:*:*:*:*:*:*:*:*
+cpe:2.3:a:tinacms:tinacms:*:*:*:*:*:*:*:*
 cpe:2.3:a:tinc-vpn:tinc:*:*:*:*:*:*:*:*
 cpe:2.3:a:tinc:tinc:*:*:*:*:*:*:*:*
 cpe:2.3:a:tincan:phplist:*:*:*:*:*:*:*:*
@@ -71390,6 +71402,7 @@ cpe:2.3:a:truzone:nuke_et:*:*:*:*:*:*:*:*
 cpe:2.3:a:try-mutex_project:try-mutex:*:*:*:*:*:*:*:*
 cpe:2.3:a:try_my_recipe_project:try_my_recipe:*:*:*:*:*:*:*:*
 cpe:2.3:a:trychroma:chromadb:*:*:*:*:*:*:*:*
+cpe:2.3:a:trycua:cua:*:*:*:*:*:*:*:*
 cpe:2.3:a:tryinteract:embed_a_quiz_on_your_site:*:*:*:*:*:*:*:*
 cpe:2.3:a:tryinteract:interact\:embed_a_quiz_on_your_site:*:*:*:*:*:*:*:*
 cpe:2.3:a:trysoup:soup:*:*:*:*:*:*:*:*
@@ -146964,6 +146977,7 @@ cpe:2.3:o:biges:vg-4c1e-nvr_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:biges:vg-64c8rd-nvr_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:biges:vg-8c1a-lrpu_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:biges:vg-8c1e-nvr_firmware:*:*:*:*:*:*:*:*
+cpe:2.3:o:bijetsoft:bios_report:*:*:*:*:*:*:*:*
 cpe:2.3:o:bill_abt:next_generation_posix_threading:*:*:*:*:*:*:*:*
 cpe:2.3:o:billion:5200w-t_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:billion:sg600_r2_firmware:*:*:*:*:*:*:*:*
