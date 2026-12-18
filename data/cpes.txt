@@ -10633,6 +10633,7 @@ cpe:2.3:a:canva:flourish_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:canvasflow:canvasflow:*:*:*:*:*:*:*:*
 cpe:2.3:a:canvasgfx:canvas_draw:*:*:*:*:*:*:*:*
 cpe:2.3:a:canvg:canvg:*:*:*:*:*:*:*:*
+cpe:2.3:a:caolan:highland:*:*:*:*:*:*:*:*
 cpe:2.3:a:caolilinode_project:caolilinode:*:*:*:*:*:*:*:*
 cpe:2.3:a:caoqianming:django-vue-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:cap-strap_project:cap-strap:*:*:*:*:*:*:*:*
@@ -30212,6 +30213,7 @@ cpe:2.3:a:ibexa:ezpublish_legacy:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibexa:ezpublish_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibexa:fastly:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibexa:fieldtype-richtext:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibexa:ibexa_dxp:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibexa:jmspaymentcorebundle:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibhsoftec:s7-softplc:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibi:webfocus_business_intelligence:*:*:*:*:*:*:*:*
@@ -38952,6 +38954,7 @@ cpe:2.3:a:level_one:wbr6013:*:*:*:*:*:*:*:*
 cpe:2.3:a:level_platforms:managed_workplace_service_center:*:*:*:*:*:*:*:*
 cpe:2.3:a:levelfourdevelopment:wp-easycart:*:*:*:*:*:*:*:*
 cpe:2.3:a:levelfourstorefront:shopping_cart_\&_ecommerce_store:*:*:*:*:*:*:*:*
+cpe:2.3:a:leveljs:leveldown:*:*:*:*:*:*:*:*
 cpe:2.3:a:levelone:wbr-6012:*:*:*:*:*:*:*:*
 cpe:2.3:a:levelone:wbr-6013:*:*:*:*:*:*:*:*
 cpe:2.3:a:levelteninteractive:content_analysis:*:*:*:*:*:*:*:*
@@ -46592,6 +46595,7 @@ cpe:2.3:a:neilcochran:squawk\/units:*:*:*:*:*:*:*:*
 cpe:2.3:a:neilcochran:squawk\/weather:*:*:*:*:*:*:*:*
 cpe:2.3:a:neilcochran:ts-dna:*:*:*:*:*:*:*:*
 cpe:2.3:a:neilcochran:wot-api:*:*:*:*:*:*:*:*
+cpe:2.3:a:neilotoole:sq:*:*:*:*:*:*:*:*
 cpe:2.3:a:nekename:opendeck:*:*:*:*:*:*:*:*
 cpe:2.3:a:nekohtml_project:nekohtml:*:*:*:*:*:*:*:*
 cpe:2.3:a:nektos:act:*:*:*:*:*:*:*:*
@@ -51995,6 +51999,7 @@ cpe:2.3:a:ossrs:srs:*:*:*:*:*:*:*:*
 cpe:2.3:a:osstech:openam:*:*:*:*:*:*:*:*
 cpe:2.3:a:oste:oste:*:*:*:*:*:*:*:*
 cpe:2.3:a:ostenta:yawpp:*:*:*:*:*:*:*:*
+cpe:2.3:a:osteopathic:downloable_by_american_osteopathic_association:*:*:*:*:*:*:*:*
 cpe:2.3:a:osteopathic:downloadable_by_american_osteopathic_association:*:*:*:*:*:*:*:*
 cpe:2.3:a:osthemeclub:timetable_schedule:*:*:*:*:*:*:*:*
 cpe:2.3:a:osticket:osticket:*:*:*:*:*:*:*:*
@@ -52316,6 +52321,7 @@ cpe:2.3:a:paginationserviceprovider_project:paginationserviceprovider:*:*:*:*:*:
 cpe:2.3:a:pagoda_linux_project:pagoda_linux:*:*:*:*:*:*:*:*
 cpe:2.3:a:pagode:pagode:*:*:*:*:*:*:*:*
 cpe:2.3:a:pagup:better_robots.txt:*:*:*:*:*:*:*:*
+cpe:2.3:a:pagup:wp_google_street_view_\&_google_maps:*:*:*:*:*:*:*:*
 cpe:2.3:a:paid_to_read_script_project:paid_to_read_script:*:*:*:*:*:*:*:*
 cpe:2.3:a:paidmembershipspro:cc_bill_gateway_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:paidmembershipspro:custom_user_profile_fields_for_user_registration:*:*:*:*:*:*:*:*
@@ -52701,6 +52707,7 @@ cpe:2.3:a:passbolt:passbolt_api:*:*:*:*:*:*:*:*
 cpe:2.3:a:passbolt:passbolt_browser_extension:*:*:*:*:*:*:*:*
 cpe:2.3:a:passeo_project:passeo:*:*:*:*:*:*:*:*
 cpe:2.3:a:passfab:excel_password_recovery:*:*:*:*:*:*:*:*
+cpe:2.3:a:passfab:passfab_for_rar:*:*:*:*:*:*:*:*
 cpe:2.3:a:passfab:rar_password_recovery:*:*:*:*:*:*:*:*
 cpe:2.3:a:passgo:defender:*:*:*:*:*:*:*:*
 cpe:2.3:a:passgo:sso_plus:*:*:*:*:*:*:*:*
@@ -53075,6 +53082,7 @@ cpe:2.3:a:pen:pen:*:*:*:*:*:*:*:*
 cpe:2.3:a:pen_project:pen:*:*:*:*:*:*:*:*
 cpe:2.3:a:pencidesign:soledad:*:*:*:*:*:*:*:*
 cpe:2.3:a:pencilwp:x_addons_for_elementor:*:*:*:*:*:*:*:*
+cpe:2.3:a:pencilwp:xpress_addons_for_elementor:*:*:*:*:*:*:*:*
 cpe:2.3:a:pengu_project:pengu:*:*:*:*:*:*:*:*
 cpe:2.3:a:penguinchefshop_project:penguinchefshop:*:*:*:*:*:*:*:*
 cpe:2.3:a:pengutronix:barebox:*:*:*:*:*:*:*:*
@@ -65884,6 +65892,7 @@ cpe:2.3:a:specklesystems:speckle_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:specotech:web_viewer:*:*:*:*:*:*:*:*
 cpe:2.3:a:specter:specter_ids:*:*:*:*:*:*:*:*
 cpe:2.3:a:specterops:bloodhound:*:*:*:*:*:*:*:*
+cpe:2.3:a:specterops:pdq_smartdeploy:*:*:*:*:*:*:*:*
 cpe:2.3:a:spectolabs:hoverfly:*:*:*:*:*:*:*:*
 cpe:2.3:a:spectrumcu:cash_receipting_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:specview:specview:*:*:*:*:*:*:*:*
@@ -68286,6 +68295,7 @@ cpe:2.3:a:talishar:talishar:*:*:*:*:*:*:*:*
 cpe:2.3:a:talkatone:talkatone:*:*:*:*:*:*:*:*
 cpe:2.3:a:talkback:talkback:*:*:*:*:*:*:*:*
 cpe:2.3:a:talkd:talkd:*:*:*:*:*:*:*:*
+cpe:2.3:a:talkingdata:iview:*:*:*:*:*:*:*:*
 cpe:2.3:a:talkyard:talkyard:*:*:*:*:*:*:*:*
 cpe:2.3:a:tallcms:tallcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:tallemu:online_armor_personal_firewall_av\+:*:*:*:*:*:*:*:*
@@ -68761,6 +68771,7 @@ cpe:2.3:a:tecvoz:cmnc-200_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:a:teddy_project:teddy:*:*:*:*:*:*:*:*
 cpe:2.3:a:tedfelix:acpid2:*:*:*:*:*:*:*:*
 cpe:2.3:a:tedfelix:acpid:*:*:*:*:*:*:*:*
+cpe:2.3:a:tediousjs:mssql:*:*:*:*:*:*:*:*
 cpe:2.3:a:tedlianghk:jqp-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:teejay:maypole:*:*:*:*:*:*:*:*
 cpe:2.3:a:teekai:teekai_forum:*:*:*:*:*:*:*:*
@@ -74058,6 +74069,7 @@ cpe:2.3:a:vpl:jail_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:vplayer:vplayer_video_player:*:*:*:*:*:*:*:*
 cpe:2.3:a:vpnhood:vpnhood:*:*:*:*:*:*:*:*
 cpe:2.3:a:vprj_project:vprj:*:*:*:*:*:*:*:*
+cpe:2.3:a:vpulim:soap:*:*:*:*:*:*:*:*
 cpe:2.3:a:vqsoft:vqserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:vr_calendar_project:vr_calendar:*:*:*:*:*:*:*:*
 cpe:2.3:a:vraj404:criminal-management-system:*:*:*:*:*:*:*:*
