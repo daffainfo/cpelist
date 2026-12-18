@@ -9180,6 +9180,7 @@ cpe:2.3:a:breedveld:com_album:*:*:*:*:*:*:*:*
 cpe:2.3:a:breezy:breezy:*:*:*:*:*:*:*:*
 cpe:2.3:a:brefphp:bref:*:*:*:*:*:*:*:*
 cpe:2.3:a:brekeke:pbx:*:*:*:*:*:*:*:*
+cpe:2.3:a:brendanheywood:moodle-local_cleanurls:*:*:*:*:*:*:*:*
 cpe:2.3:a:brent_ely:gnome_workstation_command_center:*:*:*:*:*:*:*:*
 cpe:2.3:a:brettle_development:neatupload:*:*:*:*:*:*:*:*
 cpe:2.3:a:brevo:brevo:*:*:*:*:*:*:*:*
@@ -23608,6 +23609,7 @@ cpe:2.3:a:fourkitchens:block_class:*:*:*:*:*:*:*:*
 cpe:2.3:a:fourkitchens:ed_readmore:*:*:*:*:*:*:*:*
 cpe:2.3:a:fourkitchens:recent_comments:*:*:*:*:*:*:*:*
 cpe:2.3:a:fourtwosevenbb:427bb:*:*:*:*:*:*:*:*
+cpe:2.3:a:fox1t:qs-to-mongo:*:*:*:*:*:*:*:*
 cpe:2.3:a:foxcms:foxcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:foxconn:live_update_utility:*:*:*:*:*:*:*:*
 cpe:2.3:a:foxcpp:maddy:*:*:*:*:*:*:*:*
@@ -59630,6 +59632,7 @@ cpe:2.3:a:risearch:risearch:*:*:*:*:*:*:*:*
 cpe:2.3:a:risearch:risearch_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:risesoft-y9:workflow-engine:*:*:*:*:*:*:*:*
 cpe:2.3:a:risethemes:rt_easy_builder:*:*:*:*:*:*:*:*
+cpe:2.3:a:rishirajsinghjhelumi:restaurant-management-ordering-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:risi:gestao_de_horarios:*:*:*:*:*:*:*:*
 cpe:2.3:a:rising-global:rising_antivirus:*:*:*:*:*:*:*:*
 cpe:2.3:a:rising:rising_antivirus:*:*:*:*:*:*:*:*
@@ -61056,6 +61059,7 @@ cpe:2.3:a:santostefano_giovanni:toylog:*:*:*:*:*:*:*:*
 cpe:2.3:a:sanusart:simple_php_guestbook:*:*:*:*:*:*:*:*
 cpe:2.3:a:sanybee_gallery:sanybee_gallery:*:*:*:*:*:*:*:*
 cpe:2.3:a:sap-db:sap-db:*:*:*:*:*:*:*:*
+cpe:2.3:a:sap200:rapydmnee:*:*:*:*:*:*:*:*
 cpe:2.3:a:sap:3d_visual_enterprise_author:*:*:*:*:*:*:*:*
 cpe:2.3:a:sap:3d_visual_enterprise_viewer:*:*:*:*:*:*:*:*
 cpe:2.3:a:sap:\@sap\/xssec:*:*:*:*:*:*:*:*
@@ -70464,6 +70468,7 @@ cpe:2.3:a:todoomasters:todoo_forum:*:*:*:*:*:*:*:*
 cpe:2.3:a:todor_lazarov:t-htb_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:toenda_software_development:toendacms:*:*:*:*:*:*:*:*
 cpe:2.3:a:togatech:tenvoy:*:*:*:*:*:*:*:*
+cpe:2.3:a:togettoyou:hub-mirror:*:*:*:*:*:*:*:*
 cpe:2.3:a:toggl_o_:toggl_track_extension:*:*:*:*:*:*:*:*
 cpe:2.3:a:toggle-the-title_project:toggle-the-title:*:*:*:*:*:*:*:*
 cpe:2.3:a:togglee:togglee:*:*:*:*:*:*:*:*
@@ -72861,6 +72866,7 @@ cpe:2.3:a:vacilanda:brilliant_gallery:*:*:*:*:*:*:*:*
 cpe:2.3:a:vadesecure:secure_gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:vadi:digikent:*:*:*:*:*:*:*:*
 cpe:2.3:a:vadi:digikent_gis:*:*:*:*:*:*:*:*
+cpe:2.3:a:vadimdemedes:video-thumb:*:*:*:*:*:*:*:*
 cpe:2.3:a:vadimk:extra_user_details:*:*:*:*:*:*:*:*
 cpe:2.3:a:vaelsys:vaelsys:*:*:*:*:*:*:*:*
 cpe:2.3:a:vaemendis:vaemendis_ubooquity:*:*:*:*:*:*:*:*
@@ -78351,6 +78357,7 @@ cpe:2.3:a:yordam:medaspro:*:*:*:*:*:*:*:*
 cpe:2.3:a:yoshinori_tahara:mycaljp:*:*:*:*:*:*:*:*
 cpe:2.3:a:yoshitomo-matsubara:torchdistill:*:*:*:*:*:*:*:*
 cpe:2.3:a:yosoro_project:yosoro:*:*:*:*:*:*:*:*
+cpe:2.3:a:yosyshq:yosys:*:*:*:*:*:*:*:*
 cpe:2.3:a:yot:cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:yotpo:yotpo:*:*:*:*:*:*:*:*
 cpe:2.3:a:yotpo_reviews_for_woocommerce_project:yotpo_reviews_for_woocommerce:*:*:*:*:*:*:*:*
@@ -78667,6 +78674,7 @@ cpe:2.3:a:zehnet:zz_flashchat:*:*:*:*:*:*:*:*
 cpe:2.3:a:zeit:next.js:*:*:*:*:*:*:*:*
 cpe:2.3:a:zeit:serve:*:*:*:*:*:*:*:*
 cpe:2.3:a:zekewalker:world_of_phaos:*:*:*:*:*:*:*:*
+cpe:2.3:a:zekrisaif:sz_payment:*:*:*:*:*:*:*:*
 cpe:2.3:a:zellij-org:zellij:*:*:*:*:*:*:*:*
 cpe:2.3:a:zelnickb:mit_identibot:*:*:*:*:*:*:*:*
 cpe:2.3:a:zemana:antilogger:*:*:*:*:*:*:*:*
@@ -121548,6 +121556,7 @@ cpe:2.3:h:linksys:ea8100:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:fgw3000-ah:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:fgw3000-hk:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:hpro200:*:*:*:*:*:*:*:*
+cpe:2.3:h:linksys:ln1400:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mbe7000:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mr8300:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mr9600:*:*:*:*:*:*:*:*
