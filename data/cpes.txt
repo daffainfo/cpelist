@@ -5271,6 +5271,7 @@ cpe:2.3:a:arsc_really_simple_chat:arsc_really_simple_chat:*:*:*:*:*:*:*:*
 cpe:2.3:a:arscode:ninja_popups:*:*:*:*:*:*:*:*
 cpe:2.3:a:arsdigita:arsdigita_community_education_solution:*:*:*:*:*:*:*:*
 cpe:2.3:a:arsdigita:arsdigita_community_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:arsenal21:simple-download-monitor:*:*:*:*:*:*:*:*
 cpe:2.3:a:arsenol_project:arsenol:*:*:*:*:*:*:*:*
 cpe:2.3:a:arshidkv12:contact_form_addon:*:*:*:*:*:*:*:*
 cpe:2.3:a:arslansoft_education_portal_project:arslansoft_education_portal:*:*:*:*:*:*:*:*
@@ -27957,6 +27958,7 @@ cpe:2.3:a:hipcam:device:*:*:*:*:*:*:*:*
 cpe:2.3:a:hipcam:realserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:hiphop_virtual_machine_for_php_project:hiphop_virtual_machine_for_php:*:*:*:*:*:*:*:*
 cpe:2.3:a:hippostudio:hippo_studio:*:*:*:*:*:*:*:*
+cpe:2.3:a:hippyll:staffmanagementsystem:*:*:*:*:*:*:*:*
 cpe:2.3:a:hipresta:carousels_pack:*:*:*:*:*:*:*:*
 cpe:2.3:a:hipresta:gift_wrapping_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:hiraishikentaro:wezterm-mcp:*:*:*:*:*:*:*:*
@@ -36366,6 +36368,7 @@ cpe:2.3:a:jorg_schilling:sdd:*:*:*:*:*:*:*:*
 cpe:2.3:a:joric:bmxplay:*:*:*:*:*:*:*:*
 cpe:2.3:a:jorik_berkepas:phpmylogon:*:*:*:*:*:*:*:*
 cpe:2.3:a:joris_guisson:ktorrent:*:*:*:*:*:*:*:*
+cpe:2.3:a:jorisvink:kore:*:*:*:*:*:*:*:*
 cpe:2.3:a:jorisvm:jvm_gutenberg_rich_text_icons:*:*:*:*:*:*:*:*
 cpe:2.3:a:joruri:joruri_cms_2017:*:*:*:*:*:*:*:*
 cpe:2.3:a:joruri:joruri_mail:*:*:*:*:*:*:*:*
@@ -42277,6 +42280,8 @@ cpe:2.3:a:mehanoid:flat_pm:*:*:*:*:*:*:*:*
 cpe:2.3:a:mehanoid:flatpm:*:*:*:*:*:*:*:*
 cpe:2.3:a:mehditazitoken_project:mehditazitoken:*:*:*:*:*:*:*:*
 cpe:2.3:a:mehmet_zati_karahan:mzk_blog:*:*:*:*:*:*:*:*
+cpe:2.3:a:meihao1203:student-information-manage-system:*:*:*:*:*:*:*:*
+cpe:2.3:a:meihao1203:student_information_manage_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:meinberg:network_time_protocol:*:*:*:*:*:*:*:*
 cpe:2.3:a:meinberg:ntp_time_server_monitor:*:*:*:*:*:*:*:*
 cpe:2.3:a:meindlsoft:cute_php_library:*:*:*:*:*:*:*:*
