@@ -3624,6 +3624,7 @@ cpe:2.3:a:andrewabarber:wordpress_jitsi_shortcode:*:*:*:*:*:*:*:*
 cpe:2.3:a:andrewhhan:browserpilot:*:*:*:*:*:*:*:*
 cpe:2.3:a:andrewrminion:wp_youtube_live:*:*:*:*:*:*:*:*
 cpe:2.3:a:andrews-web:aw-bannerad:*:*:*:*:*:*:*:*
+cpe:2.3:a:andrewtimberlake:elixir-mail:*:*:*:*:*:*:*:*
 cpe:2.3:a:andrey_cherezov:acweb:*:*:*:*:*:*:*:*
 cpe:2.3:a:andries_brouwer:man:*:*:*:*:*:*:*:*
 cpe:2.3:a:andries_brouwer:util-linux:*:*:*:*:*:*:*:*
@@ -18181,6 +18182,7 @@ cpe:2.3:a:docker:spiped_alpine_docker_image:*:*:*:*:*:*:*:*
 cpe:2.3:a:docker:storm_docker_image:*:*:*:*:*:*:*:*
 cpe:2.3:a:docker_dashboard_project:docker_dashboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:dockge.kuma:dockge:*:*:*:*:*:*:*:*
+cpe:2.3:a:dockyard:mail:*:*:*:*:*:*:*:*
 cpe:2.3:a:docling:docling-core:*:*:*:*:*:*:*:*
 cpe:2.3:a:docling:docling:*:*:*:*:*:*:*:*
 cpe:2.3:a:docman:docman:*:*:*:*:*:*:*:*
@@ -54631,6 +54633,7 @@ cpe:2.3:a:pingidentity:desktop:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:ldapsdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:mod_auth_openidc:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:pingaccess:*:*:*:*:*:*:*:*
+cpe:2.3:a:pingidentity:pingam:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:pingcentral:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:pingdirectory:*:*:*:*:*:*:*:*
 cpe:2.3:a:pingidentity:pingfederate:*:*:*:*:*:*:*:*
