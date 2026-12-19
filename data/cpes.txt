@@ -14779,6 +14779,7 @@ cpe:2.3:a:convertigo:convertigo:*:*:*:*:*:*:*:*
 cpe:2.3:a:convertkit:convertkit_-_email_marketing\,_email_newsletter_and_landing_pages:*:*:*:*:*:*:*:*
 cpe:2.3:a:converto_video_downloader_\&_converter_project:converto_video_downloader_\&_converter:*:*:*:*:*:*:*:*
 cpe:2.3:a:convertplug:convertplus:*:*:*:*:*:*:*:*
+cpe:2.3:a:conveyal:mastarm:*:*:*:*:*:*:*:*
 cpe:2.3:a:conveythis:language_translate_widget_for_word_press_conveythis:*:*:*:*:*:*:*:*
 cpe:2.3:a:conveythis:language_translate_widget_for_wordpress_conveythis:*:*:*:*:*:*:*:*
 cpe:2.3:a:convirture:convirt:*:*:*:*:*:*:*:*
