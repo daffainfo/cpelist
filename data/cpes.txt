@@ -30837,6 +30837,10 @@ cpe:2.3:a:ibm:net.commerce_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:net.commerce_start:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:net.data:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:netezza_appliance:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:netezza_appliance_callhome:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:netezza_appliance_cyclops:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:netezza_appliance_nps:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:netezza_appliance_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:netezza_performance_portal:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:netezza_performance_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:netezza_performance_server_replication_services:*:*:*:*:*:*:*:*
@@ -35642,6 +35646,7 @@ cpe:2.3:a:jetik:jetik-web:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetik:jetik_emlak_sistem_a:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetimob:imobiliaria:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetimpex:tm_woocommerce_compare_\&_wishlist:*:*:*:*:*:*:*:*
+cpe:2.3:a:jetkvm:jetkvm:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetkvm:kvm:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetlinks:jetlinks-community:*:*:*:*:*:*:*:*
 cpe:2.3:a:jetmonsters:hotel_booking_lite:*:*:*:*:*:*:*:*
