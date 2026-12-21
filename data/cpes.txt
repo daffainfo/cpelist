@@ -2392,6 +2392,7 @@ cpe:2.3:a:ajaydsouza:contextual_related_posts:*:*:*:*:*:*:*:*
 cpe:2.3:a:ajayrandhawa:user-management-php-mysql:*:*:*:*:*:*:*:*
 cpe:2.3:a:ajaysharma:cups_easy:*:*:*:*:*:*:*:*
 cpe:2.3:a:ajdg:adrotate:*:*:*:*:*:*:*:*
+cpe:2.3:a:ajenbo:agcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:ajenti:ajenti:*:*:*:*:*:*:*:*
 cpe:2.3:a:ajenti:ajenti_plugin_core:*:*:*:*:*:*:*:*
 cpe:2.3:a:ajenti:ajenticp:*:*:*:*:*:*:*:*
@@ -5090,6 +5091,7 @@ cpe:2.3:a:argo_workflows_project:argo_workflows:*:*:*:*:*:*:*:*
 cpe:2.3:a:argon2_project:argon2:*:*:*:*:*:*:*:*
 cpe:2.3:a:argontechnology:client_management_services:*:*:*:*:*:*:*:*
 cpe:2.3:a:argoproj:argo-cd:*:*:*:*:*:*:*:*
+cpe:2.3:a:argoproj:argo-events:*:*:*:*:*:*:*:*
 cpe:2.3:a:argoproj:argo-helm:*:*:*:*:*:*:*:*
 cpe:2.3:a:argoproj:argo-workflows:*:*:*:*:*:*:*:*
 cpe:2.3:a:argoproj:argo_cd:*:*:*:*:*:*:*:*
@@ -13654,6 +13656,7 @@ cpe:2.3:a:code-projects:real_state_services:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:record_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:restaurant_reservation_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:scholars_tracking_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:code-projects:shoes_store_in_php:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:shopping_portal:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:simple_admin_panel:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:simple_art_gallery:*:*:*:*:*:*:*:*
@@ -27188,6 +27191,7 @@ cpe:2.3:a:hanghai:hot_step:*:*:*:*:*:*:*:*
 cpe:2.3:a:hangzhou_meisoft_information_technology:finesoft:*:*:*:*:*:*:*:*
 cpe:2.3:a:hangzhou_network_technology_development:ediorcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:hangzhou_rui-qiang:richstrong_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:hangzhou_shandong_information_service:shandong_school_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:hangzhou_shunwang_technology:shzh:*:*:*:*:*:*:*:*
 cpe:2.3:a:hangzhou_xiongmai_technology:p2papi.dll:*:*:*:*:*:*:*:*
 cpe:2.3:a:hankcs:hanlp:*:*:*:*:*:*:*:*
@@ -27674,6 +27678,7 @@ cpe:2.3:a:heinlein:opencloud_reva:*:*:*:*:*:*:*:*
 cpe:2.3:a:heinz_mauelshagen:lvm2:*:*:*:*:*:*:*:*
 cpe:2.3:a:heinz_richter:mod_auth_mda:*:*:*:*:*:*:*:*
 cpe:2.3:a:heirloom:mailx:*:*:*:*:*:*:*:*
+cpe:2.3:a:hejunhui:ddxj-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:heketi_project:heketi:*:*:*:*:*:*:*:*
 cpe:2.3:a:hekmon8:jenkins-server-mcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:hekto_project:hekto:*:*:*:*:*:*:*:*
@@ -31899,6 +31904,7 @@ cpe:2.3:a:ikarussecurity:anti.virus:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikarussecurity:ikarus_antivirus:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikcu:university_information_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikemcg:phpinstantgallery:*:*:*:*:*:*:*:*
+cpe:2.3:a:ikhsan3adi:absensi-sekolah-qr-code:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikiwiki:ikiwiki:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikiwiki_hosting_project:ikiwiki_hosting:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikjweb:zstore_manager_basic:*:*:*:*:*:*:*:*
@@ -62460,6 +62466,7 @@ cpe:2.3:a:seh:inu-100:*:*:*:*:*:*:*:*
 cpe:2.3:a:seh:utnserver_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:seh:utnserver_promax:*:*:*:*:*:*:*:*
 cpe:2.3:a:sei-info:rakrak_document_plus:*:*:*:*:*:*:*:*
+cpe:2.3:a:seiko_epson:l6490:*:*:*:*:*:*:*:*
 cpe:2.3:a:seiko_epson_corporation:web_config:*:*:*:*:*:*:*:*
 cpe:2.3:a:seikousa:smart_label_printer:*:*:*:*:*:*:*:*
 cpe:2.3:a:seimens:scalance_m812-1_adsl-router_annex_a:*:*:*:*:*:*:*:*
@@ -65684,6 +65691,7 @@ cpe:2.3:a:sourcecodester:online_voting_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:onlne_examination_learning_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:open_source_medicine_ordering_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:packers_and_movers_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:pawmatch_pet_adoption_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:payroll_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:performance_indicator_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:pet_grooming_management_software:*:*:*:*:*:*:*:*
@@ -66296,6 +66304,7 @@ cpe:2.3:a:sshenzhen_tcl_new_technology_co_limited:com.tcl.browser:*:*:*:*:*:*:*:
 cpe:2.3:a:sshkeychain:sshkeychain:*:*:*:*:*:*:*:*
 cpe:2.3:a:ssl-explorer:ssl-explorer:*:*:*:*:*:*:*:*
 cpe:2.3:a:ssl-utils_project:ssl-utils:*:*:*:*:*:*:*:*
+cpe:2.3:a:sslcommerz:sslcommerz-opencart:*:*:*:*:*:*:*:*
 cpe:2.3:a:ssleay:ssleay:*:*:*:*:*:*:*:*
 cpe:2.3:a:sslh_project:sslh:*:*:*:*:*:*:*:*
 cpe:2.3:a:sslinks:sslinks:*:*:*:*:*:*:*:*
@@ -90425,6 +90434,7 @@ cpe:2.3:h:d-link:di-8300:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:di-8400:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-100:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-120:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-1260:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-130:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-140l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-1935:*:*:*:*:*:*:*:*
@@ -121598,6 +121608,7 @@ cpe:2.3:h:linksys:spa2102:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:spa921:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:spa941:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:velop:*:*:*:*:*:*:*:*
+cpe:2.3:h:linksys:velop_ln1100:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:velop_whw0101:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:velop_whw0301:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:velop_whw0302:*:*:*:*:*:*:*:*
