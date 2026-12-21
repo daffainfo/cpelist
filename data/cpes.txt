@@ -20493,6 +20493,7 @@ cpe:2.3:a:employee_task_management_system_project:employee_task_management_syste
 cpe:2.3:a:empowerid:empowerid:*:*:*:*:*:*:*:*
 cpe:2.3:a:empress_project:empress:*:*:*:*:*:*:*:*
 cpe:2.3:a:emptoolkit:emp-ot:*:*:*:*:*:*:*:*
+cpe:2.3:a:emq:neuron:*:*:*:*:*:*:*:*
 cpe:2.3:a:emqx:cocoamqtt:*:*:*:*:*:*:*:*
 cpe:2.3:a:emqx:emq_x_broker:*:*:*:*:*:*:*:*
 cpe:2.3:a:emqx:emqx:*:*:*:*:*:*:*:*
@@ -59721,6 +59722,7 @@ cpe:2.3:a:rm_easymail:rm_easymail_plus:*:*:*:*:*:*:*:*
 cpe:2.3:a:rmagick:rmagick:*:*:*:*:*:*:*:*
 cpe:2.3:a:rmake:rmake:*:*:*:*:*:*:*:*
 cpe:2.3:a:rmalright:tr-vision_home:*:*:*:*:*:*:*:*
+cpe:2.3:a:rmalright:trcc:*:*:*:*:*:*:*:*
 cpe:2.3:a:rmbsoft:audioconvert:*:*:*:*:*:*:*:*
 cpe:2.3:a:rmbsoft:soundedit_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:rmcproject:pm_fastrack:*:*:*:*:*:*:*:*
