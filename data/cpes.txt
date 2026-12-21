@@ -5605,6 +5605,7 @@ cpe:2.3:a:asrock:a-tuning:*:*:*:*:*:*:*:*
 cpe:2.3:a:asrock:f-stream:*:*:*:*:*:*:*:*
 cpe:2.3:a:asrock:restart_to_uefi:*:*:*:*:*:*:*:*
 cpe:2.3:a:asrock:rgbled:*:*:*:*:*:*:*:*
+cpe:2.3:a:asrtech-bd:paymenthub-gateway-for-whmcs:*:*:*:*:*:*:*:*
 cpe:2.3:a:assaabloy:control_id_gerencia_web:*:*:*:*:*:*:*:*
 cpe:2.3:a:assaabloy:control_id_idsecure:*:*:*:*:*:*:*:*
 cpe:2.3:a:assaabloy:control_id_rhid:*:*:*:*:*:*:*:*
@@ -17414,6 +17415,7 @@ cpe:2.3:a:devalcms:devalcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:devan-kerman:arrp:*:*:*:*:*:*:*:*
 cpe:2.3:a:devana:devana:*:*:*:*:*:*:*:*
 cpe:2.3:a:devarai:word_search_free:*:*:*:*:*:*:*:*
+cpe:2.3:a:devaslanphp:help-desk:*:*:*:*:*:*:*:*
 cpe:2.3:a:devaslanphp:project-management:*:*:*:*:*:*:*:*
 cpe:2.3:a:devaslanphp:project_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:devbits:register-plus:*:*:*:*:*:*:*:*
@@ -18256,6 +18258,7 @@ cpe:2.3:a:dokan-dev:dokany:*:*:*:*:*:*:*:*
 cpe:2.3:a:dokan:dokan:*:*:*:*:*:*:*:*
 cpe:2.3:a:dokan:dokan_pro_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:dokan_project:dokan:*:*:*:*:*:*:*:*
+cpe:2.3:a:dokany:dokany:*:*:*:*:*:*:*:*
 cpe:2.3:a:dokeos:dokeos:*:*:*:*:*:*:*:*
 cpe:2.3:a:dokeos:dokeos_community_release:*:*:*:*:*:*:*:*
 cpe:2.3:a:dokeos:e-learning_system:*:*:*:*:*:*:*:*
@@ -21543,6 +21546,7 @@ cpe:2.3:a:expressjs:body-parser:*:*:*:*:*:*:*:*
 cpe:2.3:a:expressjs:express:*:*:*:*:*:*:*:*
 cpe:2.3:a:expressjs:method-override:*:*:*:*:*:*:*:*
 cpe:2.3:a:expressjs:multer:*:*:*:*:*:*:*:*
+cpe:2.3:a:expresslrs:expresslrs-configurator:*:*:*:*:*:*:*:*
 cpe:2.3:a:expresstech:quiz_and_survey_master:*:*:*:*:*:*:*:*
 cpe:2.3:a:expresstech:responsive_menu:*:*:*:*:*:*:*:*
 cpe:2.3:a:expressvpn:expressvpn:*:*:*:*:*:*:*:*
@@ -26436,6 +26440,7 @@ cpe:2.3:a:gouae:dwd_realty:*:*:*:*:*:*:*:*
 cpe:2.3:a:gougucms:gougucms:*:*:*:*:*:*:*:*
 cpe:2.3:a:gougucms:pythagorean_oa_office_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:gouguoa:gouguoa:*:*:*:*:*:*:*:*
+cpe:2.3:a:gouguopen_studio:gouguoa:*:*:*:*:*:*:*:*
 cpe:2.3:a:gouguoyin:phprap:*:*:*:*:*:*:*:*
 cpe:2.3:a:gouniverse:golang_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:gource:gource:*:*:*:*:*:*:*:*
@@ -46721,6 +46726,9 @@ cpe:2.3:a:nero:waveeditor_help:*:*:*:*:*:*:*:*
 cpe:2.3:a:nersoft:live_music_plus:*:*:*:*:*:*:*:*
 cpe:2.3:a:nerves-hub:nerves_hub_web:*:*:*:*:*:*:*:*
 cpe:2.3:a:nerves-hub:nerveshub:*:*:*:*:*:*:*:*
+cpe:2.3:a:nerves-networking:nerves_discovery:*:*:*:*:*:*:*:*
+cpe:2.3:a:nerves-project:nerves_ssh:*:*:*:*:*:*:*:*
+cpe:2.3:a:nerves-project:uboot_env:*:*:*:*:*:*:*:*
 cpe:2.3:a:nervos:ckb:*:*:*:*:*:*:*:*
 cpe:2.3:a:nervos:molecule:*:*:*:*:*:*:*:*
 cpe:2.3:a:nervythemes:local_business_addons_for_elementor:*:*:*:*:*:*:*:*
@@ -49648,6 +49656,7 @@ cpe:2.3:a:open-ftpd:open-ftpd:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-gorotto:open-gorotto:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-graph_project:open-graph:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-gsd:gsd-core:*:*:*:*:*:*:*:*
+cpe:2.3:a:open-hand:hzero:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-iscsi_project:open-iscsi:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-medium:open-medium_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:open-metadata:openmetadata:*:*:*:*:*:*:*:*
@@ -67924,6 +67933,7 @@ cpe:2.3:a:symbiote:versionedfiles:*:*:*:*:*:*:*:*
 cpe:2.3:a:symbol:41x1_access_point:*:*:*:*:*:*:*:*
 cpe:2.3:a:symcon:ip_symcon:*:*:*:*:*:*:*:*
 cpe:2.3:a:symetrie_project:symetrie:*:*:*:*:*:*:*:*
+cpe:2.3:a:symetrix:edge_audio_dsp:*:*:*:*:*:*:*:*
 cpe:2.3:a:symfony:symfony:*:*:*:*:*:*:*:*
 cpe:2.3:a:symfony:twig-bridge:*:*:*:*:*:*:*:*
 cpe:2.3:a:symfony:twig-bundle:*:*:*:*:*:*:*:*
@@ -71208,6 +71218,7 @@ cpe:2.3:a:trendnet:tew-814dap:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-816drm:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-823dru:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-827dru_firmware:*:*:*:*:*:*:*:*
+cpe:2.3:a:trendnet:tew-921dap:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-wlc100:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew733gr:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tv-ip751wic:*:*:*:*:*:*:*:*
@@ -78793,6 +78804,7 @@ cpe:2.3:a:zeromq:libzmq:*:*:*:*:*:*:*:*
 cpe:2.3:a:zeromq:zeromq:*:*:*:*:*:*:*:*
 cpe:2.3:a:zeroo:http_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:zeroshell:zeroshell:*:*:*:*:*:*:*:*
+cpe:2.3:a:zerotier:one:*:*:*:*:*:*:*:*
 cpe:2.3:a:zerotier:zerotierone:*:*:*:*:*:*:*:*
 cpe:2.3:a:zerowdd:myblog:*:*:*:*:*:*:*:*
 cpe:2.3:a:zerowdd:studentmanager:*:*:*:*:*:*:*:*
@@ -121567,6 +121579,7 @@ cpe:2.3:h:linksys:fgw3000-hk:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:hpro200:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:ln1400:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mbe7000:*:*:*:*:*:*:*:*
+cpe:2.3:h:linksys:mr6350:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mr8300:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mr9600:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mx4200:*:*:*:*:*:*:*:*
