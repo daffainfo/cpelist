@@ -27342,6 +27342,7 @@ cpe:2.3:a:hashicorp:vault_community_edition:*:*:*:*:*:*:*:*
 cpe:2.3:a:hashicorp:vault_enterprise:*:*:*:*:*:*:*:*
 cpe:2.3:a:hashicorp:vault_provider_for_secrets_store_csi_driver:*:*:*:*:*:*:*:*
 cpe:2.3:a:hashicorp:waypoint:*:*:*:*:*:*:*:*
+cpe:2.3:a:hashlookup:poppy:*:*:*:*:*:*:*:*
 cpe:2.3:a:hashmarkconsulting:controlpanel:*:*:*:*:*:*:*:*
 cpe:2.3:a:hashover_project:hashover:*:*:*:*:*:*:*:*
 cpe:2.3:a:hashshield_project:hashshield:*:*:*:*:*:*:*:*
@@ -29604,6 +29605,7 @@ cpe:2.3:a:hpe:aruba_airwave:*:*:*:*:*:*:*:*
 cpe:2.3:a:hpe:aruba_clear_pass_policy_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:hpe:aruba_networking_private_5g_core:*:*:*:*:*:*:*:*
 cpe:2.3:a:hpe:autopass_license_server:*:*:*:*:*:*:*:*
+cpe:2.3:a:hpe:central:*:*:*:*:*:*:*:*
 cpe:2.3:a:hpe:control_repository_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:hpe:cray_system_management_software:*:*:*:*:*:*:*:*
 cpe:2.3:a:hpe:device_entitlement_gateway:*:*:*:*:*:*:*:*
@@ -39988,6 +39990,7 @@ cpe:2.3:a:loan_management_system_project:loan_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:lobacher_patrick:simplefilebrowser:*:*:*:*:*:*:*:*
 cpe:2.3:a:lobbyuniverse:lobby:*:*:*:*:*:*:*:*
 cpe:2.3:a:lobehub:lobe_chat:*:*:*:*:*:*:*:*
+cpe:2.3:a:lobehub:lobechat:*:*:*:*:*:*:*:*
 cpe:2.3:a:lobehub:lobehub:*:*:*:*:*:*:*:*
 cpe:2.3:a:loboevolution_project:loboevolution:*:*:*:*:*:*:*:*
 cpe:2.3:a:lobster-world:lobster_pro:*:*:*:*:*:*:*:*
@@ -52866,6 +52869,7 @@ cpe:2.3:a:payloadcms:payload:*:*:*:*:*:*:*:*
 cpe:2.3:a:payloadcms:payloadcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:paymattic:simple_payment_donations_\&_subscriptions:*:*:*:*:*:*:*:*
 cpe:2.3:a:payment_for_webform_project:payment_for_webform:*:*:*:*:*:*:*:*
+cpe:2.3:a:paymenter:paymenter:*:*:*:*:*:*:*:*
 cpe:2.3:a:paymentnepal:paymentnepal-opencart:*:*:*:*:*:*:*:*
 cpe:2.3:a:paymentplugins:stripe_for_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:paymentprocessorscript:ppscript:*:*:*:*:*:*:*:*
@@ -70799,6 +70803,7 @@ cpe:2.3:a:totolink:ac1200_t8:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:ac1200t10:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:ax3000:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:ca1200-poe:*:*:*:*:*:*:*:*
+cpe:2.3:a:totolink:ca3000x-poe:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:ca750-poe:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:cp450:*:*:*:*:*:*:*:*
 cpe:2.3:a:totolink:cp900_l:*:*:*:*:*:*:*:*
@@ -71209,6 +71214,7 @@ cpe:2.3:a:trendmicro:trend_micro_internet_security:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendmicro:trend_vision_one:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendmicro:txone_stellarone:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendmicro:virtual_mobile_infrastructure:*:*:*:*:*:*:*:*
+cpe:2.3:a:trendmicro:vision_one_service_gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendmicro:vpn:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendmicro:vpn_proxy_one:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendmicro:vpn_proxy_one_pro:*:*:*:*:*:*:*:*
@@ -75865,6 +75871,7 @@ cpe:2.3:a:wobeo:wp-safe-search:*:*:*:*:*:*:*:*
 cpe:2.3:a:wocu-monitoring:wocu_monitoring:*:*:*:*:*:*:*:*
 cpe:2.3:a:wofficeio:woffice_core:*:*:*:*:*:*:*:*
 cpe:2.3:a:wogan_may:litenews:*:*:*:*:*:*:*:*
+cpe:2.3:a:woider:articlecms:*:*:*:*:*:*:*:*
 cpe:2.3:a:wojtek_kaniewsk:libgadu:*:*:*:*:*:*:*:*
 cpe:2.3:a:wojtekmach:req:*:*:*:*:*:*:*:*
 cpe:2.3:a:wokamoto:simple_tweet:*:*:*:*:*:*:*:*
