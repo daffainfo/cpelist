@@ -15963,6 +15963,7 @@ cpe:2.3:a:daggerhartlab:openid_connect_generic_client:*:*:*:*:*:*:*:*
 cpe:2.3:a:daggerheart:query_wrangler:*:*:*:*:*:*:*:*
 cpe:2.3:a:dagsterlabs:dagster:*:*:*:*:*:*:*:*
 cpe:2.3:a:dagu:dagu:*:*:*:*:*:*:*:*
+cpe:2.3:a:dahaltn:php-basic-photo-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:dahlia:fedify:*:*:*:*:*:*:*:*
 cpe:2.3:a:dahuasecurity:dss_express:*:*:*:*:*:*:*:*
 cpe:2.3:a:dahuasecurity:dss_professional:*:*:*:*:*:*:*:*
@@ -22776,7 +22777,6 @@ cpe:2.3:a:film_tokens_by_contrib_project:film_tokens_by_contrib:*:*:*:*:*:*:*:*
 cpe:2.3:a:filr_project:filr:*:*:*:*:*:*:*:*
 cpe:2.3:a:filseclab:personal_firewall:*:*:*:*:*:*:*:*
 cpe:2.3:a:filseclab:twister_antivirus:*:*:*:*:*:*:*:*
-cpe:2.3:a:filter_custom_fields_and_taxonomies_light:filter_custom_fields_and_taxonomies_light:*:*:*:*:*:*:*:*
 cpe:2.3:a:filzip:filzip:*:*:*:*:*:*:*:*
 cpe:2.3:a:fimer:aurora_vision:*:*:*:*:*:*:*:*
 cpe:2.3:a:finalbeta:mywebsearch:*:*:*:*:*:*:*:*
@@ -37471,6 +37471,7 @@ cpe:2.3:a:kelvin_mo:simpleid:*:*:*:*:*:*:*:*
 cpe:2.3:a:kelvinmo:simplejwt:*:*:*:*:*:*:*:*
 cpe:2.3:a:kelvintoken_project:kelvintoken:*:*:*:*:*:*:*:*
 cpe:2.3:a:kemalyazici:shortcode_imdb:*:*:*:*:*:*:*:*
+cpe:2.3:a:kembolle:php-basic-photo-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:kemptechnologies:load_master:*:*:*:*:*:*:*:*
 cpe:2.3:a:kemptechnologies:loadmaster:*:*:*:*:*:*:*:*
 cpe:2.3:a:kemptechnologies:loadmaster_mt:*:*:*:*:*:*:*:*
@@ -59258,7 +59259,6 @@ cpe:2.3:a:richard_ellerbrock:ipplan:*:*:*:*:*:*:*:*
 cpe:2.3:a:richard_everitt:pileup:*:*:*:*:*:*:*:*
 cpe:2.3:a:richard_gooch:simpleinit:*:*:*:*:*:*:*:*
 cpe:2.3:a:richard_jones:virt-inspector:*:*:*:*:*:*:*:*
-cpe:2.3:a:richard_torres:thumbs_rating:*:*:*:*:*:*:*:*
 cpe:2.3:a:richardlerma:auto_coupons_for_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:richardo_ante:ubercart_ajax_cart:*:*:*:*:*:*:*:*
 cpe:2.3:a:richardrodger:jsonic:*:*:*:*:*:*:*:*
@@ -60000,7 +60000,6 @@ cpe:2.3:a:rolandd:ro_csvi:*:*:*:*:*:*:*:*
 cpe:2.3:a:rolandmurg:current_menu_item_for_custom_post_types:*:*:*:*:*:*:*:*
 cpe:2.3:a:role_delegation_project:role_delegation:*:*:*:*:*:*:*:*
 cpe:2.3:a:role_scoper_project:role_scoper:*:*:*:*:*:*:*:*
-cpe:2.3:a:rolfvangelder:order_your_posts_monthly:*:*:*:*:*:*:*:*
 cpe:2.3:a:rollbar:rollbar:*:*:*:*:*:*:*:*
 cpe:2.3:a:roller_weblogger:roller_weblogger:*:*:*:*:*:*:*:*
 cpe:2.3:a:rollup-plugin-dev-server_project:rollup-plugin-dev-server:*:*:*:*:*:*:*:*
@@ -78618,6 +78617,7 @@ cpe:2.3:a:zakkis:abc_advertise:*:*:*:*:*:*:*:*
 cpe:2.3:a:zakkis_technology_corporation:php_excel_parser:*:*:*:*:*:*:*:*
 cpe:2.3:a:zakon_group:openconf:*:*:*:*:*:*:*:*
 cpe:2.3:a:zakongroup:openconf:*:*:*:*:*:*:*:*
+cpe:2.3:a:zalando:postgres-operator:*:*:*:*:*:*:*:*
 cpe:2.3:a:zalando:skipper:*:*:*:*:*:*:*:*
 cpe:2.3:a:zalify:easy_email:*:*:*:*:*:*:*:*
 cpe:2.3:a:zalo:zalo:*:*:*:*:*:*:*:*
