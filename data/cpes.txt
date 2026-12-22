@@ -7417,6 +7417,7 @@ cpe:2.3:a:baserow:baserow:*:*:*:*:*:*:*:*
 cpe:2.3:a:basespace_ruby_sdk_project:basespace_ruby_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:baseurl:yum:*:*:*:*:*:*:*:*
 cpe:2.3:a:bashgaming:bingo_bash_free_bingo_casino:*:*:*:*:*:*:*:*
+cpe:2.3:a:basho:riak_core:*:*:*:*:*:*:*:*
 cpe:2.3:a:basic-cms:basic-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:basic-cms:sweetrice:*:*:*:*:*:*:*:*
 cpe:2.3:a:basic_analysis_and_security_engine:base:*:*:*:*:*:*:*:*
@@ -12921,6 +12922,7 @@ cpe:2.3:a:cjbi:wetech-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:cjg_explorer_pro:cjg_explorer_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:cjguestbook:cjguestbook:*:*:*:*:*:*:*:*
 cpe:2.3:a:cjguestbook_project:cjguestbook:*:*:*:*:*:*:*:*
+cpe:2.3:a:cjimison:riak_core_ng_up:*:*:*:*:*:*:*:*
 cpe:2.3:a:cjmall:cjmall:*:*:*:*:*:*:*:*
 cpe:2.3:a:cjoverkill:cjoverkill:*:*:*:*:*:*:*:*
 cpe:2.3:a:cjson_project:cjson:*:*:*:*:*:*:*:*
@@ -13006,6 +13008,7 @@ cpe:2.3:a:classyfrieds_project:classyfrieds:*:*:*:*:*:*:*:*
 cpe:2.3:a:clastix:capsule-proxy:*:*:*:*:*:*:*:*
 cpe:2.3:a:clastix:capsule:*:*:*:*:*:*:*:*
 cpe:2.3:a:clastix:kamaji:*:*:*:*:*:*:*:*
+cpe:2.3:a:claude-did-this:mcpcontrol:*:*:*:*:*:*:*:*
 cpe:2.3:a:claudio_klingler:quixplorer:*:*:*:*:*:*:*:*
 cpe:2.3:a:claudio_matsuoka:extended_module_player:*:*:*:*:*:*:*:*
 cpe:2.3:a:claus_due:sysutils:*:*:*:*:*:*:*:*
@@ -38345,6 +38348,7 @@ cpe:2.3:a:kyocera:net_admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:kyocera:net_viewer:*:*:*:*:*:*:*:*
 cpe:2.3:a:kyoceramita:product_library:*:*:*:*:*:*:*:*
 cpe:2.3:a:kyoceramita:scanner_file_utility:*:*:*:*:*:*:*:*
+cpe:2.3:a:kyorai:riak_core_ng:*:*:*:*:*:*:*:*
 cpe:2.3:a:kyrol:internet_security:*:*:*:*:*:*:*:*
 cpe:2.3:a:kyrolsecuritylabs:kyrol_internet_security:*:*:*:*:*:*:*:*
 cpe:2.3:a:kysely:kysely:*:*:*:*:*:*:*:*
@@ -50168,6 +50172,8 @@ cpe:2.3:a:openreplay:openreplay:*:*:*:*:*:*:*:*
 cpe:2.3:a:openresolv_project:openresolv:*:*:*:*:*:*:*:*
 cpe:2.3:a:openresty:lua-nginx-module:*:*:*:*:*:*:*:*
 cpe:2.3:a:openresty:openresty:*:*:*:*:*:*:*:*
+cpe:2.3:a:openriak:riak_core:*:*:*:*:*:*:*:*
+cpe:2.3:a:openriak:riak_kv:*:*:*:*:*:*:*:*
 cpe:2.3:a:openrobotics:robot_operating_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:opensagres:xdocreport:*:*:*:*:*:*:*:*
 cpe:2.3:a:opensandbox-group:opensandbox:*:*:*:*:*:*:*:*
@@ -59269,6 +59275,7 @@ cpe:2.3:a:rhukster:dom-sanitizer:*:*:*:*:*:*:*:*
 cpe:2.3:a:rhymix:rhymix:*:*:*:*:*:*:*:*
 cpe:2.3:a:rhysmorgan134:react-carplay:*:*:*:*:*:*:*:*
 cpe:2.3:a:rhythm:tcptrack:*:*:*:*:*:*:*:*
+cpe:2.3:a:riak-core-lite:riak_core_lite:*:*:*:*:*:*:*:*
 cpe:2.3:a:rianxosencabos_cms:rianxosencabos_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:ribafs:mini_cms_ribafs:*:*:*:*:*:*:*:*
 cpe:2.3:a:ribboncommunications:sbc_swe_lite_web:*:*:*:*:*:*:*:*
@@ -62826,6 +62833,7 @@ cpe:2.3:a:seur_oficial_project:seur_oficial:*:*:*:*:*:*:*:*
 cpe:2.3:a:seven_bulls:christmas_words:*:*:*:*:*:*:*:*
 cpe:2.3:a:sevencs:ec2007_kernel:*:*:*:*:*:*:*:*
 cpe:2.3:a:sevencs:orca_g2:*:*:*:*:*:*:*:*
+cpe:2.3:a:sevenseacat:cinder:*:*:*:*:*:*:*:*
 cpe:2.3:a:sevenspark:bellows_accordion_menu:*:*:*:*:*:*:*:*
 cpe:2.3:a:sevenspark:contact_form_7_-_dynamic_text_extension:*:*:*:*:*:*:*:*
 cpe:2.3:a:sevenspark:shiftnav:*:*:*:*:*:*:*:*
@@ -75035,6 +75043,7 @@ cpe:2.3:a:webkul:uvdesk:*:*:*:*:*:*:*:*
 cpe:2.3:a:weblabyrinth_project:weblabyrinth:*:*:*:*:*:*:*:*
 cpe:2.3:a:weblate:weblate:*:*:*:*:*:*:*:*
 cpe:2.3:a:weblate:wlc:*:*:*:*:*:*:*:*
+cpe:2.3:a:weblateorg:weblate:*:*:*:*:*:*:*:*
 cpe:2.3:a:weblaudos:weblaudos:*:*:*:*:*:*:*:*
 cpe:2.3:a:webliberty:simple_spoiler:*:*:*:*:*:*:*:*
 cpe:2.3:a:weblication:cms_core_\&_grid:*:*:*:*:*:*:*:*
@@ -122793,6 +122802,7 @@ cpe:2.3:h:mercer:v2_chromebook:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercury:gapm-7100:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercury:gapm-7200:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercury:gapm-8000:*:*:*:*:*:*:*:*
+cpe:2.3:h:mercury:max1500g:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercury:mer1200:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercury:mer1200g:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercurycom:a15:*:*:*:*:*:*:*:*
