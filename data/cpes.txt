@@ -9193,6 +9193,7 @@ cpe:2.3:a:brevo:newsletter\,_smtp\,_email_marketing_and_subscribe:*:*:*:*:*:*:*:
 cpe:2.3:a:brew:mruby:*:*:*:*:*:*:*:*
 cpe:2.3:a:brew_city_software:flexlabel_ocx:*:*:*:*:*:*:*:*
 cpe:2.3:a:brewblogger:brewblogger:*:*:*:*:*:*:*:*
+cpe:2.3:a:brf-tech:filex:*:*:*:*:*:*:*:*
 cpe:2.3:a:brian_akers:mod_layout:*:*:*:*:*:*:*:*
 cpe:2.3:a:brian_akers:mod_mp3:*:*:*:*:*:*:*:*
 cpe:2.3:a:brian_altenhofel:slidebox:*:*:*:*:*:*:*:*
@@ -10693,6 +10694,7 @@ cpe:2.3:a:carbonize:lazarus_guestbook:*:*:*:*:*:*:*:*
 cpe:2.3:a:carceresbe_project:carceresbe:*:*:*:*:*:*:*:*
 cpe:2.3:a:card_holder_management_system_project:card_holder_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:cardfactory_project:cardfactory:*:*:*:*:*:*:*:*
+cpe:2.3:a:cardforest:key-path:*:*:*:*:*:*:*:*
 cpe:2.3:a:cardgate:cardgate_payments:*:*:*:*:*:*:*:*
 cpe:2.3:a:cardinal_cms_project:cardinal_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:cardozatechnologies:cardoza-3d-tag-cloud:*:*:*:*:*:*:*:*
@@ -13641,6 +13643,7 @@ cpe:2.3:a:code-projects:online_shop_stores:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:online_shopping_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:online_ticket_reservation_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:online_voting_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:code-projects:patient_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:patient_record_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:pharmacy_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:pharmacy_management_system:*:*:*:*:*:*:*:*
@@ -55005,6 +55008,7 @@ cpe:2.3:a:plantronics:plantronics_hub:*:*:*:*:*:*:*:*
 cpe:2.3:a:plantuml:plantuml:*:*:*:*:*:*:*:*
 cpe:2.3:a:planview:spigit:*:*:*:*:*:*:*:*
 cpe:2.3:a:plasma-web:quickform:*:*:*:*:*:*:*:*
+cpe:2.3:a:plasmic:plasmic:*:*:*:*:*:*:*:*
 cpe:2.3:a:plasmoapp:rpshare:*:*:*:*:*:*:*:*
 cpe:2.3:a:plasticscm:plastic_scm:*:*:*:*:*:*:*:*
 cpe:2.3:a:plataformatec:devise:*:*:*:*:*:*:*:*
@@ -62782,6 +62786,7 @@ cpe:2.3:a:setelsa-security:conacwin:*:*:*:*:*:*:*:*
 cpe:2.3:a:seth_leonard:book_of_guests:*:*:*:*:*:*:*:*
 cpe:2.3:a:seth_leonard:post_it:*:*:*:*:*:*:*:*
 cpe:2.3:a:seth_m._knorr:biz_mail_form:*:*:*:*:*:*:*:*
+cpe:2.3:a:setiawan007:sistem_informasi_keuangan:*:*:*:*:*:*:*:*
 cpe:2.3:a:setor:sil:*:*:*:*:*:*:*:*
 cpe:2.3:a:setor_informatica_sistema_inteligente_para_laboritorios_\/sil\/:setor_informatica_sistema_inteligente_para_laboritorios_\/sil\/:*:*:*:*:*:*:*:*
 cpe:2.3:a:setorinformatica:s.i.l.:*:*:*:*:*:*:*:*
@@ -72267,6 +72272,7 @@ cpe:2.3:a:ultrix:dxterm:*:*:*:*:*:*:*:*
 cpe:2.3:a:ultrize:minibill:*:*:*:*:*:*:*:*
 cpe:2.3:a:ultrize:timesheet:*:*:*:*:*:*:*:*
 cpe:2.3:a:ulyssesonline:black-letterhead:*:*:*:*:*:*:*:*
+cpe:2.3:a:umami-software:umami:*:*:*:*:*:*:*:*
 cpe:2.3:a:umami:umami:*:*:*:*:*:*:*:*
 cpe:2.3:a:umami:umami_analytics:*:*:*:*:*:*:*:*
 cpe:2.3:a:umanni:human_resources:*:*:*:*:*:*:*:*
@@ -77658,6 +77664,7 @@ cpe:2.3:a:xithrius:twitch-tui:*:*:*:*:*:*:*:*
 cpe:2.3:a:xiti:xiti_tracking_script:*:*:*:*:*:*:*:*
 cpe:2.3:a:xiuno:xiunobbs:*:*:*:*:*:*:*:*
 cpe:2.3:a:xiuno_bbs_project:xiuno_bbs:*:*:*:*:*:*:*:*
+cpe:2.3:a:xiv4m:fastdrop:*:*:*:*:*:*:*:*
 cpe:2.3:a:xiweicheng:teamwork_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:xixianliang:harmonyos_mcp_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:xixun:xixuntiantian:*:*:*:*:*:*:*:*
