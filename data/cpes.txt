@@ -3556,6 +3556,7 @@ cpe:2.3:a:anasedreesi:marquee_elementor_with_posts:*:*:*:*:*:*:*:*
 cpe:2.3:a:anblik:image-gallery-with-slideshow:*:*:*:*:*:*:*:*
 cpe:2.3:a:anchor-lang:anchor:*:*:*:*:*:*:*:*
 cpe:2.3:a:anchor:anchor_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:anchor:cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:anchorcms:anchor:*:*:*:*:*:*:*:*
 cpe:2.3:a:anchorcms:anchor_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:anchore:anchore:*:*:*:*:*:*:*:*
@@ -24652,6 +24653,7 @@ cpe:2.3:a:gchq:stroom:*:*:*:*:*:*:*:*
 cpe:2.3:a:gcis:aspcart:*:*:*:*:*:*:*:*
 cpe:2.3:a:gclib_project:gclib:*:*:*:*:*:*:*:*
 cpe:2.3:a:gcontact:gcontact:*:*:*:*:*:*:*:*
+cpe:2.3:a:gcpaas:dataroom:*:*:*:*:*:*:*:*
 cpe:2.3:a:gcrtokenerc20_project:gcrtokenerc20:*:*:*:*:*:*:*:*
 cpe:2.3:a:gcsdesign:wp_category_dropdown:*:*:*:*:*:*:*:*
 cpe:2.3:a:gcspublishing:beekeeping_forum:*:*:*:*:*:*:*:*
@@ -55737,6 +55739,7 @@ cpe:2.3:a:predictapp_project:predictapp:*:*:*:*:*:*:*:*
 cpe:2.3:a:predictionfootball:predictionfootball:*:*:*:*:*:*:*:*
 cpe:2.3:a:preemptive_solutions:dotfuscator:*:*:*:*:*:*:*:*
 cpe:2.3:a:prefect:prefect:*:*:*:*:*:*:*:*
+cpe:2.3:a:prefecthq:fastmcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:prelude-technologies:prewikka:*:*:*:*:*:*:*:*
 cpe:2.3:a:premailer:css_parser:*:*:*:*:*:*:*:*
 cpe:2.3:a:premid:premid:*:*:*:*:*:*:*:*
@@ -58860,6 +58863,7 @@ cpe:2.3:a:remark42:remark42:*:*:*:*:*:*:*:*
 cpe:2.3:a:remark:remark-html:*:*:*:*:*:*:*:*
 cpe:2.3:a:remarkable_project:remarkable:*:*:*:*:*:*:*:*
 cpe:2.3:a:remarshal_project:remarshal:*:*:*:*:*:*:*:*
+cpe:2.3:a:rembish:textatanycost:*:*:*:*:*:*:*:*
 cpe:2.3:a:remi_jean:zwii:*:*:*:*:*:*:*:*
 cpe:2.3:a:remi_lefebvre:advanced_tftp:*:*:*:*:*:*:*:*
 cpe:2.3:a:remi_vanicat:realtimebattle:*:*:*:*:*:*:*:*
