@@ -20038,6 +20038,7 @@ cpe:2.3:a:elfspirit_project:elfspirit:*:*:*:*:*:*:*:*
 cpe:2.3:a:elfutils_project:elfutils:*:*:*:*:*:*:*:*
 cpe:2.3:a:elgg:elgg:*:*:*:*:*:*:*:*
 cpe:2.3:a:eliacom:enhanced_sql_portal:*:*:*:*:*:*:*:*
+cpe:2.3:a:elias-black:landing-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:elide:elide:*:*:*:*:*:*:*:*
 cpe:2.3:a:elido:face_control:*:*:*:*:*:*:*:*
 cpe:2.3:a:eliehanna:compress_\&_upload:*:*:*:*:*:*:*:*
@@ -29663,6 +29664,7 @@ cpe:2.3:a:hrp2000:e-hr:*:*:*:*:*:*:*:*
 cpe:2.3:a:hrsale:hrsale:*:*:*:*:*:*:*:*
 cpe:2.3:a:hrsale_project:hrsale:*:*:*:*:*:*:*:*
 cpe:2.3:a:hrshadhin:cloudschool:*:*:*:*:*:*:*:*
+cpe:2.3:a:hrtl:6-softcrm:*:*:*:*:*:*:*:*
 cpe:2.3:a:hrworks:hrworks:*:*:*:*:*:*:*:*
 cpe:2.3:a:hrwtoken_project:hrwtoken:*:*:*:*:*:*:*:*
 cpe:2.3:a:hs-web:hsweb-framework:*:*:*:*:*:*:*:*
@@ -57573,6 +57575,7 @@ cpe:2.3:a:radiustheme:variation_images_gallery_for_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:radiustheme:widget_for_google_reviews:*:*:*:*:*:*:*:*
 cpe:2.3:a:radix:smart_recovery:*:*:*:*:*:*:*:*
 cpe:2.3:a:radix_iot:mango_api:*:*:*:*:*:*:*:*
+cpe:2.3:a:radixiot:bacnet4j:*:*:*:*:*:*:*:*
 cpe:2.3:a:radixiot:mango:*:*:*:*:*:*:*:*
 cpe:2.3:a:radixiot:mangoapi:*:*:*:*:*:*:*:*
 cpe:2.3:a:radmin:advanced_ip_scanner:*:*:*:*:*:*:*:*
@@ -71240,6 +71243,7 @@ cpe:2.3:a:trendnet:tew-827dru_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-921dap:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-wlc100:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew733gr:*:*:*:*:*:*:*:*
+cpe:2.3:a:trendnet:tv-ip121w:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tv-ip751wic:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendylogics:crypto_currency_tracker:*:*:*:*:*:*:*:*
 cpe:2.3:a:trentm:bunyan:*:*:*:*:*:*:*:*
@@ -90346,6 +90350,7 @@ cpe:2.3:h:d-link:dcm-604:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dcm-704:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dcs-1100:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dcs-1130:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dcs-1130l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dcs-2102:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dcs-2103_hd_cube_network_camera:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dcs-2121:*:*:*:*:*:*:*:*
