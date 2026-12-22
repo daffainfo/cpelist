@@ -42956,6 +42956,7 @@ cpe:2.3:a:microsoft:antigen:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:antigen_for_exchange:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:antigen_for_smtp_gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:antispyware:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:aosm:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:app_installer:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:application_insights_profiler:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:application_inspector:*:*:*:*:*:*:*:*
@@ -43708,6 +43709,7 @@ cpe:2.3:a:microsoft:sql_server_2022_integration_services:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:sql_server_2025:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:sql_server_desktop_engine:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:sql_server_express_edition:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:sql_server_integration_services:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:sql_server_management_studio:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:sql_server_management_studio_express:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:sql_server_reporting_services:*:*:*:*:*:*:*:*
@@ -54612,6 +54614,7 @@ cpe:2.3:a:pig4cloud:pig:*:*:*:*:*:*:*:*
 cpe:2.3:a:pigcms:pigcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:pigg:cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:pihome:maxair:*:*:*:*:*:*:*:*
+cpe:2.3:a:pihome:pihome:*:*:*:*:*:*:*:*
 cpe:2.3:a:pijey:simple_public_chat_room:*:*:*:*:*:*:*:*
 cpe:2.3:a:pike:pike:*:*:*:*:*:*:*:*
 cpe:2.3:a:pikepdf_project:pikepdf:*:*:*:*:*:*:*:*
