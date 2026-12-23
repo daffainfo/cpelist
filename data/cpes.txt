@@ -43796,6 +43796,7 @@ cpe:2.3:a:microsoft:team_foundation_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:teams:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:teams_panels:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:teams_phones:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:teams_software_development_kit:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:telemetry_dashboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:telnet_client:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:teredo:*:*:*:*:*:*:*:*
@@ -59018,6 +59019,7 @@ cpe:2.3:a:remyandrade:wedding_guest_e-book:*:*:*:*:*:*:*:*
 cpe:2.3:a:remyandrade:workout_journal_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:rename_project:rename:*:*:*:*:*:*:*:*
 cpe:2.3:a:rename_wp-login_project:rename_wp-login:*:*:*:*:*:*:*:*
+cpe:2.3:a:renan_bastos:image-to-base64:*:*:*:*:*:*:*:*
 cpe:2.3:a:renasoft:netjetserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:renaud_deraison:faxsurvey:*:*:*:*:*:*:*:*
 cpe:2.3:a:renaud_deraison:jj:*:*:*:*:*:*:*:*
@@ -90594,6 +90596,7 @@ cpe:2.3:h:d-link:dir-822:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-822a:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-823:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-823g:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-823x:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-825:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-825\/a:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-825\/ac:*:*:*:*:*:*:*:*
