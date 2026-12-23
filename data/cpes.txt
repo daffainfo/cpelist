@@ -13853,6 +13853,7 @@ cpe:2.3:a:codehaus-plexus:plexus-utils:*:*:*:*:*:*:*:*
 cpe:2.3:a:codehaus:redback:*:*:*:*:*:*:*:*
 cpe:2.3:a:codehaus:xfire:*:*:*:*:*:*:*:*
 cpe:2.3:a:codehooligans:simply_exclude:*:*:*:*:*:*:*:*
+cpe:2.3:a:codehubx:gas_connection_booking:*:*:*:*:*:*:*:*
 cpe:2.3:a:codeigniter-restserver_project:codeigniter-restserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:codeigniter:codeigniter:*:*:*:*:*:*:*:*
 cpe:2.3:a:codeigniter:shield:*:*:*:*:*:*:*:*
@@ -41028,6 +41029,7 @@ cpe:2.3:a:makit:newsposter_script:*:*:*:*:*:*:*:*
 cpe:2.3:a:maklerplus:maklerplus:*:*:*:*:*:*:*:*
 cpe:2.3:a:makotemplates:mako:*:*:*:*:*:*:*:*
 cpe:2.3:a:maku:maku-boot:*:*:*:*:*:*:*:*
+cpe:2.3:a:makunet:maku-boot:*:*:*:*:*:*:*:*
 cpe:2.3:a:makves:dcap:*:*:*:*:*:*:*:*
 cpe:2.3:a:malach-it:boruta:*:*:*:*:*:*:*:*
 cpe:2.3:a:malach-it:boruta_auth:*:*:*:*:*:*:*:*
@@ -75364,6 +75366,7 @@ cpe:2.3:a:weekly_drawing_contest:weekly_drawing_contest:*:*:*:*:*:*:*:*
 cpe:2.3:a:weekly_schedule_project:weekly_schedule:*:*:*:*:*:*:*:*
 cpe:2.3:a:weeklynews_theme_project:weeklynews_theme:*:*:*:*:*:*:*:*
 cpe:2.3:a:ween:management_panel:*:*:*:*:*:*:*:*
+cpe:2.3:a:weengine:weengine:*:*:*:*:*:*:*:*
 cpe:2.3:a:weentech:weencompany:*:*:*:*:*:*:*:*
 cpe:2.3:a:weeverapps:mcmaster_marauders:*:*:*:*:*:*:*:*
 cpe:2.3:a:weex:weex:*:*:*:*:*:*:*:*
