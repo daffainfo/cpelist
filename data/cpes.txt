@@ -117331,6 +117331,11 @@ cpe:2.3:h:intelbras:action_rf_1200:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:ata_200:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:cip_92200:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:icip_30:*:*:*:*:*:*:*:*
+cpe:2.3:h:intelbras:im4_c:*:*:*:*:*:*:*:*
+cpe:2.3:h:intelbras:im5_sc:*:*:*:*:*:*:*:*
+cpe:2.3:h:intelbras:im7_fc:*:*:*:*:*:*:*:*
+cpe:2.3:h:intelbras:ime_360_c:*:*:*:*:*:*:*:*
+cpe:2.3:h:intelbras:imx_c:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:invu_7016_ft:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:iwr_1000n:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:iwr_3000n:*:*:*:*:*:*:*:*
