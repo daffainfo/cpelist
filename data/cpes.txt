@@ -21349,6 +21349,7 @@ cpe:2.3:a:eventum_project:eventum:*:*:*:*:*:*:*:*
 cpe:2.3:a:evenzia:evenzia_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:eveo:urve_web_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:ever:traduora:*:*:*:*:*:*:*:*
+cpe:2.3:a:ever_co_ltd:traduora:*:*:*:*:*:*:*:*
 cpe:2.3:a:everest:everest-core:*:*:*:*:*:*:*:*
 cpe:2.3:a:everest:peakhmi:*:*:*:*:*:*:*:*
 cpe:2.3:a:everest_poker_project:everest_poker:*:*:*:*:*:*:*:*
@@ -38304,6 +38305,7 @@ cpe:2.3:a:kuronecostudio:noble_sticker_\"free\":*:*:*:*:*:*:*:*
 cpe:2.3:a:kurrent:eventstoredb:*:*:*:*:*:*:*:*
 cpe:2.3:a:kurt_gusbeth:myquizpoll:*:*:*:*:*:*:*:*
 cpe:2.3:a:kurt_kunig:kk_downloader:*:*:*:*:*:*:*:*
+cpe:2.3:a:kurtmckee:feedparser:*:*:*:*:*:*:*:*
 cpe:2.3:a:kurzweiledu:kurzweil_1000:*:*:*:*:*:*:*:*
 cpe:2.3:a:kurzweiledu:kurzweil_3000:*:*:*:*:*:*:*:*
 cpe:2.3:a:kusaba:kusaba:*:*:*:*:*:*:*:*
@@ -42625,6 +42627,7 @@ cpe:2.3:a:metyus:forum_portal:*:*:*:*:*:*:*:*
 cpe:2.3:a:meucarrinho:grocery_list_-_tomatoes:*:*:*:*:*:*:*:*
 cpe:2.3:a:mevin:basic-php-events-lister:*:*:*:*:*:*:*:*
 cpe:2.3:a:mevin:basic_php_events_lister:*:*:*:*:*:*:*:*
+cpe:2.3:a:mewinter:eventin_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:mewsoft:netauction:*:*:*:*:*:*:*:*
 cpe:2.3:a:mext:ebidsettingchecker:*:*:*:*:*:*:*:*
 cpe:2.3:a:mezereon:smart_search_and_filter:*:*:*:*:*:*:*:*
@@ -57721,6 +57724,7 @@ cpe:2.3:a:rajarora795:recently_viewed_products:*:*:*:*:*:*:*:*
 cpe:2.3:a:rajesh2211:doctor-appointment-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:rajesh_thanoch:quick_learn:*:*:*:*:*:*:*:*
 cpe:2.3:a:rajkakadiya:password_protected_store_for_woocommerce:*:*:*:*:*:*:*:*
+cpe:2.3:a:rajkakadiya:password_protected_woo_store:*:*:*:*:*:*:*:*
 cpe:2.3:a:rajneel_lal_totaram:usp_foss_distribution:*:*:*:*:*:*:*:*
 cpe:2.3:a:rajtestico_project:rajtestico:*:*:*:*:*:*:*:*
 cpe:2.3:a:rajvi-patel-22:restaurant-management-system-dbms-project:*:*:*:*:*:*:*:*
@@ -57894,6 +57898,7 @@ cpe:2.3:a:ratbox:ircd-ratbox:*:*:*:*:*:*:*:*
 cpe:2.3:a:ratcf:ratcf:*:*:*:*:*:*:*:*
 cpe:2.3:a:rateit:rateit:*:*:*:*:*:*:*:*
 cpe:2.3:a:ratemyagent:ratemyagent:*:*:*:*:*:*:*:*
+cpe:2.3:a:ratemyagent:ratemyagent_official:*:*:*:*:*:*:*:*
 cpe:2.3:a:rathena:fluxcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:rathena:rathena:*:*:*:*:*:*:*:*
 cpe:2.3:a:rating-widget:ratingwidget:*:*:*:*:*:*:*:*
@@ -58918,6 +58923,7 @@ cpe:2.3:a:remicoin_project:remicoin:*:*:*:*:*:*:*:*
 cpe:2.3:a:remileclercq:hide_admin_notices_-_admin_notification_center_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:remilia:re\:wp:*:*:*:*:*:*:*:*
 cpe:2.3:a:remise:payment_module:*:*:*:*:*:*:*:*
+cpe:2.3:a:remix:history:*:*:*:*:*:*:*:*
 cpe:2.3:a:remlab:web_mech_designer:*:*:*:*:*:*:*:*
 cpe:2.3:a:remnawave:remnawave_backend:*:*:*:*:*:*:*:*
 cpe:2.3:a:remobjects:remoting_sdk_9:*:*:*:*:*:*:*:*
@@ -64244,6 +64250,7 @@ cpe:2.3:a:sinatrateam:sinatra:*:*:*:*:*:*:*:*
 cpe:2.3:a:sincerely:ink_cards:*:*:*:*:*:*:*:*
 cpe:2.3:a:sinch:mailjet:*:*:*:*:*:*:*:*
 cpe:2.3:a:sindresorhus:file-type:*:*:*:*:*:*:*:*
+cpe:2.3:a:sindresorhus:got:*:*:*:*:*:*:*:*
 cpe:2.3:a:sindresorhus:ky:*:*:*:*:*:*:*:*
 cpe:2.3:a:sindresorhus:ora:*:*:*:*:*:*:*:*
 cpe:2.3:a:sindresorhus:type-fest:*:*:*:*:*:*:*:*
@@ -66945,6 +66952,7 @@ cpe:2.3:a:stvs:provision:*:*:*:*:*:*:*:*
 cpe:2.3:a:stwc-counter:stwc-counter:*:*:*:*:*:*:*:*
 cpe:2.3:a:style_it_project:style_it:*:*:*:*:*:*:*:*
 cpe:2.3:a:stylefeng:guns:*:*:*:*:*:*:*:*
+cpe:2.3:a:stylemixmes:ulisting:*:*:*:*:*:*:*:*
 cpe:2.3:a:stylemixthemes:bookit:*:*:*:*:*:*:*:*
 cpe:2.3:a:stylemixthemes:consulting_elementor_widgets:*:*:*:*:*:*:*:*
 cpe:2.3:a:stylemixthemes:cost_calculator_builder:*:*:*:*:*:*:*:*
@@ -71667,6 +71675,7 @@ cpe:2.3:a:turn-k:k-search:*:*:*:*:*:*:*:*
 cpe:2.3:a:turn\!_project:turn\!:*:*:*:*:*:*:*:*
 cpe:2.3:a:turn_off_all_comments_project:turn_off_all_comments:*:*:*:*:*:*:*:*
 cpe:2.3:a:turnatasarim:advertising_administration_panel:*:*:*:*:*:*:*:*
+cpe:2.3:a:turnhub:expression:*:*:*:*:*:*:*:*
 cpe:2.3:a:turnkey_solutions:sunshop_shopping_cart:*:*:*:*:*:*:*:*
 cpe:2.3:a:turnkey_web_tools:php_live_helper:*:*:*:*:*:*:*:*
 cpe:2.3:a:turnkey_web_tools:php_simple_shop:*:*:*:*:*:*:*:*
@@ -74577,6 +74586,7 @@ cpe:2.3:a:wayne_allen:postie:*:*:*:*:*:*:*:*
 cpe:2.3:a:wayneconnor:sliding_door:*:*:*:*:*:*:*:*
 cpe:2.3:a:wayneeseguin:ruby_version_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:wayos:ibr-7150:*:*:*:*:*:*:*:*
+cpe:2.3:a:wayos:ws-9-a2:*:*:*:*:*:*:*:*
 cpe:2.3:a:wazirx_app:wazirx_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:wazuh:wazuh-dashboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:wazuh:wazuh-kibana-app:*:*:*:*:*:*:*:*
