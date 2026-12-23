@@ -32368,6 +32368,9 @@ cpe:2.3:a:infornweb:post_list_designer:*:*:*:*:*:*:*:*
 cpe:2.3:a:infornweb:post_slider_and_post_carousel:*:*:*:*:*:*:*:*
 cpe:2.3:a:infornweb:posts_list_designer:*:*:*:*:*:*:*:*
 cpe:2.3:a:infornweb:posts_list_designer_by_category:*:*:*:*:*:*:*:*
+cpe:2.3:a:infosave2007:amnezia_vpn:*:*:*:*:*:*:*:*
+cpe:2.3:a:infosave2007:amnezia_vpn_web_panel:*:*:*:*:*:*:*:*
+cpe:2.3:a:infosave2007:amneziavpn:*:*:*:*:*:*:*:*
 cpe:2.3:a:infoscience:elc_analytics:*:*:*:*:*:*:*:*
 cpe:2.3:a:infoscience:logstorage:*:*:*:*:*:*:*:*
 cpe:2.3:a:infoseek:ultraseek_server:*:*:*:*:*:*:*:*
@@ -47050,6 +47053,7 @@ cpe:2.3:a:netcore:nbr200v2:*:*:*:*:*:*:*:*
 cpe:2.3:a:netcore:nr268:*:*:*:*:*:*:*:*
 cpe:2.3:a:netcore:nr289-ge:*:*:*:*:*:*:*:*
 cpe:2.3:a:netcore:power13:*:*:*:*:*:*:*:*
+cpe:2.3:a:netcore:power_8l:*:*:*:*:*:*:*:*
 cpe:2.3:a:netcplus:browsegate:*:*:*:*:*:*:*:*
 cpe:2.3:a:netcplus:businessmail:*:*:*:*:*:*:*:*
 cpe:2.3:a:netcracker:resource_management_system:*:*:*:*:*:*:*:*
@@ -69098,6 +69102,7 @@ cpe:2.3:a:tencent:tencent:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:tencent_distributed_sql:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:tface:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:tim:*:*:*:*:*:*:*:*
+cpe:2.3:a:tencent:tnn:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:tscancode:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:vconsole:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:wblog:*:*:*:*:*:*:*:*
