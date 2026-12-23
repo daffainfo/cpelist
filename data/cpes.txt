@@ -2201,6 +2201,7 @@ cpe:2.3:a:aguidrevitch:wp_meteor_website_speed_optimization_addon:*:*:*:*:*:*:*:
 cpe:2.3:a:agustinberasategui:ab_categories_search_widget:*:*:*:*:*:*:*:*
 cpe:2.3:a:ahhp-portal:ahhp-portal:*:*:*:*:*:*:*:*
 cpe:2.3:a:ahime:ahime_image_printer:*:*:*:*:*:*:*:*
+cpe:2.3:a:ahknight:httpsig:*:*:*:*:*:*:*:*
 cpe:2.3:a:ahmattox:processing_embed_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:ahmed_abdel-hamid_mohamed:acon:*:*:*:*:*:*:*:*
 cpe:2.3:a:ahmet_donmez:webeyes_guest_book:*:*:*:*:*:*:*:*
@@ -6087,6 +6088,7 @@ cpe:2.3:a:aurora:aurora_framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:auroradao:aura:*:*:*:*:*:*:*:*
 cpe:2.3:a:auroradao:idex_membership:*:*:*:*:*:*:*:*
 cpe:2.3:a:ausimods:e-cart:*:*:*:*:*:*:*:*
+cpe:2.3:a:ausland_consultoria_inform_tica:goldway_erp:*:*:*:*:*:*:*:*
 cpe:2.3:a:austin_contract_computing:merchant_order_form:*:*:*:*:*:*:*:*
 cpe:2.3:a:ausweisapp:online-ausweis-funktion:*:*:*:*:*:*:*:*
 cpe:2.3:a:autartica:com_autartimonial:*:*:*:*:*:*:*:*
@@ -20612,6 +20614,7 @@ cpe:2.3:a:engeman:web:*:*:*:*:*:*:*:*
 cpe:2.3:a:engenius:enh1350ext:*:*:*:*:*:*:*:*
 cpe:2.3:a:engenius:ens500-ac:*:*:*:*:*:*:*:*
 cpe:2.3:a:engenius:ens620ext:*:*:*:*:*:*:*:*
+cpe:2.3:a:engetron:wbrc-iii:*:*:*:*:*:*:*:*
 cpe:2.3:a:enghouse:contact_center\:_service_provider:*:*:*:*:*:*:*:*
 cpe:2.3:a:enghouse:qumu:*:*:*:*:*:*:*:*
 cpe:2.3:a:enghouse:web_chat:*:*:*:*:*:*:*:*
@@ -23626,6 +23629,9 @@ cpe:2.3:a:foundstone:foundstone_ssldigger:*:*:*:*:*:*:*:*
 cpe:2.3:a:foundstone:fscan:*:*:*:*:*:*:*:*
 cpe:2.3:a:foundstone:superscan:*:*:*:*:*:*:*:*
 cpe:2.3:a:fountaintrust:fountain_trust_mobile_banking:*:*:*:*:*:*:*:*
+cpe:2.3:a:four-faith:f-nr100:*:*:*:*:*:*:*:*
+cpe:2.3:a:four-faith:f2a16:*:*:*:*:*:*:*:*
+cpe:2.3:a:four-faith:fnr100:*:*:*:*:*:*:*:*
 cpe:2.3:a:four-faith:video_surveillance_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:four-faith:water_conservancy_informatization:*:*:*:*:*:*:*:*
 cpe:2.3:a:four_kitchens:block_class:*:*:*:*:*:*:*:*
@@ -34123,6 +34129,7 @@ cpe:2.3:a:it-novum:openitcockpit:*:*:*:*:*:*:*:*
 cpe:2.3:a:it-rays:rays_grid:*:*:*:*:*:*:*:*
 cpe:2.3:a:it-recht-kanzlei:it-recht-kanzlei:*:*:*:*:*:*:*:*
 cpe:2.3:a:it747:realtor_747:*:*:*:*:*:*:*:*
+cpe:2.3:a:ita_unibanco:ita_mailbox:*:*:*:*:*:*:*:*
 cpe:2.3:a:itafrica:webactive:*:*:*:*:*:*:*:*
 cpe:2.3:a:itaka:itaka:*:*:*:*:*:*:*:*
 cpe:2.3:a:italia:design_comuni_italia:*:*:*:*:*:*:*:*
@@ -43000,6 +43007,7 @@ cpe:2.3:a:microsoft:asp.net_model_view_controller:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:asp.net_mvc:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:asp.net_signalr:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:asp.net_webpages:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:aspire:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:aspire_cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:aspnetcore:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:atlas_framework:*:*:*:*:*:*:*:*
@@ -43138,6 +43146,7 @@ cpe:2.3:a:microsoft:azure_network_adapter:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_network_watcher:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_network_watcher_agent:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_networking:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:azure_nfs_mount_helper:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_notification_service:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_open_management_infrastructure:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:azure_openai:*:*:*:*:*:*:*:*
@@ -45417,6 +45426,7 @@ cpe:2.3:a:mozilla:zamboni:*:*:*:*:*:*:*:*
 cpe:2.3:a:mozilo:mozilocms:*:*:*:*:*:*:*:*
 cpe:2.3:a:mozilo:mozilowiki:*:*:*:*:*:*:*:*
 cpe:2.3:a:mozilocms:mozilocms:*:*:*:*:*:*:*:*
+cpe:2.3:a:mozman:ezdxf:*:*:*:*:*:*:*:*
 cpe:2.3:a:mozwire_project:mozwire:*:*:*:*:*:*:*:*
 cpe:2.3:a:mozzers_subsystem:mozzers_subsystem:*:*:*:*:*:*:*:*
 cpe:2.3:a:mp-m08-interface_project:mp-m08-interface:*:*:*:*:*:*:*:*
@@ -48381,6 +48391,7 @@ cpe:2.3:a:notsopureedit:notsopureedit:*:*:*:*:*:*:*:*
 cpe:2.3:a:nottingham.ac:xerte_online_toolkits:*:*:*:*:*:*:*:*
 cpe:2.3:a:nousopenusefulandsimple:event_post:*:*:*:*:*:*:*:*
 cpe:2.3:a:nousresearch:hermes-agent:*:*:*:*:*:*:*:*
+cpe:2.3:a:nousresearch:hermes_agent:*:*:*:*:*:*:*:*
 cpe:2.3:a:nouthemes:leopard:*:*:*:*:*:*:*:*
 cpe:2.3:a:nouthemese:leopard:*:*:*:*:*:*:*:*
 cpe:2.3:a:nova-a:planmanager:*:*:*:*:*:*:*:*
@@ -74659,6 +74670,7 @@ cpe:2.3:a:weaver:e-cology:*:*:*:*:*:*:*:*
 cpe:2.3:a:weaver:e-office:*:*:*:*:*:*:*:*
 cpe:2.3:a:weaver:eteams_oa:*:*:*:*:*:*:*:*
 cpe:2.3:a:weaver:weaver_office_automation:*:*:*:*:*:*:*:*
+cpe:2.3:a:weaver_network:e-cology:*:*:*:*:*:*:*:*
 cpe:2.3:a:weaverslave:netzbrett:*:*:*:*:*:*:*:*
 cpe:2.3:a:weavertheme:weaver_show_posts:*:*:*:*:*:*:*:*
 cpe:2.3:a:weavertheme:weaver_xtreme_theme:*:*:*:*:*:*:*:*
