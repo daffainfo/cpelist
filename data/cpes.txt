@@ -2251,6 +2251,7 @@ cpe:2.3:a:aifu:cashier_accounting_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:aigaion:aigaion:*:*:*:*:*:*:*:*
 cpe:2.3:a:aikcms:aikcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:ail-project:ail-framework:*:*:*:*:*:*:*:*
+cpe:2.3:a:ail-project:lacuscore:*:*:*:*:*:*:*:*
 cpe:2.3:a:ailux:imx6:*:*:*:*:*:*:*:*
 cpe:2.3:a:ailux:imx6_bundle:*:*:*:*:*:*:*:*
 cpe:2.3:a:aim_sniff:aim_sniff:*:*:*:*:*:*:*:*
@@ -40278,8 +40279,10 @@ cpe:2.3:a:looks_awesome:superfly_menu:*:*:*:*:*:*:*:*
 cpe:2.3:a:looks_awesome:superfly_responsive_menu:*:*:*:*:*:*:*:*
 cpe:2.3:a:lookstrike:lan_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:lookup:lookup:*:*:*:*:*:*:*:*
+cpe:2.3:a:lookyloo:lookyloo-models:*:*:*:*:*:*:*:*
 cpe:2.3:a:lookyloo:lookyloo:*:*:*:*:*:*:*:*
 cpe:2.3:a:lookyloo:playwright_capture:*:*:*:*:*:*:*:*
+cpe:2.3:a:lookyloo:playwrightcapture:*:*:*:*:*:*:*:*
 cpe:2.3:a:loom:loom:*:*:*:*:*:*:*:*
 cpe:2.3:a:loom_software:surfnow_professional:*:*:*:*:*:*:*:*
 cpe:2.3:a:loom_software:surfnow_standard:*:*:*:*:*:*:*:*
