@@ -13572,6 +13572,7 @@ cpe:2.3:a:code-projects:blood_bank:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:blood_bank_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:blood_bank_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:budget_management:*:*:*:*:*:*:*:*
+cpe:2.3:a:code-projects:car_rental:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:chat_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:cinema_seat_reservation_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:client_details_system:*:*:*:*:*:*:*:*
@@ -16770,6 +16771,7 @@ cpe:2.3:a:defaultfuction:content_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:defaultfuction:crm:*:*:*:*:*:*:*:*
 cpe:2.3:a:defaultfuction:customer-relationship-management-in-c-project:*:*:*:*:*:*:*:*
 cpe:2.3:a:defaultfuction:notice-system-managent:*:*:*:*:*:*:*:*
+cpe:2.3:a:defaultfuction:sales-and-inventory-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:defaultfuction:sales_and_inventory_management_system_project_in_php:*:*:*:*:*:*:*:*
 cpe:2.3:a:defaults-deep_project:defaults-deep:*:*:*:*:*:*:*:*
 cpe:2.3:a:defence:defence.pk:*:*:*:*:*:*:*:*
@@ -19531,7 +19533,9 @@ cpe:2.3:a:eclipse:tinydtls:*:*:*:*:*:*:*:*
 cpe:2.3:a:eclipse:vert.x-web:*:*:*:*:*:*:*:*
 cpe:2.3:a:eclipse:vert.x:*:*:*:*:*:*:*:*
 cpe:2.3:a:eclipse:vert.x_grpc:*:*:*:*:*:*:*:*
+cpe:2.3:a:eclipse:vert.x_json_schema:*:*:*:*:*:*:*:*
 cpe:2.3:a:eclipse:vert.x_stomp:*:*:*:*:*:*:*:*
+cpe:2.3:a:eclipse:vertx-pg-client:*:*:*:*:*:*:*:*
 cpe:2.3:a:eclipse:vorto:*:*:*:*:*:*:*:*
 cpe:2.3:a:eclipse:wakaama:*:*:*:*:*:*:*:*
 cpe:2.3:a:eclipse:web_tools_platform:*:*:*:*:*:*:*:*
@@ -30472,6 +30476,7 @@ cpe:2.3:a:ibm:controller:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:controller_disclosure_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:copy_services_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:cp4ba_-_filenet_content_manager:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:cpds:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:curam_social_program_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:cyber_fraud:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:daeja_viewone:*:*:*:*:*:*:*:*
@@ -30504,6 +30509,7 @@ cpe:2.3:a:ibm:db2_connect:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:db2_connect_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:db2_content_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:db2_content_manager_toolkit:*:*:*:*:*:*:*:*
+cpe:2.3:a:ibm:db2_developer_extension:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:db2_for_i:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:db2_for_linux_unix_and_windows:*:*:*:*:*:*:*:*
 cpe:2.3:a:ibm:db2_genius_hub:*:*:*:*:*:*:*:*
@@ -32293,6 +32299,7 @@ cpe:2.3:a:infinity_technologies:infinitytechs_restaurants_cm:*:*:*:*:*:*:*:*
 cpe:2.3:a:infinix_mobile:com.transmission.agingfunction:*:*:*:*:*:*:*:*
 cpe:2.3:a:infireal:mxcamarchive:*:*:*:*:*:*:*:*
 cpe:2.3:a:infireal:saturncms:*:*:*:*:*:*:*:*
+cpe:2.3:a:infisical:infisical:*:*:*:*:*:*:*:*
 cpe:2.3:a:inflect_project:inflect:*:*:*:*:*:*:*:*
 cpe:2.3:a:inflectra:spirateam:*:*:*:*:*:*:*:*
 cpe:2.3:a:influxdata:chronograf_docker_image:*:*:*:*:*:*:*:*
@@ -57291,6 +57298,7 @@ cpe:2.3:a:quanticedge:first_order_discount_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:quanticedgesolutions:category_discount_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:quantizor:markdown-to-jsx:*:*:*:*:*:*:*:*
 cpe:2.3:a:quantum:adic_management_console:*:*:*:*:*:*:*:*
+cpe:2.3:a:quantum:catdv_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:quantum:management_console:*:*:*:*:*:*:*:*
 cpe:2.3:a:quantum:quantum:*:*:*:*:*:*:*:*
 cpe:2.3:a:quantum:scalar_i500_firmware:*:*:*:*:*:*:*:*
@@ -62679,6 +62687,7 @@ cpe:2.3:a:sensysnetworks:vds:*:*:*:*:*:*:*:*
 cpe:2.3:a:sentcms:sentcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:sentel:aesop:*:*:*:*:*:*:*:*
 cpe:2.3:a:sentex:jhead:*:*:*:*:*:*:*:*
+cpe:2.3:a:sentientwaffle:feed-read:*:*:*:*:*:*:*:*
 cpe:2.3:a:sentinels_randomizer_project:sentinels_randomizer:*:*:*:*:*:*:*:*
 cpe:2.3:a:sentraweb:indexu:*:*:*:*:*:*:*:*
 cpe:2.3:a:sentrifugo:sentrifugo:*:*:*:*:*:*:*:*
@@ -75554,6 +75563,7 @@ cpe:2.3:a:whatsapp:whatsapp_business:*:*:*:*:*:*:*:*
 cpe:2.3:a:whatsapp:whatsapp_desktop:*:*:*:*:*:*:*:*
 cpe:2.3:a:whatsapp:whatsapp_enterprise_client:*:*:*:*:*:*:*:*
 cpe:2.3:a:whatsns:whatsns:*:*:*:*:*:*:*:*
+cpe:2.3:a:whcmark:laravel-angular-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:whcms_project:whcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:wheatblog:wheatblog:*:*:*:*:*:*:*:*
 cpe:2.3:a:wheel_project:wheel:*:*:*:*:*:*:*:*
