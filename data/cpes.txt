@@ -26784,6 +26784,8 @@ cpe:2.3:a:grok_project:grok:*:*:*:*:*:*:*:*
 cpe:2.3:a:grokster:grokster:*:*:*:*:*:*:*:*
 cpe:2.3:a:gromacs:gromacs:*:*:*:*:*:*:*:*
 cpe:2.3:a:gromada:multimedia_conversion_library:*:*:*:*:*:*:*:*
+cpe:2.3:a:grommunio:admin-api:*:*:*:*:*:*:*:*
+cpe:2.3:a:grommunio:grommunio-archive:*:*:*:*:*:*:*:*
 cpe:2.3:a:grommunio:gromox:*:*:*:*:*:*:*:*
 cpe:2.3:a:groonesworld:gbook:*:*:*:*:*:*:*:*
 cpe:2.3:a:groonesworld:glinks:*:*:*:*:*:*:*:*
