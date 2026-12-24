@@ -7761,6 +7761,7 @@ cpe:2.3:a:benoitc:gunicorn:*:*:*:*:*:*:*:*
 cpe:2.3:a:benoitc:hackney:*:*:*:*:*:*:*:*
 cpe:2.3:a:benoitc:idna:*:*:*:*:*:*:*:*
 cpe:2.3:a:benson_it_solutions:1webcalendar:*:*:*:*:*:*:*:*
+cpe:2.3:a:bensonarts:gallerycms:*:*:*:*:*:*:*:*
 cpe:2.3:a:bentley:assetwise_alim_for_transportation:*:*:*:*:*:*:*:*
 cpe:2.3:a:bentley:assetwise_alim_web:*:*:*:*:*:*:*:*
 cpe:2.3:a:bentley:assetwise_information_integrity_server:*:*:*:*:*:*:*:*
@@ -37211,7 +37212,6 @@ cpe:2.3:a:karlen_walter:si_bibtex:*:*:*:*:*:*:*:*
 cpe:2.3:a:karlseguin:http.zig:*:*:*:*:*:*:*:*
 cpe:2.3:a:karma-mojo_project:karma-mojo:*:*:*:*:*:*:*:*
 cpe:2.3:a:karma_project:karma:*:*:*:*:*:*:*:*
-cpe:2.3:a:karmada-io:karmada:*:*:*:*:*:*:*:*
 cpe:2.3:a:karmasis:infraskope_security_event_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:karmasis:infraskope_siem\+:*:*:*:*:*:*:*:*
 cpe:2.3:a:karo_project:karo:*:*:*:*:*:*:*:*
@@ -62726,6 +62726,7 @@ cpe:2.3:a:sepcity:faculty_portal:*:*:*:*:*:*:*:*
 cpe:2.3:a:sepcity:shopping_mall:*:*:*:*:*:*:*:*
 cpe:2.3:a:sephiroth32:zap_book:*:*:*:*:*:*:*:*
 cpe:2.3:a:sepidz:sepidzdigitalmenu:*:*:*:*:*:*:*:*
+cpe:2.3:a:sepinetam:mcp-for-stata:*:*:*:*:*:*:*:*
 cpe:2.3:a:sepiocyber:hac1:*:*:*:*:*:*:*:*
 cpe:2.3:a:sepiocyber:sepio:*:*:*:*:*:*:*:*
 cpe:2.3:a:seportal:seportal:*:*:*:*:*:*:*:*
@@ -69374,6 +69375,7 @@ cpe:2.3:a:thank_me_later_project:thank_me_later:*:*:*:*:*:*:*:*
 cpe:2.3:a:thank_you\/like_project:thank_you\/like:*:*:*:*:*:*:*:*
 cpe:2.3:a:that-value_project:that-value:*:*:*:*:*:*:*:*
 cpe:2.3:a:thatplugin:iconize:*:*:*:*:*:*:*:*
+cpe:2.3:a:the-book-group_admin:edu_mall_java_api:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-ghost:ar_web_content_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-guild:graphql-tools:*:*:*:*:*:*:*:*
 cpe:2.3:a:the-guild:graphql_mesh:*:*:*:*:*:*:*:*
