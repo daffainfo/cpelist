@@ -14981,6 +14981,7 @@ cpe:2.3:a:cornerstone_project:cornerstone:*:*:*:*:*:*:*:*
 cpe:2.3:a:cornerstoneplatform:csapp_lab3:*:*:*:*:*:*:*:*
 cpe:2.3:a:corntree:halieutics:*:*:*:*:*:*:*:*
 cpe:2.3:a:coronamatrix:phpaddressbook:*:*:*:*:*:*:*:*
+cpe:2.3:a:coros:apex_2_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:corosync:corosync:*:*:*:*:*:*:*:*
 cpe:2.3:a:corporater:epm_suite:*:*:*:*:*:*:*:*
 cpe:2.3:a:corporatezen:responsive_food_and_drink_menu:*:*:*:*:*:*:*:*
