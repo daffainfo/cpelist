@@ -66576,6 +66576,7 @@ cpe:2.3:a:starkbank:elixir_ecdsa:*:*:*:*:*:*:*:*
 cpe:2.3:a:starkdigital:category_post_list_widget:*:*:*:*:*:*:*:*
 cpe:2.3:a:starkdigital:wp_testimonial_widget:*:*:*:*:*:*:*:*
 cpe:2.3:a:starkvilleelectric:sed_account:*:*:*:*:*:*:*:*
+cpe:2.3:a:starling_home:hub_shh-01:*:*:*:*:*:*:*:*
 cpe:2.3:a:starliteproject:starlite:*:*:*:*:*:*:*:*
 cpe:2.3:a:starluxstudios:puppy_slots:*:*:*:*:*:*:*:*
 cpe:2.3:a:starnight:micro_http_server:*:*:*:*:*:*:*:*
