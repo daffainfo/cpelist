@@ -16292,6 +16292,7 @@ cpe:2.3:a:dataspheric:linkspheric:*:*:*:*:*:*:*:*
 cpe:2.3:a:datastax:enterprise_service_broker:*:*:*:*:*:*:*:*
 cpe:2.3:a:datastax:pulsar-jms:*:*:*:*:*:*:*:*
 cpe:2.3:a:datatables:datatables.net:*:*:*:*:*:*:*:*
+cpe:2.3:a:datatables:stock_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:datateam:datactive:*:*:*:*:*:*:*:*
 cpe:2.3:a:datatechgroup:telecommunication_inventory_and_billing_information_data_pump:*:*:*:*:*:*:*:*
 cpe:2.3:a:datatrac:activity_console:*:*:*:*:*:*:*:*
@@ -18328,6 +18329,7 @@ cpe:2.3:a:domainsellerpro:domain_seller_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:domainzaar:d-park_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:dominic_eckart:trainincdb:*:*:*:*:*:*:*:*
 cpe:2.3:a:dominic_gamble:timesheet.php:*:*:*:*:*:*:*:*
+cpe:2.3:a:dominik-developer:corelyphp:*:*:*:*:*:*:*:*
 cpe:2.3:a:dominion_web:dwdirectory:*:*:*:*:*:*:*:*
 cpe:2.3:a:dominionvoting:imagecast_x:*:*:*:*:*:*:*:*
 cpe:2.3:a:dominios_europa:picrate:*:*:*:*:*:*:*:*
@@ -30241,6 +30243,7 @@ cpe:2.3:a:iamilkay:yuhhu_pubs_black_cat:*:*:*:*:*:*:*:*
 cpe:2.3:a:iamrich_project:iamrich:*:*:*:*:*:*:*:*
 cpe:2.3:a:ian_bezanson:dropbox:*:*:*:*:*:*:*:*
 cpe:2.3:a:ian_lance_taylor:taylor_uucp:*:*:*:*:*:*:*:*
+cpe:2.3:a:ianare:exifread:*:*:*:*:*:*:*:*
 cpe:2.3:a:iansadowsky:wordpress_tables:*:*:*:*:*:*:*:*
 cpe:2.3:a:iaprcommence:iapr_commence:*:*:*:*:*:*:*:*
 cpe:2.3:a:iarsn:taskinfo:*:*:*:*:*:*:*:*
@@ -37526,7 +37529,6 @@ cpe:2.3:a:kelvin_mo:simpleid:*:*:*:*:*:*:*:*
 cpe:2.3:a:kelvinmo:simplejwt:*:*:*:*:*:*:*:*
 cpe:2.3:a:kelvintoken_project:kelvintoken:*:*:*:*:*:*:*:*
 cpe:2.3:a:kemalyazici:shortcode_imdb:*:*:*:*:*:*:*:*
-cpe:2.3:a:kembolle:php-basic-photo-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:kemptechnologies:load_master:*:*:*:*:*:*:*:*
 cpe:2.3:a:kemptechnologies:loadmaster:*:*:*:*:*:*:*:*
 cpe:2.3:a:kemptechnologies:loadmaster_mt:*:*:*:*:*:*:*:*
@@ -53212,6 +53214,7 @@ cpe:2.3:a:pentaho:business_intelligence_suite:*:*:*:*:*:*:*:*
 cpe:2.3:a:pentaho:data_integration:*:*:*:*:*:*:*:*
 cpe:2.3:a:pentalogix:viewmate:*:*:*:*:*:*:*:*
 cpe:2.3:a:pentaminds:curovms:*:*:*:*:*:*:*:*
+cpe:2.3:a:pentamis:mis-final-project:*:*:*:*:*:*:*:*
 cpe:2.3:a:pentasecurity:wapples:*:*:*:*:*:*:*:*
 cpe:2.3:a:pentasoft_corp.:avactis_shopping_cart:*:*:*:*:*:*:*:*
 cpe:2.3:a:pentaware:pentasuite-pro:*:*:*:*:*:*:*:*
