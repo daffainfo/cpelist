@@ -26986,6 +26986,7 @@ cpe:2.3:a:gulp-styledocco_project:gulp-styledocco:*:*:*:*:*:*:*:*
 cpe:2.3:a:gulp-tape_project:gulp-tape:*:*:*:*:*:*:*:*
 cpe:2.3:a:gulpjs:copy-props:*:*:*:*:*:*:*:*
 cpe:2.3:a:gulpjs:glob-parent:*:*:*:*:*:*:*:*
+cpe:2.3:a:gumengyu:music-you:*:*:*:*:*:*:*:*
 cpe:2.3:a:gumlet:video:*:*:*:*:*:*:*:*
 cpe:2.3:a:gummi_project:gummi:*:*:*:*:*:*:*:*
 cpe:2.3:a:gummybearstudios:ftp_drive_\+_http_server:*:*:*:*:*:*:*:*
@@ -49853,7 +49854,11 @@ cpe:2.3:a:openai_provider_project:openai_provider:*:*:*:*:*:*:*:*
 cpe:2.3:a:openairinterface:cn5g_amf:*:*:*:*:*:*:*:*
 cpe:2.3:a:openairinterface:magma:*:*:*:*:*:*:*:*
 cpe:2.3:a:openairinterface:oai-cn5g-amf:*:*:*:*:*:*:*:*
+cpe:2.3:a:openairinterface:oai-cn5g-nef:*:*:*:*:*:*:*:*
 cpe:2.3:a:openairinterface:oai-cn5g-nrf:*:*:*:*:*:*:*:*
+cpe:2.3:a:openairinterface:oai-cn5g-pcf:*:*:*:*:*:*:*:*
+cpe:2.3:a:openairinterface:oai-cn5g-smf:*:*:*:*:*:*:*:*
+cpe:2.3:a:openairinterface:oai-cn5g-udm:*:*:*:*:*:*:*:*
 cpe:2.3:a:openairinterface:oai-cn5g-udr:*:*:*:*:*:*:*:*
 cpe:2.3:a:openairinterface:oai-cn5g-upf:*:*:*:*:*:*:*:*
 cpe:2.3:a:openairinterface:openairinterface5g:*:*:*:*:*:*:*:*
@@ -90667,6 +90672,7 @@ cpe:2.3:h:d-link:dir-905l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-be3602:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-x1860:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-x1860z:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-x3000z:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-x3260:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir505_shareport_mobile_companion:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir806a1_fw100cnb11:*:*:*:*:*:*:*:*
