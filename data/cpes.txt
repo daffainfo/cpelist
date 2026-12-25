@@ -9929,6 +9929,7 @@ cpe:2.3:a:bwm-ng_project:bwm-ng:*:*:*:*:*:*:*:*
 cpe:2.3:a:bwp-google-xml-sitemaps_project:bwp-google-xml-sitemaps:*:*:*:*:*:*:*:*
 cpe:2.3:a:bwps:ppwp:*:*:*:*:*:*:*:*
 cpe:2.3:a:bwssystems:ha_bridge:*:*:*:*:*:*:*:*
+cpe:2.3:a:bwyxy:xy-service-out:*:*:*:*:*:*:*:*
 cpe:2.3:a:bx33661:wireshark_mcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:bxcp:bxcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:bxslider_wp_project:bxslider_wp:*:*:*:*:*:*:*:*
@@ -10544,6 +10545,7 @@ cpe:2.3:a:candypress:candypress_store:*:*:*:*:*:*:*:*
 cpe:2.3:a:canebluem:mospray:*:*:*:*:*:*:*:*
 cpe:2.3:a:canimaan:clamxav:*:*:*:*:*:*:*:*
 cpe:2.3:a:canna:canna:*:*:*:*:*:*:*:*
+cpe:2.3:a:canner:wrenai_genbi_classic:*:*:*:*:*:*:*:*
 cpe:2.3:a:cannot:php_infoboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:canon-its:accessguardian:*:*:*:*:*:*:*:*
 cpe:2.3:a:canon:canoscan_toolbox:*:*:*:*:*:*:*:*
@@ -40536,6 +40538,7 @@ cpe:2.3:a:lvyecms_project:lvyecms:*:*:*:*:*:*:*:*
 cpe:2.3:a:lw-systems:benno_mailarchiv:*:*:*:*:*:*:*:*
 cpe:2.3:a:lwip:lwip:*:*:*:*:*:*:*:*
 cpe:2.3:a:lwip_project:lwip:*:*:*:*:*:*:*:*
+cpe:2.3:a:lwl-erp:jj-erp:*:*:*:*:*:*:*:*
 cpe:2.3:a:lwolf:loading_docs:*:*:*:*:*:*:*:*
 cpe:2.3:a:lwp\:\:protocol\:\:https_project:lwp\:\:protocol\:\:https:*:*:*:*:*:*:*:*
 cpe:2.3:a:lws:affiliation:*:*:*:*:*:*:*:*
@@ -43508,6 +43511,7 @@ cpe:2.3:a:microsoft:microsoft.diagnostics.runtime:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.dotnet.hotreload.watch.aspire:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.extensions.validation:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.powershell.archive:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:microsoft.powershell.platyps:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft.testplatform.cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft_365:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:microsoft_advertising_universal_event_tracking:*:*:*:*:*:*:*:*
@@ -69096,6 +69100,7 @@ cpe:2.3:a:tenable:web_ui:*:*:*:*:*:*:*:*
 cpe:2.3:a:tenancy:multi-tenant:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent-server_project:tencent-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:ai-infra-guard:*:*:*:*:*:*:*:*
+cpe:2.3:a:tencent:apijson:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:blueking_configuration_management_database:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:cmdb:*:*:*:*:*:*:*:*
 cpe:2.3:a:tencent:docs:*:*:*:*:*:*:*:*
@@ -90652,6 +90657,7 @@ cpe:2.3:h:d-link:dir-895:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-895\/r:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-895l:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-905l:*:*:*:*:*:*:*:*
+cpe:2.3:h:d-link:dir-be3602:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-x1860:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-x1860z:*:*:*:*:*:*:*:*
 cpe:2.3:h:d-link:dir-x3260:*:*:*:*:*:*:*:*
