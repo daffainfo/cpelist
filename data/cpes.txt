@@ -8628,6 +8628,7 @@ cpe:2.3:a:bluetrait:blue_trait_event_viewer:*:*:*:*:*:*:*:*
 cpe:2.3:a:bluetrait:bluetrait:*:*:*:*:*:*:*:*
 cpe:2.3:a:bluevirus-design:ph_pexplorer:*:*:*:*:*:*:*:*
 cpe:2.3:a:bluevirus-design:sma-db:*:*:*:*:*:*:*:*
+cpe:2.3:a:bluewave_labs:checkmate:*:*:*:*:*:*:*:*
 cpe:2.3:a:bluewavelabs:checkmate:*:*:*:*:*:*:*:*
 cpe:2.3:a:bluewhalecrm:bluewhalecrm:*:*:*:*:*:*:*:*
 cpe:2.3:a:bluexsx:box-im:*:*:*:*:*:*:*:*
@@ -24630,6 +24631,7 @@ cpe:2.3:a:gas_agency_management_system_project:gas_agency_management_system:*:*:
 cpe:2.3:a:gasoft:gas_forum_light:*:*:*:*:*:*:*:*
 cpe:2.3:a:gast_arbeiter:gast_arbeiter:*:*:*:*:*:*:*:*
 cpe:2.3:a:gastebuch:gastebuch:*:*:*:*:*:*:*:*
+cpe:2.3:a:gastownhall:beads:*:*:*:*:*:*:*:*
 cpe:2.3:a:gatcoin:gatcoin:*:*:*:*:*:*:*:*
 cpe:2.3:a:gate_comm_software:postcast_server_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:gatech:computing_for_good\'s_basic_laboratory_information_system:*:*:*:*:*:*:*:*
@@ -62510,6 +62512,7 @@ cpe:2.3:a:securityinnovation:ntru_tcg_software_stack:*:*:*:*:*:*:*:*
 cpe:2.3:a:securityonion:squert:*:*:*:*:*:*:*:*
 cpe:2.3:a:securityonionsolutions:security_onion:*:*:*:*:*:*:*:*
 cpe:2.3:a:securly:securly:*:*:*:*:*:*:*:*
+cpe:2.3:a:securo-finance:securo:*:*:*:*:*:*:*:*
 cpe:2.3:a:securonix:snypr:*:*:*:*:*:*:*:*
 cpe:2.3:a:securstar:drivecrypt:*:*:*:*:*:*:*:*
 cpe:2.3:a:securstation:camera:*:*:*:*:*:*:*:*
@@ -63106,6 +63109,7 @@ cpe:2.3:a:shenzhen_xiaopai_technology:lc2310-csd53:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhenweitillage:access_management_specialist:*:*:*:*:*:*:*:*
 cpe:2.3:a:shenzhim_project:aaptjs:*:*:*:*:*:*:*:*
 cpe:2.3:a:shepherdwind:velocity.js:*:*:*:*:*:*:*:*
+cpe:2.3:a:sheredom:json.h:*:*:*:*:*:*:*:*
 cpe:2.3:a:sherlock:accounting_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sherlock:employee_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sherlock:gym_management_system:*:*:*:*:*:*:*:*
@@ -121755,6 +121759,7 @@ cpe:2.3:h:linksys:hpro200:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:ln1400:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mbe7000:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mr6350:*:*:*:*:*:*:*:*
+cpe:2.3:h:linksys:mr7350:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mr8300:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mr9600:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:mx4200:*:*:*:*:*:*:*:*
