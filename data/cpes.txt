@@ -38623,6 +38623,7 @@ cpe:2.3:a:laurent_foulloy:sav_filter_months:*:*:*:*:*:*:*:*
 cpe:2.3:a:laurent_foulloy:sav_filter_selectors:*:*:*:*:*:*:*:*
 cpe:2.3:a:laurent_van_den_reysen:work_system_e-commerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:laurentiu_matei:expandable_home_page_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:lautaro_angelico:webengine_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:lava-code:lava_directory_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:lavague:lavague:*:*:*:*:*:*:*:*
 cpe:2.3:a:lavalite:cms:*:*:*:*:*:*:*:*
