@@ -75984,6 +75984,7 @@ cpe:2.3:a:wmfrog:wmfrog:*:*:*:*:*:*:*:*
 cpe:2.3:a:wmpudev:defender_security:*:*:*:*:*:*:*:*
 cpe:2.3:a:wms_project:wms:*:*:*:*:*:*:*:*
 cpe:2.3:a:wmsdesign:wmscms:*:*:*:*:*:*:*:*
+cpe:2.3:a:wneessen:go-parsesyslog:*:*:*:*:*:*:*:*
 cpe:2.3:a:wnn:wnn4:*:*:*:*:*:*:*:*
 cpe:2.3:a:woah-projekt:phgstats:*:*:*:*:*:*:*:*
 cpe:2.3:a:wobbie:doneren_met_mollie:*:*:*:*:*:*:*:*
