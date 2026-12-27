@@ -7733,6 +7733,7 @@ cpe:2.3:a:ben_spink:crushftp_ftp_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:ben_webb:dopewars:*:*:*:*:*:*:*:*
 cpe:2.3:a:benaceur-php:month_name_translation_benaceur:*:*:*:*:*:*:*:*
 cpe:2.3:a:benaceur-php:restrict_usernames_emails_characters:*:*:*:*:*:*:*:*
+cpe:2.3:a:benavlabs:fastapi-boilerplate:*:*:*:*:*:*:*:*
 cpe:2.3:a:benbodhi:svg_support:*:*:*:*:*:*:*:*
 cpe:2.3:a:benbusby:whoogle_search:*:*:*:*:*:*:*:*
 cpe:2.3:a:bencemeszaros:wp-livephp:*:*:*:*:*:*:*:*
@@ -8369,6 +8370,7 @@ cpe:2.3:a:blackcat-cms:blackcat_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:blackdot:imageview:*:*:*:*:*:*:*:*
 cpe:2.3:a:blackfire:blackfire:*:*:*:*:*:*:*:*
 cpe:2.3:a:blackfire:blackfire_docker_image:*:*:*:*:*:*:*:*
+cpe:2.3:a:blackholll:loonflow:*:*:*:*:*:*:*:*
 cpe:2.3:a:blackice:black_ice_barcode_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:blackice:black_ice_document_imaging_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:blacklanternsecurity:bbot:*:*:*:*:*:*:*:*
@@ -9576,6 +9578,7 @@ cpe:2.3:a:broccoli-closure_project:broccoli-closure:*:*:*:*:*:*:*:*
 cpe:2.3:a:broccoli-compass_project:broccoli-compass:*:*:*:*:*:*:*:*
 cpe:2.3:a:broderbund:calendar_creator:*:*:*:*:*:*:*:*
 cpe:2.3:a:broderbund:expressit_3dgreetings_player:*:*:*:*:*:*:*:*
+cpe:2.3:a:brodygaudel:bank:*:*:*:*:*:*:*:*
 cpe:2.3:a:broid:broid:*:*:*:*:*:*:*:*
 cpe:2.3:a:broken_link_checker_project:broken_link_checker:*:*:*:*:*:*:*:*
 cpe:2.3:a:broken_link_manager_project:broken_link_manager:*:*:*:*:*:*:*:*
@@ -9999,6 +10002,7 @@ cpe:2.3:a:bzmngr:business_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:bzrtp_project:bzrtp:*:*:*:*:*:*:*:*
 cpe:2.3:a:bzsasson:screaming-frog-mcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:bzxcoin_project:bzxcoin:*:*:*:*:*:*:*:*
+cpe:2.3:a:c-176:leoblog:*:*:*:*:*:*:*:*
 cpe:2.3:a:c-3.co.jp:webcalenderc3:*:*:*:*:*:*:*:*
 cpe:2.3:a:c-ares:c-ares:*:*:*:*:*:*:*:*
 cpe:2.3:a:c-ares_project:c-ares:*:*:*:*:*:*:*:*
@@ -10654,6 +10658,7 @@ cpe:2.3:a:canvg:canvg:*:*:*:*:*:*:*:*
 cpe:2.3:a:caolan:highland:*:*:*:*:*:*:*:*
 cpe:2.3:a:caolilinode_project:caolilinode:*:*:*:*:*:*:*:*
 cpe:2.3:a:caoqianming:django-vue-admin:*:*:*:*:*:*:*:*
+cpe:2.3:a:caoyongqi912:case_auto_hub:*:*:*:*:*:*:*:*
 cpe:2.3:a:cap-strap_project:cap-strap:*:*:*:*:*:*:*:*
 cpe:2.3:a:capa_protect_project:capa_protect:*:*:*:*:*:*:*:*
 cpe:2.3:a:capasystems:capainstaller:*:*:*:*:*:*:*:*
@@ -16713,6 +16718,7 @@ cpe:2.3:a:dedebiz:dedebiz:*:*:*:*:*:*:*:*
 cpe:2.3:a:dedebiz:dedecmsv6:*:*:*:*:*:*:*:*
 cpe:2.3:a:dedecms:dedecms:*:*:*:*:*:*:*:*
 cpe:2.3:a:deeemm:dmcms:*:*:*:*:*:*:*:*
+cpe:2.3:a:deenuu1:property-aggregator:*:*:*:*:*:*:*:*
 cpe:2.3:a:deep-defaults_project:deep-defaults:*:*:*:*:*:*:*:*
 cpe:2.3:a:deep-get-set_project:deep-get-set:*:*:*:*:*:*:*:*
 cpe:2.3:a:deep-object-diff_project:deep-object-diff:*:*:*:*:*:*:*:*
@@ -18034,6 +18040,8 @@ cpe:2.3:a:djv_project:djv:*:*:*:*:*:*:*:*
 cpe:2.3:a:djvalidator_project:djvalidator:*:*:*:*:*:*:*:*
 cpe:2.3:a:djvu:activex_control_for_microsoft_office_2000:*:*:*:*:*:*:*:*
 cpe:2.3:a:djvulibre_project:djvulibre:*:*:*:*:*:*:*:*
+cpe:2.3:a:djwoms:blog_fastapi:*:*:*:*:*:*:*:*
+cpe:2.3:a:djwoms:useful:*:*:*:*:*:*:*:*
 cpe:2.3:a:dkcms:dkcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:dkd:direct_mail:*:*:*:*:*:*:*:*
 cpe:2.3:a:dkfz:nnu-net:*:*:*:*:*:*:*:*
@@ -22323,6 +22331,7 @@ cpe:2.3:a:fantastic_blog_project:fantastic_blog:*:*:*:*:*:*:*:*
 cpe:2.3:a:fantastic_guestbook_project:fantastic_guestbook:*:*:*:*:*:*:*:*
 cpe:2.3:a:fantastic_news:fantastic_news:*:*:*:*:*:*:*:*
 cpe:2.3:a:fantastic_plugins:fantastic_content_protector_free:*:*:*:*:*:*:*:*
+cpe:2.3:a:fantasticit:think:*:*:*:*:*:*:*:*
 cpe:2.3:a:fantasticlbp:hotels_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:fantasticplugins:sumo_reward_points:*:*:*:*:*:*:*:*
 cpe:2.3:a:fantomas42:django-blog-zinnia:*:*:*:*:*:*:*:*
@@ -24451,6 +24460,7 @@ cpe:2.3:a:gabriele_valenti:telecash_ricaricaweb:*:*:*:*:*:*:*:*
 cpe:2.3:a:gabrieleventuri:pandasai:*:*:*:*:*:*:*:*
 cpe:2.3:a:gabriels_ftp_server_project:gabriels_ftp_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:gacjie_server_project:gacjie_server:*:*:*:*:*:*:*:*
+cpe:2.3:a:gacwr:openuba:*:*:*:*:*:*:*:*
 cpe:2.3:a:gadget_works_online_ordering_system_project:gadget_works_online_ordering_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:gadgettrak:gadgettrak_mobile_security:*:*:*:*:*:*:*:*
 cpe:2.3:a:gadu-gadu:gadu-gadu_instant_messenger:*:*:*:*:*:*:*:*
@@ -24797,6 +24807,7 @@ cpe:2.3:a:geek-palace.com:lineshout:*:*:*:*:*:*:*:*
 cpe:2.3:a:geek247:pigmy-sql:*:*:*:*:*:*:*:*
 cpe:2.3:a:geek_code_lab:login_as_users:*:*:*:*:*:*:*:*
 cpe:2.3:a:geek_code_lab:password_protected_store:*:*:*:*:*:*:*:*
+cpe:2.3:a:geekape:geek-navigation:*:*:*:*:*:*:*:*
 cpe:2.3:a:geekbill:open_biller:*:*:*:*:*:*:*:*
 cpe:2.3:a:geekcodelab:all_404_pages_redirect_to_homepage:*:*:*:*:*:*:*:*
 cpe:2.3:a:geekcodelab:login_as_users:*:*:*:*:*:*:*:*
@@ -25994,6 +26005,7 @@ cpe:2.3:a:go-admin:go-cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-camo_project:go-camo:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-cvss_project:go-cvss:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-dev-frame:sponge:*:*:*:*:*:*:*:*
+cpe:2.3:a:go-eagle:eagle:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-evolution:evolution-data-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-fastdfs_project:go-fastdfs:*:*:*:*:*:*:*:*
 cpe:2.3:a:go-git_project:go-git:*:*:*:*:*:*:*:*
@@ -26483,6 +26495,7 @@ cpe:2.3:a:gotenna:gotenna:*:*:*:*:*:*:*:*
 cpe:2.3:a:gotenna:gotenna_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:gotenna:pro_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:gotenna:pro_atak_plugin:*:*:*:*:*:*:*:*
+cpe:2.3:a:gothinkster:spring-boot-realworld-example-app:*:*:*:*:*:*:*:*
 cpe:2.3:a:gotify:server:*:*:*:*:*:*:*:*
 cpe:2.3:a:goto:gotoassist:*:*:*:*:*:*:*:*
 cpe:2.3:a:gotobestofprice:thai_food:*:*:*:*:*:*:*:*
@@ -35842,6 +35855,7 @@ cpe:2.3:a:jim_rees:jim_rees_httpd:*:*:*:*:*:*:*:*
 cpe:2.3:a:jim_trocki:mon:*:*:*:*:*:*:*:*
 cpe:2.3:a:jimbob1953:db-access:*:*:*:*:*:*:*:*
 cpe:2.3:a:jimmac:original_photo_gallery:*:*:*:*:*:*:*:*
+cpe:2.3:a:jimmy201602:webterminal:*:*:*:*:*:*:*:*
 cpe:2.3:a:jimmy:the_includer:*:*:*:*:*:*:*:*
 cpe:2.3:a:jimtawl_project:jimtawl:*:*:*:*:*:*:*:*
 cpe:2.3:a:jina-ai:reader:*:*:*:*:*:*:*:*
@@ -66767,6 +66781,7 @@ cpe:2.3:a:stex_exchange_ico_project:stex_exchange_ico:*:*:*:*:*:*:*:*
 cpe:2.3:a:stex_white_list_project:stex_white_list:*:*:*:*:*:*:*:*
 cpe:2.3:a:sthttpd_project:sthttpd:*:*:*:*:*:*:*:*
 cpe:2.3:a:stichting_mathematisch_centrum:nethack:*:*:*:*:*:*:*:*
+cpe:2.3:a:stick-i:scblogs:*:*:*:*:*:*:*:*
 cpe:2.3:a:sticky_ad_bar_project:sticky_ad_bar:*:*:*:*:*:*:*:*
 cpe:2.3:a:sticky_note_project:sticky_note:*:*:*:*:*:*:*:*
 cpe:2.3:a:sticky_notes_app_project:sticky_notes_app:*:*:*:*:*:*:*:*
@@ -91267,6 +91282,7 @@ cpe:2.3:h:datto:siris_3:*:*:*:*:*:*:*:*
 cpe:2.3:h:datto:siris_3_x_all-flash:*:*:*:*:*:*:*:*
 cpe:2.3:h:datto:siris_virtual:*:*:*:*:*:*:*:*
 cpe:2.3:h:davolink:dvw-3200n:*:*:*:*:*:*:*:*
+cpe:2.3:h:daydreamdev:meetingfilm:*:*:*:*:*:*:*:*
 cpe:2.3:h:dbbroadcast:mozart_dds_next_1000:*:*:*:*:*:*:*:*
 cpe:2.3:h:dbbroadcast:mozart_dds_next_100:*:*:*:*:*:*:*:*
 cpe:2.3:h:dbbroadcast:mozart_dds_next_2000:*:*:*:*:*:*:*:*
