@@ -34304,6 +34304,7 @@ cpe:2.3:a:itsourcecode:library_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:loan_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:magbanua_beach_resort_online_reservation_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:monbela_tourist_inn_online_reservation_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:itsourcecode:online_accreditation_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:online_admission_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:online_admission_system_project:*:*:*:*:*:*:*:*
 cpe:2.3:a:itsourcecode:online_blood_bank_management_system:*:*:*:*:*:*:*:*
@@ -38022,6 +38023,7 @@ cpe:2.3:a:koa-remove-trailing-slashes_project:koa-remove-trailing-slashes:*:*:*:
 cpe:2.3:a:koa2-blog_project:koa2-blog:*:*:*:*:*:*:*:*
 cpe:2.3:a:koajs:cross-origin_resource_sharing_for_koa:*:*:*:*:*:*:*:*
 cpe:2.3:a:koajs:koa:*:*:*:*:*:*:*:*
+cpe:2.3:a:koala-framework:koala-framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:koala-framework:koala_framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:koalaapps:my_account_page_editor:*:*:*:*:*:*:*:*
 cpe:2.3:a:koan_software:mega_mall:*:*:*:*:*:*:*:*
@@ -39089,6 +39091,7 @@ cpe:2.3:a:lexmark:scan_to_network:*:*:*:*:*:*:*:*
 cpe:2.3:a:lexmark:universal_print_driver:*:*:*:*:*:*:*:*
 cpe:2.3:a:lextudio:restructuredtext:*:*:*:*:*:*:*:*
 cpe:2.3:a:leyan:salary_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:lfb:nodejs-koa-blog:*:*:*:*:*:*:*:*
 cpe:2.3:a:lfdycms:lei_feng_tv_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:lfdycms:lfcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:lfedge:ekuiper:*:*:*:*:*:*:*:*
@@ -68672,6 +68675,7 @@ cpe:2.3:a:tassos:smile_pack:*:*:*:*:*:*:*:*
 cpe:2.3:a:tassos:tassos_code_snippets:*:*:*:*:*:*:*:*
 cpe:2.3:a:tassos:tassos_framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:tassosgr:convert_forms:*:*:*:*:*:*:*:*
+cpe:2.3:a:tastsong:crazycar:*:*:*:*:*:*:*:*
 cpe:2.3:a:tastyigniter:tastyigniter:*:*:*:*:*:*:*:*
 cpe:2.3:a:tata:integrated_dialer:*:*:*:*:*:*:*:*
 cpe:2.3:a:tatoeba:tatoeba2:*:*:*:*:*:*:*:*
