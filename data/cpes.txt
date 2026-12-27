@@ -7217,6 +7217,7 @@ cpe:2.3:a:bainternet:shortcodes_ui:*:*:*:*:*:*:*:*
 cpe:2.3:a:baison:channel_middleware_product:*:*:*:*:*:*:*:*
 cpe:2.3:a:baison:e3_omni-channel_retail_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:baiwumm:vue3-admin:*:*:*:*:*:*:*:*
+cpe:2.3:a:baiyuetribe:kamifaka:*:*:*:*:*:*:*:*
 cpe:2.3:a:bajie:java_http_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:bajorat-media:pb_oembed_html5_audio:*:*:*:*:*:*:*:*
 cpe:2.3:a:bajorat-media:pb_seo_friendly_images:*:*:*:*:*:*:*:*
@@ -11367,6 +11368,7 @@ cpe:2.3:a:charmbracelet:soft-serve:*:*:*:*:*:*:*:*
 cpe:2.3:a:charon_internet:charon_cart:*:*:*:*:*:*:*:*
 cpe:2.3:a:charset_project:charset:*:*:*:*:*:*:*:*
 cpe:2.3:a:chartboost:chartboost_library:*:*:*:*:*:*:*:*
+cpe:2.3:a:chartbrew:chartbrew:*:*:*:*:*:*:*:*
 cpe:2.3:a:chartered_accountant_\:_auditor_website_project:chartered_accountant_\:_auditor_website:*:*:*:*:*:*:*:*
 cpe:2.3:a:chartered_accountant_booking_script_project:chartered_accountant_booking_script:*:*:*:*:*:*:*:*
 cpe:2.3:a:chartist:chartist:*:*:*:*:*:*:*:*
@@ -18397,6 +18399,7 @@ cpe:2.3:a:dopewp:bbe_theme:*:*:*:*:*:*:*:*
 cpe:2.3:a:dopnetwork_project:dopnetwork:*:*:*:*:*:*:*:*
 cpe:2.3:a:dopry:geolocation_field:*:*:*:*:*:*:*:*
 cpe:2.3:a:dora_emlak:dora_emlak:*:*:*:*:*:*:*:*
+cpe:2.3:a:doramart:doracms:*:*:*:*:*:*:*:*
 cpe:2.3:a:dormsystem_project:dormsystem:*:*:*:*:*:*:*:*
 cpe:2.3:a:dorsettcontrols:infoscan:*:*:*:*:*:*:*:*
 cpe:2.3:a:doruk100.net:doruk100net:*:*:*:*:*:*:*:*
@@ -63981,7 +63984,9 @@ cpe:2.3:a:silverstripe:subsites:*:*:*:*:*:*:*:*
 cpe:2.3:a:silverwaregames:silverwaregames:*:*:*:*:*:*:*:*
 cpe:2.3:a:silviucpp:ezstd:*:*:*:*:*:*:*:*
 cpe:2.3:a:sim:sim:*:*:*:*:*:*:*:*
+cpe:2.3:a:simalexan:api-lambda-get-one-dynamodb:*:*:*:*:*:*:*:*
 cpe:2.3:a:simalexan:api-lambda-send-email-ses:*:*:*:*:*:*:*:*
+cpe:2.3:a:simalexan:api-lambda-stripe-charge:*:*:*:*:*:*:*:*
 cpe:2.3:a:simasy:simasy_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:simba_technologies:mdrmsap_activex_control:*:*:*:*:*:*:*:*
 cpe:2.3:a:simbahosting:two-factor-authentication:*:*:*:*:*:*:*:*
