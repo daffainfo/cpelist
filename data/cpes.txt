@@ -5449,6 +5449,7 @@ cpe:2.3:a:ash-project:ash_authentication_oauth2_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:ash-project:ash_cloak:*:*:*:*:*:*:*:*
 cpe:2.3:a:ash-project:ash_double_entry:*:*:*:*:*:*:*:*
 cpe:2.3:a:ash-project:ash_graphql:*:*:*:*:*:*:*:*
+cpe:2.3:a:ash-project:ash_json_api:*:*:*:*:*:*:*:*
 cpe:2.3:a:ash-project:ash_lua:*:*:*:*:*:*:*:*
 cpe:2.3:a:ash-project:ash_oban:*:*:*:*:*:*:*:*
 cpe:2.3:a:ash-project:ash_paper_trail:*:*:*:*:*:*:*:*
