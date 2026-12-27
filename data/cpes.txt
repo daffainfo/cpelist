@@ -13497,6 +13497,7 @@ cpe:2.3:a:cmu:isilk:*:*:*:*:*:*:*:*
 cpe:2.3:a:cmu:opendiamond:*:*:*:*:*:*:*:*
 cpe:2.3:a:cmu:panda3d:*:*:*:*:*:*:*:*
 cpe:2.3:a:cmus:cmus:*:*:*:*:*:*:*:*
+cpe:2.3:a:cmusphinx:pocketsphinx:*:*:*:*:*:*:*:*
 cpe:2.3:a:cmw_linklist:cmw_linklist:*:*:*:*:*:*:*:*
 cpe:2.3:a:cnblogs:pdfpatcher:*:*:*:*:*:*:*:*
 cpe:2.3:a:cnc:technology_bizdb:*:*:*:*:*:*:*:*
@@ -17934,6 +17935,7 @@ cpe:2.3:a:distinct:intranet_servers:*:*:*:*:*:*:*:*
 cpe:2.3:a:distinct_web_creations:dwc_articles:*:*:*:*:*:*:*:*
 cpe:2.3:a:distinct_web_creations:newsletterez:*:*:*:*:*:*:*:*
 cpe:2.3:a:distinctdev:the_moron_test:*:*:*:*:*:*:*:*
+cpe:2.3:a:distr-sh:distr:*:*:*:*:*:*:*:*
 cpe:2.3:a:distributed_checksum_clearinghouse:dcc:*:*:*:*:*:*:*:*
 cpe:2.3:a:distributed_ruby_project:distributed_ruby:*:*:*:*:*:*:*:*
 cpe:2.3:a:distribution:distribution:*:*:*:*:*:*:*:*
@@ -26535,6 +26537,7 @@ cpe:2.3:a:gowebsolutions:wp_customer_reviews:*:*:*:*:*:*:*:*
 cpe:2.3:a:gowkster:fabulas_infantiles:*:*:*:*:*:*:*:*
 cpe:2.3:a:gowondesigns:leap:*:*:*:*:*:*:*:*
 cpe:2.3:a:goxmldsig_project:goxmldsig:*:*:*:*:*:*:*:*
+cpe:2.3:a:goyourlife:golife_care_x:*:*:*:*:*:*:*:*
 cpe:2.3:a:goywp:webpress:*:*:*:*:*:*:*:*
 cpe:2.3:a:gp247:gp247:*:*:*:*:*:*:*:*
 cpe:2.3:a:gpac:gpac:*:*:*:*:*:*:*:*
@@ -41666,6 +41669,7 @@ cpe:2.3:a:matrix-globalservices:tafnit:*:*:*:*:*:*:*:*
 cpe:2.3:a:matrix-media-repo_project:matrix-media-repo:*:*:*:*:*:*:*:*
 cpe:2.3:a:matrix-nio_project:matrix-nio:*:*:*:*:*:*:*:*
 cpe:2.3:a:matrix-org:matrix-appservice-irc:*:*:*:*:*:*:*:*
+cpe:2.3:a:matrix-org:matrix-rust-sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:matrix-org:vodozemac:*:*:*:*:*:*:*:*
 cpe:2.3:a:matrix-react-sdk_project:matrix-react-sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:matrix42:service_store:*:*:*:*:*:*:*:*
