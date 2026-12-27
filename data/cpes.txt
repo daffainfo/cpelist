@@ -20691,6 +20691,7 @@ cpe:2.3:a:enphase:envoy:*:*:*:*:*:*:*:*
 cpe:2.3:a:enphase:installer_toolkit:*:*:*:*:*:*:*:*
 cpe:2.3:a:enqueue_anything_project:enqueue_anything:*:*:*:*:*:*:*:*
 cpe:2.3:a:enquirer:enquirer:*:*:*:*:*:*:*:*
+cpe:2.3:a:enricoros:big-agi:*:*:*:*:*:*:*:*
 cpe:2.3:a:enricozab:cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:enriva_development:magellan_explorer:*:*:*:*:*:*:*:*
 cpe:2.3:a:enrocrypt_project:enrocrypt:*:*:*:*:*:*:*:*
@@ -52204,6 +52205,7 @@ cpe:2.3:a:otwthemes:tabs_shortcode_and_widget:*:*:*:*:*:*:*:*
 cpe:2.3:a:oued:cyrixmed:*:*:*:*:*:*:*:*
 cpe:2.3:a:ougc_awards_project:ougc_awards:*:*:*:*:*:*:*:*
 cpe:2.3:a:ougc_feedback_project:ougc_feedback:*:*:*:*:*:*:*:*
+cpe:2.3:a:oumi-ai:oumi:*:*:*:*:*:*:*:*
 cpe:2.3:a:ourgame.com:globallink:*:*:*:*:*:*:*:*
 cpe:2.3:a:ourgame.com:glworld:*:*:*:*:*:*:*:*
 cpe:2.3:a:ourgame.com:hangameplugincn18_activex_control:*:*:*:*:*:*:*:*
@@ -66516,6 +66518,7 @@ cpe:2.3:a:stackfield:stackfield:*:*:*:*:*:*:*:*
 cpe:2.3:a:stackideas:easydiscuss:*:*:*:*:*:*:*:*
 cpe:2.3:a:stackideas:komento:*:*:*:*:*:*:*:*
 cpe:2.3:a:stacklok:minder:*:*:*:*:*:*:*:*
+cpe:2.3:a:stackloklabs:model-context-shell:*:*:*:*:*:*:*:*
 cpe:2.3:a:stackoverflow-clone_project:stackoverflow-clone:*:*:*:*:*:*:*:*
 cpe:2.3:a:stackoverflow_clone_project:stackoverflow_clone:*:*:*:*:*:*:*:*
 cpe:2.3:a:stackpath:ajaxsearchpro:*:*:*:*:*:*:*:*
@@ -78125,6 +78128,7 @@ cpe:2.3:a:y.sak:y.sak:*:*:*:*:*:*:*:*
 cpe:2.3:a:y18n_project:y18n:*:*:*:*:*:*:*:*
 cpe:2.3:a:y\&k_iletisim_formu:y\&k_iletisim_formu:*:*:*:*:*:*:*:*
 cpe:2.3:a:y_project:ruoyi:*:*:*:*:*:*:*:*
+cpe:2.3:a:yaagl:yet-another-anime-game-launcher:*:*:*:*:*:*:*:*
 cpe:2.3:a:yabasic:yabasic:*:*:*:*:*:*:*:*
 cpe:2.3:a:yabb:yabb:*:*:*:*:*:*:*:*
 cpe:2.3:a:yabb:yabb_se:*:*:*:*:*:*:*:*
