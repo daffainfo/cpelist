@@ -2220,6 +2220,7 @@ cpe:2.3:a:ahsay:cloud_backup_suite:*:*:*:*:*:*:*:*
 cpe:2.3:a:ahtty:ahtty:*:*:*:*:*:*:*:*
 cpe:2.3:a:ahujasid:blender-mcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:ahwx:librey:*:*:*:*:*:*:*:*
+cpe:2.3:a:ai-action:code-ollama:*:*:*:*:*:*:*:*
 cpe:2.3:a:ai-dev:ai-table:*:*:*:*:*:*:*:*
 cpe:2.3:a:ai-dev:aicustomfee:*:*:*:*:*:*:*:*
 cpe:2.3:a:ai-dev:ailinear:*:*:*:*:*:*:*:*
@@ -18039,6 +18040,7 @@ cpe:2.3:a:djinnworks:line_runner_\(free\):*:*:*:*:*:*:*:*
 cpe:2.3:a:djinnworks:stickman_ski_racer:*:*:*:*:*:*:*:*
 cpe:2.3:a:djl:deep_java_library:*:*:*:*:*:*:*:*
 cpe:2.3:a:djogjahotel:liburan_hemat:*:*:*:*:*:*:*:*
+cpe:2.3:a:djust-org:djust:*:*:*:*:*:*:*:*
 cpe:2.3:a:djv_project:djv:*:*:*:*:*:*:*:*
 cpe:2.3:a:djvalidator_project:djvalidator:*:*:*:*:*:*:*:*
 cpe:2.3:a:djvu:activex_control_for_microsoft_office_2000:*:*:*:*:*:*:*:*
@@ -19851,6 +19853,7 @@ cpe:2.3:a:eikisoft:archive_collectively_operation_utility:*:*:*:*:*:*:*:*
 cpe:2.3:a:ein_lookup_project:ein_lookup:*:*:*:*:*:*:*:*
 cpe:2.3:a:eipstackgroup:opener:*:*:*:*:*:*:*:*
 cpe:2.3:a:eiqnetworks:enterprise_security_analyzer:*:*:*:*:*:*:*:*
+cpe:2.3:a:eitchtee:wygiwyh:*:*:*:*:*:*:*:*
 cpe:2.3:a:eitsop:my_web_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:ej3:topo:*:*:*:*:*:*:*:*
 cpe:2.3:a:eject:eject:*:*:*:*:*:*:*:*
@@ -30057,6 +30060,7 @@ cpe:2.3:a:humanica:humatrix:*:*:*:*:*:*:*:*
 cpe:2.3:a:humanica:humatrix_7:*:*:*:*:*:*:*:*
 cpe:2.3:a:humansignal:label_studio:*:*:*:*:*:*:*:*
 cpe:2.3:a:humansignal:label_studio_ml_backend:*:*:*:*:*:*:*:*
+cpe:2.3:a:humanwhocodes:humanfs:*:*:*:*:*:*:*:*
 cpe:2.3:a:humayun_shabbir:php-cms_project:*:*:*:*:*:*:*:*
 cpe:2.3:a:humayun_shabbir_bhutta:asp_product_catalog:*:*:*:*:*:*:*:*
 cpe:2.3:a:humhub:calendar:*:*:*:*:*:*:*:*
@@ -31995,6 +31999,7 @@ cpe:2.3:a:ikarussecurity:anti.virus:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikarussecurity:ikarus_antivirus:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikcu:university_information_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikemcg:phpinstantgallery:*:*:*:*:*:*:*:*
+cpe:2.3:a:ikhsan3adi:absensi-karyawan-gps-barcode:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikhsan3adi:absensi-sekolah-qr-code:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikiwiki:ikiwiki:*:*:*:*:*:*:*:*
 cpe:2.3:a:ikiwiki_hosting_project:ikiwiki_hosting:*:*:*:*:*:*:*:*
@@ -41608,6 +41613,7 @@ cpe:2.3:a:mastercard:qkr\!_with_masterpass:*:*:*:*:*:*:*:*
 cpe:2.3:a:mastergo-design:mastergo-magic-mcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:masterhomepage:automatic_translation:*:*:*:*:*:*:*:*
 cpe:2.3:a:masteriyo:masteriyo:*:*:*:*:*:*:*:*
+cpe:2.3:a:masterkale:simplewebauthn:*:*:*:*:*:*:*:*
 cpe:2.3:a:masterlab:masterlab:*:*:*:*:*:*:*:*
 cpe:2.3:a:masterlifecrm:dietly:*:*:*:*:*:*:*:*
 cpe:2.3:a:mastersfusion:mf_piadas:*:*:*:*:*:*:*:*
@@ -55641,6 +55647,7 @@ cpe:2.3:a:post_to_twitter_project:post_to_twitter:*:*:*:*:*:*:*:*
 cpe:2.3:a:post_views_count_project:post_views_count:*:*:*:*:*:*:*:*
 cpe:2.3:a:postahsil:online_payment_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:postalserver:postal:*:*:*:*:*:*:*:*
+cpe:2.3:a:postalsys:imapflow:*:*:*:*:*:*:*:*
 cpe:2.3:a:postbird_project:postbird:*:*:*:*:*:*:*:*
 cpe:2.3:a:postboard:postboard:*:*:*:*:*:*:*:*
 cpe:2.3:a:postbox-inc:postbox:*:*:*:*:*:*:*:*
