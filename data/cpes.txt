@@ -171431,12 +171431,6 @@ cpe:2.3:o:kieback\&peter:ddc4200e_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:kieback\&peter:ddc4400_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:kieback\&peter:ddc4400e_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:kiloview:e3_firmware:*:*:*:*:*:*:*:*
-cpe:2.3:o:kiloview:ndi_n20_firmware:*:*:*:*:*:*:*:*
-cpe:2.3:o:kiloview:ndi_n3-s_firmware:*:*:*:*:*:*:*:*
-cpe:2.3:o:kiloview:ndi_n30_firmware:*:*:*:*:*:*:*:*
-cpe:2.3:o:kiloview:ndi_n3_firmware:*:*:*:*:*:*:*:*
-cpe:2.3:o:kiloview:ndi_n40_firmware:*:*:*:*:*:*:*:*
-cpe:2.3:o:kiloview:ndi_n4_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:kiloview:p1_4g_video_encoder_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:kiloview:p1_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:kiloview:p2_4g_video_encoder_firmware:*:*:*:*:*:*:*:*
