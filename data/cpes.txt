@@ -34590,6 +34590,7 @@ cpe:2.3:a:jam_warehouse:knowledgetree_open_source:*:*:*:*:*:*:*:*
 cpe:2.3:a:jamalbates:jamal_bates_show:*:*:*:*:*:*:*:*
 cpe:2.3:a:jamasoftware:connect:*:*:*:*:*:*:*:*
 cpe:2.3:a:jambatan_pbb_semporna_project:jambatan_pbb_semporna:*:*:*:*:*:*:*:*
+cpe:2.3:a:jamebal:jmal-cloud-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:james_ashton:compface:*:*:*:*:*:*:*:*
 cpe:2.3:a:james_barnsley:jab_guest_book:*:*:*:*:*:*:*:*
 cpe:2.3:a:james_egger:portfolleo:*:*:*:*:*:*:*:*
@@ -49933,6 +49934,7 @@ cpe:2.3:a:openbi:openbi:*:*:*:*:*:*:*:*
 cpe:2.3:a:openbi_project:openbi:*:*:*:*:*:*:*:*
 cpe:2.3:a:openbiblio:openbiblio:*:*:*:*:*:*:*:*
 cpe:2.3:a:openblas_project:openblas:*:*:*:*:*:*:*:*
+cpe:2.3:a:openbmb:chatdev:*:*:*:*:*:*:*:*
 cpe:2.3:a:openbmb:internet_of_agents:*:*:*:*:*:*:*:*
 cpe:2.3:a:openbmb:xagent:*:*:*:*:*:*:*:*
 cpe:2.3:a:openbmc-project:openbmc:*:*:*:*:*:*:*:*
@@ -75849,6 +75851,7 @@ cpe:2.3:a:wincred_project:wincred:*:*:*:*:*:*:*:*
 cpe:2.3:a:wind-mvc_project:wind-mvc:*:*:*:*:*:*:*:*
 cpe:2.3:a:winddance_networks_corporation:breeze_network_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:windjview_project:windjview:*:*:*:*:*:*:*:*
+cpe:2.3:a:windmill-labs:windmill:*:*:*:*:*:*:*:*
 cpe:2.3:a:windmill:windmill:*:*:*:*:*:*:*:*
 cpe:2.3:a:windmill_project:windmill:*:*:*:*:*:*:*:*
 cpe:2.3:a:window-control_project:window-control:*:*:*:*:*:*:*:*
