@@ -27335,7 +27335,6 @@ cpe:2.3:a:happypointcard:happypoint:*:*:*:*:*:*:*:*
 cpe:2.3:a:happysoft:nbs\&happysoftwechat:*:*:*:*:*:*:*:*
 cpe:2.3:a:happyworm:jplayer:*:*:*:*:*:*:*:*
 cpe:2.3:a:haproxy:aloha:*:*:*:*:*:*:*:*
-cpe:2.3:a:haproxy:aloha_appliance:*:*:*:*:*:*:*:*
 cpe:2.3:a:haproxy:haproxy:*:*:*:*:*:*:*:*
 cpe:2.3:a:haproxy:haproxy_enterprise:*:*:*:*:*:*:*:*
 cpe:2.3:a:haproxy:kubernetes_ingress_controller:*:*:*:*:*:*:*:*
@@ -60620,6 +60619,7 @@ cpe:2.3:a:rus-to-lat_project:rus-to-lat:*:*:*:*:*:*:*:*
 cpe:2.3:a:rusb_project:rusb:*:*:*:*:*:*:*:*
 cpe:2.3:a:rushstreetinteractive:rushbet:*:*:*:*:*:*:*:*
 cpe:2.3:a:ruslan_communications:body_builder:*:*:*:*:*:*:*:*
+cpe:2.3:a:ruslandoga:mua:*:*:*:*:*:*:*:*
 cpe:2.3:a:ruspiro-singleton_project:ruspiro-singleton:*:*:*:*:*:*:*:*
 cpe:2.3:a:rusqlite_project:rusqlite:*:*:*:*:*:*:*:*
 cpe:2.3:a:russcom_network:loginphp:*:*:*:*:*:*:*:*
@@ -117435,11 +117435,14 @@ cpe:2.3:h:intelbras:action_rf_1200:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:ata_200:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:cip_92200:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:icip_30:*:*:*:*:*:*:*:*
+cpe:2.3:h:intelbras:im3_c:*:*:*:*:*:*:*:*
+cpe:2.3:h:intelbras:im3_c_black:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:im4_c:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:im5_sc:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:im7_fc:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:ime_360_c:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:imx_c:*:*:*:*:*:*:*:*
+cpe:2.3:h:intelbras:imx_c_black:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:invu_7016_ft:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:iwr_1000n:*:*:*:*:*:*:*:*
 cpe:2.3:h:intelbras:iwr_3000n:*:*:*:*:*:*:*:*
@@ -188653,7 +188656,6 @@ cpe:2.3:o:sonicwall:sra_4600_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:sonicwall:sra_ex6000_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:sonicwall:sra_ex7000_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:sonicwall:sra_ex9000_firmware:*:*:*:*:*:*:*:*
-cpe:2.3:o:sonicwall:sra_ex_7000_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:sonicwall:sra_va_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:sonicwall:switch:*:*:*:*:*:*:*:*
 cpe:2.3:o:sonicwall:sws12-10fpoe_firmware:*:*:*:*:*:*:*:*
