@@ -4936,6 +4936,7 @@ cpe:2.3:a:arabic_troll_football_project:arabic_troll_football:*:*:*:*:*:*:*:*
 cpe:2.3:a:arabless:saphplesson:*:*:*:*:*:*:*:*
 cpe:2.3:a:arabportal:arab_portal:*:*:*:*:*:*:*:*
 cpe:2.3:a:arachnys:cabot:*:*:*:*:*:*:*:*
+cpe:2.3:a:arajajyothibabu:college-management-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:arajajyothibabu:school_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:aramex:aramex_shipping_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:aramk:crayon-syntax-highlighter:*:*:*:*:*:*:*:*
@@ -19363,6 +19364,7 @@ cpe:2.3:a:easynas:easynas:*:*:*:*:*:*:*:*
 cpe:2.3:a:easyone:easyone_crm:*:*:*:*:*:*:*:*
 cpe:2.3:a:easypage:easypage:*:*:*:*:*:*:*:*
 cpe:2.3:a:easypagecms:easypagecms:*:*:*:*:*:*:*:*
+cpe:2.3:a:easypanel:easypanel:*:*:*:*:*:*:*:*
 cpe:2.3:a:easyphp:webserver:*:*:*:*:*:*:*:*
 cpe:2.3:a:easyphpcalendar:easyphpcalendar:*:*:*:*:*:*:*:*
 cpe:2.3:a:easypx41:easy_px_41_cms:*:*:*:*:*:*:*:*
@@ -23804,6 +23806,7 @@ cpe:2.3:a:frederico_caldeira_knabben:fckeditor.java:*:*:*:*:*:*:*:*
 cpe:2.3:a:frederico_caldeira_knabben:fckeditor:*:*:*:*:*:*:*:*
 cpe:2.3:a:frederik_vermeulen:netqmail:*:*:*:*:*:*:*:*
 cpe:2.3:a:fredi_bach:phpmydesktop_arcade:*:*:*:*:*:*:*:*
+cpe:2.3:a:fredowski:pspp:*:*:*:*:*:*:*:*
 cpe:2.3:a:fredric_fredricson:p4db:*:*:*:*:*:*:*:*
 cpe:2.3:a:fredriknoren:ungit:*:*:*:*:*:*:*:*
 cpe:2.3:a:fredriksoerlie:ultralight:*:*:*:*:*:*:*:*
@@ -57086,6 +57089,7 @@ cpe:2.3:a:qiwen:netdisk:*:*:*:*:*:*:*:*
 cpe:2.3:a:qiwenshare:qiwen-file:*:*:*:*:*:*:*:*
 cpe:2.3:a:qiwi:wallet:*:*:*:*:*:*:*:*
 cpe:2.3:a:qiwi:woo-qiwi-payment-gateway:*:*:*:*:*:*:*:*
+cpe:2.3:a:qiyou:iyouinstaller:*:*:*:*:*:*:*:*
 cpe:2.3:a:qiyuesuo:electronic_signature:*:*:*:*:*:*:*:*
 cpe:2.3:a:qjstudios:qjforum:*:*:*:*:*:*:*:*
 cpe:2.3:a:qkmc-rk:redbbs:*:*:*:*:*:*:*:*
@@ -62575,6 +62579,7 @@ cpe:2.3:a:seedwebs:seed_social:*:*:*:*:*:*:*:*
 cpe:2.3:a:seeftl_project:seeftl:*:*:*:*:*:*:*:*
 cpe:2.3:a:seeon:seeon:*:*:*:*:*:*:*:*
 cpe:2.3:a:seerox:wp_dynamic_keywords_injector:*:*:*:*:*:*:*:*
+cpe:2.3:a:seerr-team:seerr:*:*:*:*:*:*:*:*
 cpe:2.3:a:seerr:seerr:*:*:*:*:*:*:*:*
 cpe:2.3:a:seesaw:parent_and_family:*:*:*:*:*:*:*:*
 cpe:2.3:a:seetong:t8108:*:*:*:*:*:*:*:*
@@ -65774,6 +65779,7 @@ cpe:2.3:a:sourcecodester:image_accordion_gallery_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:indian_invoicing_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:insurance_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:interactive_map_with_marker:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:internet_cafe_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:internship_portal_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:inventory_and_monitoring_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:inventory_management_system:*:*:*:*:*:*:*:*
@@ -68989,6 +68995,7 @@ cpe:2.3:a:tekritisoftware:hostip:*:*:*:*:*:*:*:*
 cpe:2.3:a:tektite:turbo_river_racing_free:*:*:*:*:*:*:*:*
 cpe:2.3:a:tektoncd:pipeline:*:*:*:*:*:*:*:*
 cpe:2.3:a:tektronix:sentry:*:*:*:*:*:*:*:*
+cpe:2.3:a:tektronix:series_dpo:*:*:*:*:*:*:*:*
 cpe:2.3:a:tel-ster:telwin_scada_webinterface:*:*:*:*:*:*:*:*
 cpe:2.3:a:telaen:telaen:*:*:*:*:*:*:*:*
 cpe:2.3:a:telaen_project:telaen:*:*:*:*:*:*:*:*
@@ -76902,6 +76909,7 @@ cpe:2.3:a:wpeverest:everest_forms:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpeverest:everest_forms_frontend_listing:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpeverest:user_registration:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpeverest:user_registration_\&_membership:*:*:*:*:*:*:*:*
+cpe:2.3:a:wpeverest:user_registration_membership_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpewebkit:wpe_webkit:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpexpertdeveloper:wp_private_content_plus:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpexpertplugins:post_meta_data_manager:*:*:*:*:*:*:*:*
