@@ -25539,6 +25539,7 @@ cpe:2.3:a:gl-inet:xe3000:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl-inet:xe300:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl-sh:deaf_forum:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:a1300:*:*:*:*:*:*:*:*
+cpe:2.3:a:gl.inet:ar150:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:ax1800:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:axt1800:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:be10000:*:*:*:*:*:*:*:*
@@ -25550,6 +25551,7 @@ cpe:2.3:a:gl.inet:e5800:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:e750:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-a1300:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-ap1300:*:*:*:*:*:*:*:*
+cpe:2.3:a:gl.inet:gl-ar150:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-ar300m16:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-ar300m:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-ar750:*:*:*:*:*:*:*:*
@@ -25575,7 +25577,10 @@ cpe:2.3:a:gl.inet:gl-mt300n-v2:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-mt3600be:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-mt5000:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-mt6000:*:*:*:*:*:*:*:*
+cpe:2.3:a:gl.inet:gl-s1300:*:*:*:*:*:*:*:*
+cpe:2.3:a:gl.inet:gl-sf1200:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-sft1200:*:*:*:*:*:*:*:*
+cpe:2.3:a:gl.inet:gl-usb150:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-x2000:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-x3000:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:gl-x300b:*:*:*:*:*:*:*:*
@@ -25595,6 +25600,9 @@ cpe:2.3:a:gl.inet:rm1pe:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:rm1v2:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:rm4pe:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:rmq1:*:*:*:*:*:*:*:*
+cpe:2.3:a:gl.inet:s1300:*:*:*:*:*:*:*:*
+cpe:2.3:a:gl.inet:sf1200:*:*:*:*:*:*:*:*
+cpe:2.3:a:gl.inet:usb150:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:x2000:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:x3000:*:*:*:*:*:*:*:*
 cpe:2.3:a:gl.inet:xe3000:*:*:*:*:*:*:*:*
@@ -64896,6 +64904,7 @@ cpe:2.3:a:smithmicro:stuffit_standard:*:*:*:*:*:*:*:*
 cpe:2.3:a:smithmicro:vzaccess_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:smithmicro:zipmagic_deluxe:*:*:*:*:*:*:*:*
 cpe:2.3:a:smiths-medical:cadd-solis_medication_safety_software:*:*:*:*:*:*:*:*
+cpe:2.3:a:smithyhq:sqladmin:*:*:*:*:*:*:*:*
 cpe:2.3:a:smn2gnt:mcp_salesforce_connector:*:*:*:*:*:*:*:*
 cpe:2.3:a:smod:smodbip:*:*:*:*:*:*:*:*
 cpe:2.3:a:smodbip:smodbip:*:*:*:*:*:*:*:*
