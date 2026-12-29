@@ -59979,6 +59979,7 @@ cpe:2.3:a:rocketgenius:gravityforms:*:*:*:*:*:*:*:*
 cpe:2.3:a:rocketsoft:rocket_lms:*:*:*:*:*:*:*:*
 cpe:2.3:a:rocketsoftware:ags-zena:*:*:*:*:*:*:*:*
 cpe:2.3:a:rocketsoftware:rocket_servergraph:*:*:*:*:*:*:*:*
+cpe:2.3:a:rocketsoftware:rocket_terminal_emulator:*:*:*:*:*:*:*:*
 cpe:2.3:a:rocketsoftware:trufusion:*:*:*:*:*:*:*:*
 cpe:2.3:a:rocketsoftware:trufusion_enterprise:*:*:*:*:*:*:*:*
 cpe:2.3:a:rocketsoftware:unidata:*:*:*:*:*:*:*:*
