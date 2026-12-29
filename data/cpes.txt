@@ -43036,6 +43036,7 @@ cpe:2.3:a:microsoft:.net_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:.net_windows_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:20007_office_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:365:*:*:*:*:*:*:*:*
+cpe:2.3:a:microsoft:365_admin_center:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:365_agents_sdk:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:365_apps:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:365_copilot:*:*:*:*:*:*:*:*
@@ -47270,6 +47271,7 @@ cpe:2.3:a:netiq:unix_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:netis:eap930:*:*:*:*:*:*:*:*
 cpe:2.3:a:netis:nc63:*:*:*:*:*:*:*:*
 cpe:2.3:a:netis:wf2409e:*:*:*:*:*:*:*:*
+cpe:2.3:a:netis:wf2419e:*:*:*:*:*:*:*:*
 cpe:2.3:a:netjapan:tsushima_travel_guide:*:*:*:*:*:*:*:*
 cpe:2.3:a:netjuke:netjuke:*:*:*:*:*:*:*:*
 cpe:2.3:a:netjukebox:netjukebox:*:*:*:*:*:*:*:*
