@@ -122944,6 +122944,7 @@ cpe:2.3:h:mercedes-benz:gle_350_4matic:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercedes-benz:xentry_retail_data_storage:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercer:chromebook:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercer:v2_chromebook:*:*:*:*:*:*:*:*
+cpe:2.3:h:mercury:b360g:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercury:gapm-7100:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercury:gapm-7200:*:*:*:*:*:*:*:*
 cpe:2.3:h:mercury:gapm-8000:*:*:*:*:*:*:*:*
