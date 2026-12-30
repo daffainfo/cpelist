@@ -988,6 +988,7 @@ cpe:2.3:a:acgv.free:acgv_news:*:*:*:*:*:*:*:*
 cpe:2.3:a:acgv_news:acgv_news:*:*:*:*:*:*:*:*
 cpe:2.3:a:acgvclick:acgvclick:*:*:*:*:*:*:*:*
 cpe:2.3:a:achal_dhir:dual_dhcp_dns_server:*:*:*:*:*:*:*:*
+cpe:2.3:a:achal_dhir:open_dhcp_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:achievo:achievo:*:*:*:*:*:*:*:*
 cpe:2.3:a:achmad_zaenuri:ezradius:*:*:*:*:*:*:*:*
 cpe:2.3:a:achorein:expo-share-intent:*:*:*:*:*:*:*:*
@@ -73201,6 +73202,7 @@ cpe:2.3:a:vantage6:vantage6-ui:*:*:*:*:*:*:*:*
 cpe:2.3:a:vantage6:vantage6:*:*:*:*:*:*:*:*
 cpe:2.3:a:vantage_linquistics:answerworks:*:*:*:*:*:*:*:*
 cpe:2.3:a:vantagelinguistics:answerworks_runtime:*:*:*:*:*:*:*:*
+cpe:2.3:a:vantiva:sbg10:*:*:*:*:*:*:*:*
 cpe:2.3:a:vanyukov:market_exporter:*:*:*:*:*:*:*:*
 cpe:2.3:a:vapor:leafkit:*:*:*:*:*:*:*:*
 cpe:2.3:a:vapor:postgresnio:*:*:*:*:*:*:*:*
