@@ -256,6 +256,7 @@ cpe:2.3:a:360zip:360zip:*:*:*:*:*:*:*:*
 cpe:2.3:a:37954679:cak-filemanagement-system:*:*:*:*:*:*:*:*
 cpe:2.3:a:37signals:fizzy:*:*:*:*:*:*:*:*
 cpe:2.3:a:3cfr:3cfr:*:*:*:*:*:*:*:*
+cpe:2.3:a:3cky:mbusd:*:*:*:*:*:*:*:*
 cpe:2.3:a:3com:3c15100d:*:*:*:*:*:*:*:*
 cpe:2.3:a:3com:3c16115-us:*:*:*:*:*:*:*:*
 cpe:2.3:a:3com:3c16116-us:*:*:*:*:*:*:*:*
@@ -5420,6 +5421,7 @@ cpe:2.3:a:as_project:as:*:*:*:*:*:*:*:*
 cpe:2.3:a:asaancart:simple_php_shopping_cart:*:*:*:*:*:*:*:*
 cpe:2.3:a:asana:desktop:*:*:*:*:*:*:*:*
 cpe:2.3:a:asanhamayesh:asanhamayesh_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:asashnov:libayemu:*:*:*:*:*:*:*:*
 cpe:2.3:a:asbru_software:asbru_web_content_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:asbru_software:asbru_website_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:ascadnetworks:password_protector_sd:*:*:*:*:*:*:*:*
@@ -13870,6 +13872,7 @@ cpe:2.3:a:codehaus-plexus:plexus-archiver:*:*:*:*:*:*:*:*
 cpe:2.3:a:codehaus-plexus:plexus-utils:*:*:*:*:*:*:*:*
 cpe:2.3:a:codehaus:redback:*:*:*:*:*:*:*:*
 cpe:2.3:a:codehaus:xfire:*:*:*:*:*:*:*:*
+cpe:2.3:a:codeholic:yii2-ecommerce-website:*:*:*:*:*:*:*:*
 cpe:2.3:a:codehooligans:simply_exclude:*:*:*:*:*:*:*:*
 cpe:2.3:a:codehubx:gas_connection_booking:*:*:*:*:*:*:*:*
 cpe:2.3:a:codeigniter-restserver_project:codeigniter-restserver:*:*:*:*:*:*:*:*
@@ -15714,6 +15717,7 @@ cpe:2.3:a:cvsup:cvsup-mirror:*:*:*:*:*:*:*:*
 cpe:2.3:a:cvsup:cvsup:*:*:*:*:*:*:*:*
 cpe:2.3:a:cvsweb_developer:cvsweb:*:*:*:*:*:*:*:*
 cpe:2.3:a:cvxopt_project:cvxopt:*:*:*:*:*:*:*:*
+cpe:2.3:a:cwalter-at:freemodbus:*:*:*:*:*:*:*:*
 cpe:2.3:a:cwh_underground:contentnow_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:cwh_underground:demo4_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:cwi:nethack:*:*:*:*:*:*:*:*
@@ -23673,6 +23677,7 @@ cpe:2.3:a:four-faith:f2a16:*:*:*:*:*:*:*:*
 cpe:2.3:a:four-faith:fnr100:*:*:*:*:*:*:*:*
 cpe:2.3:a:four-faith:video_surveillance_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:four-faith:water_conservancy_informatization:*:*:*:*:*:*:*:*
+cpe:2.3:a:four-faith:water_conservancy_informatization_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:four_kitchens:block_class:*:*:*:*:*:*:*:*
 cpe:2.3:a:fourelle:venturi_client:*:*:*:*:*:*:*:*
 cpe:2.3:a:fourelle_venturi_wireless:venturi_client:*:*:*:*:*:*:*:*
@@ -38540,6 +38545,7 @@ cpe:2.3:a:landing_pages_project:landing_pages:*:*:*:*:*:*:*:*
 cpe:2.3:a:landing_pages_project:landing_pages_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:landray:landray_ekp:*:*:*:*:*:*:*:*
 cpe:2.3:a:landray:landray_office_automation:*:*:*:*:*:*:*:*
+cpe:2.3:a:landray:oa:*:*:*:*:*:*:*:*
 cpe:2.3:a:landshop:real_estate_commerce_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:lang-learn-guy:learning_with_texts:*:*:*:*:*:*:*:*
 cpe:2.3:a:langbot:langbot:*:*:*:*:*:*:*:*
@@ -42561,6 +42567,7 @@ cpe:2.3:a:mercur:mercur_messaging:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercurial-scm:mercurial:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercurial:mercurial:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercurius_project:mercurius:*:*:*:*:*:*:*:*
+cpe:2.3:a:mercury:mac1200r:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercury_messenger:mercury_messenger:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercury_sample_manager_project:mercury_sample_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercuryaudio:audio_player:*:*:*:*:*:*:*:*
@@ -42594,6 +42601,7 @@ cpe:2.3:a:mermaidjs:zenuml-core:*:*:*:*:*:*:*:*
 cpe:2.3:a:merseene:sci-mathematics-gimps:*:*:*:*:*:*:*:*
 cpe:2.3:a:mersenne:prime95:*:*:*:*:*:*:*:*
 cpe:2.3:a:mervinpraison:praisonai:*:*:*:*:*:*:*:*
+cpe:2.3:a:mes-open:openmes:*:*:*:*:*:*:*:*
 cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*
 cpe:2.3:a:mesa:mesadev\/rest:*:*:*:*:*:*:*:*
 cpe:2.3:a:mesa:mesadev\/saguaro:*:*:*:*:*:*:*:*
@@ -60555,6 +60563,7 @@ cpe:2.3:a:rubyonrails:rails_html_sanitizers:*:*:*:*:*:*:*:*
 cpe:2.3:a:rubyonrails:ruby_on_rails:*:*:*:*:*:*:*:*
 cpe:2.3:a:rubyonrails:web_console:*:*:*:*:*:*:*:*
 cpe:2.3:a:rubyzip_project:rubyzip:*:*:*:*:*:*:*:*
+cpe:2.3:a:ruckus:unleashed_ap_t750se:*:*:*:*:*:*:*:*
 cpe:2.3:a:ruckuswireless:ruckus_unleashed:*:*:*:*:*:*:*:*
 cpe:2.3:a:ruckuswireless:ruckus_wireless_admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:ruckuswireless:ruckus_zonedirector:*:*:*:*:*:*:*:*
@@ -66944,6 +66953,7 @@ cpe:2.3:a:strace_project:strace:*:*:*:*:*:*:*:*
 cpe:2.3:a:stracker_project:stracker:*:*:*:*:*:*:*:*
 cpe:2.3:a:straightrunning:xming:*:*:*:*:*:*:*:*
 cpe:2.3:a:straightvisions:sv100_companion:*:*:*:*:*:*:*:*
+cpe:2.3:a:straitm:nosefart:*:*:*:*:*:*:*:*
 cpe:2.3:a:strangebee:cortex:*:*:*:*:*:*:*:*
 cpe:2.3:a:strangebee:thehive:*:*:*:*:*:*:*:*
 cpe:2.3:a:strangerstudios:force_display_name:*:*:*:*:*:*:*:*
@@ -72684,6 +72694,8 @@ cpe:2.3:a:universal_software_inc:flexwater_corporate_water_management:*:*:*:*:*:
 cpe:2.3:a:universal_star_rating_project:universal_star_rating:*:*:*:*:*:*:*:*
 cpe:2.3:a:universe:universe_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:universibo:universibo:*:*:*:*:*:*:*:*
+cpe:2.3:a:universidad_de_chile:suchai_flight_software:*:*:*:*:*:*:*:*
+cpe:2.3:a:universidad_de_chile_spel_lab:suchai_flight_software:*:*:*:*:*:*:*:*
 cpe:2.3:a:universis:universis-api:*:*:*:*:*:*:*:*
 cpe:2.3:a:universis:universis-students:*:*:*:*:*:*:*:*
 cpe:2.3:a:universis:universis_api:*:*:*:*:*:*:*:*
