@@ -1463,6 +1463,7 @@ cpe:2.3:a:adminer:adminer:*:*:*:*:*:*:*:*
 cpe:2.3:a:adminer_login_project:adminer_login:*:*:*:*:*:*:*:*
 cpe:2.3:a:adminerevo:adminerevo:*:*:*:*:*:*:*:*
 cpe:2.3:a:administration_views_project:administration_views:*:*:*:*:*:*:*:*
+cpe:2.3:a:administrator:activepieces:*:*:*:*:*:*:*:*
 cpe:2.3:a:adminlte.io:adminlte:*:*:*:*:*:*:*:*
 cpe:2.3:a:adminnewstools:admin_news_tools:*:*:*:*:*:*:*:*
 cpe:2.3:a:adminofsystem:wp_related_posts:*:*:*:*:*:*:*:*
@@ -39344,6 +39345,7 @@ cpe:2.3:a:libraw:libraw-demosaic-pack-gpl2:*:*:*:*:*:*:*:*
 cpe:2.3:a:libraw:libraw:*:*:*:*:*:*:*:*
 cpe:2.3:a:librdf:raptor:*:*:*:*:*:*:*:*
 cpe:2.3:a:librdf:raptor_rdf_syntax_library:*:*:*:*:*:*:*:*
+cpe:2.3:a:libre_space_foundation:upsat-ecss-services:*:*:*:*:*:*:*:*
 cpe:2.3:a:librecad:libdxfrw:*:*:*:*:*:*:*:*
 cpe:2.3:a:librecad:librecad:*:*:*:*:*:*:*:*
 cpe:2.3:a:librechat:librechat:*:*:*:*:*:*:*:*
@@ -42569,6 +42571,7 @@ cpe:2.3:a:mercurial-scm:mercurial:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercurial:mercurial:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercurius_project:mercurius:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercury:mac1200r:*:*:*:*:*:*:*:*
+cpe:2.3:a:mercury:mnvr816:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercury_messenger:mercury_messenger:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercury_sample_manager_project:mercury_sample_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:mercuryaudio:audio_player:*:*:*:*:*:*:*:*
@@ -72744,6 +72747,7 @@ cpe:2.3:a:unknown-corp:melty_blood_actress_again_current_code:*:*:*:*:*:*:*:*
 cpe:2.3:a:unknown-o:download-station:*:*:*:*:*:*:*:*
 cpe:2.3:a:unknown_domain:shoutbox:*:*:*:*:*:*:*:*
 cpe:2.3:a:unlcms:unlcms:*:*:*:*:*:*:*:*
+cpe:2.3:a:unleash:unleash:*:*:*:*:*:*:*:*
 cpe:2.3:a:unleashedmind:img_assist:*:*:*:*:*:*:*:*
 cpe:2.3:a:unlimited-elements:addon_library:*:*:*:*:*:*:*:*
 cpe:2.3:a:unlimited-elements:unlimited_elements_for_elementor:*:*:*:*:*:*:*:*
