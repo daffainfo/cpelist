@@ -10882,6 +10882,7 @@ cpe:2.3:a:catapultsoftware:catapult_dnp3_i\/o_driver:*:*:*:*:*:*:*:*
 cpe:2.3:a:catapultthemes:cookie_consent:*:*:*:*:*:*:*:*
 cpe:2.3:a:catb:gif2png:*:*:*:*:*:*:*:*
 cpe:2.3:a:catbot_project:catbot:*:*:*:*:*:*:*:*
+cpe:2.3:a:catchadmin:catchadmin:*:*:*:*:*:*:*:*
 cpe:2.3:a:catchethq:catchet:*:*:*:*:*:*:*:*
 cpe:2.3:a:catchplugins:catch_breadcrumb:*:*:*:*:*:*:*:*
 cpe:2.3:a:catchplugins:catch_scroll_progress_bar:*:*:*:*:*:*:*:*
@@ -14894,6 +14895,7 @@ cpe:2.3:a:coquinhoerc20_project:coquinhoerc20:*:*:*:*:*:*:*:*
 cpe:2.3:a:cor-entertainment:alien-arena:*:*:*:*:*:*:*:*
 cpe:2.3:a:cor_entertainment:alien_arena_2006:*:*:*:*:*:*:*:*
 cpe:2.3:a:cor_entertainment:alien_arena_2007:*:*:*:*:*:*:*:*
+cpe:2.3:a:coralogix:coralogix-aws-shipper:*:*:*:*:*:*:*:*
 cpe:2.3:a:coralos:coral_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:coralwebdesign:cwd_3d_image_gallery:*:*:*:*:*:*:*:*
 cpe:2.3:a:coraza:coraza:*:*:*:*:*:*:*:*
@@ -16260,6 +16262,7 @@ cpe:2.3:a:datadrivenconstruction:openconstructionerp:*:*:*:*:*:*:*:*
 cpe:2.3:a:datadynamics:activebar:*:*:*:*:*:*:*:*
 cpe:2.3:a:datadynamics:activereports:*:*:*:*:*:*:*:*
 cpe:2.3:a:dataease:dataease:*:*:*:*:*:*:*:*
+cpe:2.3:a:dataease:sqlbot:*:*:*:*:*:*:*:*
 cpe:2.3:a:dataease_project:dataease:*:*:*:*:*:*:*:*
 cpe:2.3:a:datafeed_studio:datafeed_studio:*:*:*:*:*:*:*:*
 cpe:2.3:a:datafeedfile:dff_framework_api:*:*:*:*:*:*:*:*
@@ -27064,6 +27067,7 @@ cpe:2.3:a:gurur_haber:gurur_haber:*:*:*:*:*:*:*:*
 cpe:2.3:a:guruteam:bot_for_telegram_on_woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:guruwalk:guruwalk_affiliates:*:*:*:*:*:*:*:*
 cpe:2.3:a:gurux:device_language_message_specification_director:*:*:*:*:*:*:*:*
+cpe:2.3:a:gurux:guruxdlms.c:*:*:*:*:*:*:*:*
 cpe:2.3:a:gus_and_psilord:freesweep:*:*:*:*:*:*:*:*
 cpe:2.3:a:gutenberg_pdf_viewer_block_project:gutenberg_pdf_viewer_block:*:*:*:*:*:*:*:*
 cpe:2.3:a:gutenberg_project:gutenberg:*:*:*:*:*:*:*:*
@@ -36098,6 +36102,7 @@ cpe:2.3:a:john_vandervort:autologout:*:*:*:*:*:*:*:*
 cpe:2.3:a:john_vandyk:workflow:*:*:*:*:*:*:*:*
 cpe:2.3:a:john_west:slideshow_se:*:*:*:*:*:*:*:*
 cpe:2.3:a:johnbillion:wp_crontrol:*:*:*:*:*:*:*:*
+cpe:2.3:a:johncms:johncms:*:*:*:*:*:*:*:*
 cpe:2.3:a:johndatserakis:file-upload-with-preview:*:*:*:*:*:*:*:*
 cpe:2.3:a:johngodley:redirection:*:*:*:*:*:*:*:*
 cpe:2.3:a:johnhuang316:code-index-mcp:*:*:*:*:*:*:*:*
@@ -48206,6 +48211,7 @@ cpe:2.3:a:nodemailer.js_project:nodemailer.js:*:*:*:*:*:*:*:*
 cpe:2.3:a:nodemailer:mailparser:*:*:*:*:*:*:*:*
 cpe:2.3:a:nodemailer:nodemailer:*:*:*:*:*:*:*:*
 cpe:2.3:a:nodemcu:nodemcu:*:*:*:*:*:*:*:*
+cpe:2.3:a:nodemon:nodemon:*:*:*:*:*:*:*:*
 cpe:2.3:a:nodemssql_project:nodemssql:*:*:*:*:*:*:*:*
 cpe:2.3:a:nodepdf_project:nodepdf:*:*:*:*:*:*:*:*
 cpe:2.3:a:nodered:node-red-dashboard:*:*:*:*:*:*:*:*
@@ -57083,6 +57089,7 @@ cpe:2.3:a:qgit:qgit:*:*:*:*:*:*:*:*
 cpe:2.3:a:qianfox:foxcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:qianqin:qtranslate:*:*:*:*:*:*:*:*
 cpe:2.3:a:qianxin:qax_internet_control_gateway:*:*:*:*:*:*:*:*
+cpe:2.3:a:qianxin:qax_security:*:*:*:*:*:*:*:*
 cpe:2.3:a:qianxin:tianqing_endpoint_security_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:qibosoft:qi_bo_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:qibosoft:qibocms:*:*:*:*:*:*:*:*
@@ -76867,6 +76874,7 @@ cpe:2.3:a:wpdarko:team_members:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpdarko:top_bar:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpdataaccess:wp_data_access:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpdatatables:wpdatatables:*:*:*:*:*:*:*:*
+cpe:2.3:a:wpdebuglog:file_upload_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpdelicious:wp_delicious:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpdelicious:wpdelicious:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpdesk:flexible_checkout_fields:*:*:*:*:*:*:*:*
