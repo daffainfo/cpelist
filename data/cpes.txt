@@ -18852,6 +18852,7 @@ cpe:2.3:a:drweb:dr.web_antivirus:*:*:*:*:*:*:*:*
 cpe:2.3:a:drweb:security_space:*:*:*:*:*:*:*:*
 cpe:2.3:a:drweb:web_security_space:*:*:*:*:*:*:*:*
 cpe:2.3:a:drylikov:supanext_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:drytrix:timetracker:*:*:*:*:*:*:*:*
 cpe:2.3:a:dschat:dschat:*:*:*:*:*:*:*:*
 cpe:2.3:a:dscms_project:dscms:*:*:*:*:*:*:*:*
 cpe:2.3:a:dscripting.com:d22-shoutbox:*:*:*:*:*:*:*:*
@@ -66614,6 +66615,7 @@ cpe:2.3:a:staples:staples_usb-to-serial_adapter:*:*:*:*:*:*:*:*
 cpe:2.3:a:star-citizen:embedvideo:*:*:*:*:*:*:*:*
 cpe:2.3:a:star-emea:star-cloudprnt-for-woocommerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:star-emea:star_cloudprnt_for_woocommerce:*:*:*:*:*:*:*:*
+cpe:2.3:a:star_micronics:tsp100:*:*:*:*:*:*:*:*
 cpe:2.3:a:starbucks:starbucks:*:*:*:*:*:*:*:*
 cpe:2.3:a:starcitizen.tools:citizen:*:*:*:*:*:*:*:*
 cpe:2.3:a:starcitizentools:mediawiki-skins-citizen:*:*:*:*:*:*:*:*
@@ -71400,6 +71402,7 @@ cpe:2.3:a:trendmicro:worry-free_business_security_services:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:securview_wireless_internet_camera_activex_control:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-432brp:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-635brm:*:*:*:*:*:*:*:*
+cpe:2.3:a:trendnet:tew-673gru:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-733gr:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-751dr:*:*:*:*:*:*:*:*
 cpe:2.3:a:trendnet:tew-752dru:*:*:*:*:*:*:*:*
