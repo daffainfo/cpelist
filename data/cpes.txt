@@ -3738,6 +3738,7 @@ cpe:2.3:a:angular-http-server_project:angular-http-server:*:*:*:*:*:*:*:*
 cpe:2.3:a:angular-server-side-configuration_project:angular-server-side-configuration:*:*:*:*:*:*:*:*
 cpe:2.3:a:angular-test-reporter_project:angular-test-reporter:*:*:*:*:*:*:*:*
 cpe:2.3:a:angular-ui-notification_project:angular-ui-notification:*:*:*:*:*:*:*:*
+cpe:2.3:a:angular2guy:angularandspring:*:*:*:*:*:*:*:*
 cpe:2.3:a:angular:angular:*:*:*:*:*:*:*:*
 cpe:2.3:a:angular:angular_cli:*:*:*:*:*:*:*:*
 cpe:2.3:a:angular:angular_language_service:*:*:*:*:*:*:*:*
@@ -24359,6 +24360,7 @@ cpe:2.3:a:funnywolf:viper:*:*:*:*:*:*:*:*
 cpe:2.3:a:funnyzpc:mee-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:funscripts:red_reservations:*:*:*:*:*:*:*:*
 cpe:2.3:a:funsoft:dinos_webserver:*:*:*:*:*:*:*:*
+cpe:2.3:a:furier:websync:*:*:*:*:*:*:*:*
 cpe:2.3:a:furikake_project:furikake:*:*:*:*:*:*:*:*
 cpe:2.3:a:furion:.net_framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:furkan_tastan_blog:furkan_tastan_blog:*:*:*:*:*:*:*:*
@@ -44033,7 +44035,6 @@ cpe:2.3:a:microsoft:windows_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:windows_services_for_unix:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:windows_software_development_kit:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:windows_subsystem_for_linux:*:*:*:*:*:*:*:*
-cpe:2.3:a:microsoft:windows_sysinternals_process_monitor:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:windows_sysmon:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:windows_terminal_services_using_rdp:*:*:*:*:*:*:*:*
 cpe:2.3:a:microsoft:windows_upgrade_assistant:*:*:*:*:*:*:*:*
@@ -190996,6 +190997,7 @@ cpe:2.3:o:trane:xl850_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:trango:a600_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:transcend-info:wifisd_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:transsion:hios:*:*:*:*:*:*:*:*
+cpe:2.3:o:trellix:endpoint_security_hx_server:*:*:*:*:*:*:*:*
 cpe:2.3:o:trendmicro:control_manager:*:*:*:*:*:*:*:*
 cpe:2.3:o:trendnet:teg-30102ws_firmware:*:*:*:*:*:*:*:*
 cpe:2.3:o:trendnet:teg-40128_firmware:*:*:*:*:*:*:*:*
