@@ -25692,6 +25692,7 @@ cpe:2.3:a:glpi-project:activity:*:*:*:*:*:*:*:*
 cpe:2.3:a:glpi-project:barcode:*:*:*:*:*:*:*:*
 cpe:2.3:a:glpi-project:cmdb:*:*:*:*:*:*:*:*
 cpe:2.3:a:glpi-project:dashboard:*:*:*:*:*:*:*:*
+cpe:2.3:a:glpi-project:genericobject:*:*:*:*:*:*:*:*
 cpe:2.3:a:glpi-project:glpi:*:*:*:*:*:*:*:*
 cpe:2.3:a:glpi-project:glpi_agent:*:*:*:*:*:*:*:*
 cpe:2.3:a:glpi-project:glpi_inventory:*:*:*:*:*:*:*:*
@@ -73103,6 +73104,7 @@ cpe:2.3:a:validate_color_project:validate_color:*:*:*:*:*:*:*:*
 cpe:2.3:a:validate_data_project:validate_data:*:*:*:*:*:*:*:*
 cpe:2.3:a:validated_plugin_project:validated_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:validatejs:validate.js:*:*:*:*:*:*:*:*
+cpe:2.3:a:validator:the_nu_html_checker:*:*:*:*:*:*:*:*
 cpe:2.3:a:validator:validator:*:*:*:*:*:*:*:*
 cpe:2.3:a:validator_project:validator:*:*:*:*:*:*:*:*
 cpe:2.3:a:validators_project:validators:*:*:*:*:*:*:*:*
