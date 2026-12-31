@@ -5684,6 +5684,7 @@ cpe:2.3:a:astro:\@astrojs\/cloudflare:*:*:*:*:*:*:*:*
 cpe:2.3:a:astro:\@astrojs\/node:*:*:*:*:*:*:*:*
 cpe:2.3:a:astro:\@astrojs\/vercel:*:*:*:*:*:*:*:*
 cpe:2.3:a:astro:astro:*:*:*:*:*:*:*:*
+cpe:2.3:a:astro:node-oembed:*:*:*:*:*:*:*:*
 cpe:2.3:a:astro:vercel:*:*:*:*:*:*:*:*
 cpe:2.3:a:astrocam:astrocam:*:*:*:*:*:*:*:*
 cpe:2.3:a:astrodog_press:some_chess:*:*:*:*:*:*:*:*
@@ -8745,6 +8746,7 @@ cpe:2.3:a:boazsegev:iodine:*:*:*:*:*:*:*:*
 cpe:2.3:a:bob_jewell:discloser:*:*:*:*:*:*:*:*
 cpe:2.3:a:bobbingwide:oik:*:*:*:*:*:*:*:*
 cpe:2.3:a:bobcares:gift-certificate-creator:*:*:*:*:*:*:*:*
+cpe:2.3:a:boblauer:url-exists:*:*:*:*:*:*:*:*
 cpe:2.3:a:bobronix:jeditor:*:*:*:*:*:*:*:*
 cpe:2.3:a:bochs_project:bochs:*:*:*:*:*:*:*:*
 cpe:2.3:a:bocinec:advanced_menu_widget:*:*:*:*:*:*:*:*
@@ -14129,10 +14131,7 @@ cpe:2.3:a:codnloc:phptransformer:*:*:*:*:*:*:*:*
 cpe:2.3:a:codoforum:codoforum:*:*:*:*:*:*:*:*
 cpe:2.3:a:codologic:codoforum:*:*:*:*:*:*:*:*
 cpe:2.3:a:codologic:com_freichat:*:*:*:*:*:*:*:*
-cpe:2.3:a:codra:panorama_collaborative_operation_\&_execution:*:*:*:*:*:*:*:*
-cpe:2.3:a:codra:panorama_com:*:*:*:*:*:*:*:*
-cpe:2.3:a:codra:panorama_e2:*:*:*:*:*:*:*:*
-cpe:2.3:a:codra:panorama_h2:*:*:*:*:*:*:*:*
+cpe:2.3:a:codra:panorama_suite:*:*:*:*:*:*:*:*
 cpe:2.3:a:coebot-www_project:coebot-www:*:*:*:*:*:*:*:*
 cpe:2.3:a:cofax:cofax:*:*:*:*:*:*:*:*
 cpe:2.3:a:cofeescript_project:cofeescript:*:*:*:*:*:*:*:*
@@ -16274,6 +16273,7 @@ cpe:2.3:a:datadynamics:activereports:*:*:*:*:*:*:*:*
 cpe:2.3:a:dataease:dataease:*:*:*:*:*:*:*:*
 cpe:2.3:a:dataease:sqlbot:*:*:*:*:*:*:*:*
 cpe:2.3:a:dataease_project:dataease:*:*:*:*:*:*:*:*
+cpe:2.3:a:dataelement:bisheng:*:*:*:*:*:*:*:*
 cpe:2.3:a:datafeed_studio:datafeed_studio:*:*:*:*:*:*:*:*
 cpe:2.3:a:datafeedfile:dff_framework_api:*:*:*:*:*:*:*:*
 cpe:2.3:a:datafeedr:ads_by_datafeedr.com:*:*:*:*:*:*:*:*
@@ -21363,6 +21363,7 @@ cpe:2.3:a:evanchiu:serverless-todo:*:*:*:*:*:*:*:*
 cpe:2.3:a:evandor:easy_notesmanager:*:*:*:*:*:*:*:*
 cpe:2.3:a:evanhoe:aimtsm:*:*:*:*:*:*:*:*
 cpe:2.3:a:evanliewer:illi_link_party\!:*:*:*:*:*:*:*:*
+cpe:2.3:a:evanlucas:remote-file-size:*:*:*:*:*:*:*:*
 cpe:2.3:a:evansprogramming:registry_pro:*:*:*:*:*:*:*:*
 cpe:2.3:a:evarisk:digirisk:*:*:*:*:*:*:*:*
 cpe:2.3:a:evasys:evasys:*:*:*:*:*:*:*:*
@@ -24478,6 +24479,7 @@ cpe:2.3:a:g_auto-hyperlink_project:g_auto-hyperlink:*:*:*:*:*:*:*:*
 cpe:2.3:a:ga6748_project:ga6748:*:*:*:*:*:*:*:*
 cpe:2.3:a:ga_soft:rapid_classified:*:*:*:*:*:*:*:*
 cpe:2.3:a:gabber:gabber:*:*:*:*:*:*:*:*
+cpe:2.3:a:gabceb:node-metainspector:*:*:*:*:*:*:*:*
 cpe:2.3:a:gabderrahim:ckeditor5_youtube:*:*:*:*:*:*:*:*
 cpe:2.3:a:gabelivan:asset_cleanup:*:*:*:*:*:*:*:*
 cpe:2.3:a:gabime:spdlog:*:*:*:*:*:*:*:*
@@ -73103,6 +73105,7 @@ cpe:2.3:a:v-creator.com:v-creator:*:*:*:*:*:*:*:*
 cpe:2.3:a:v-eva:press_release_script:*:*:*:*:*:*:*:*
 cpe:2.3:a:v-eva:shopzilla_affiliate_script_php:*:*:*:*:*:*:*:*
 cpe:2.3:a:v-gn:userlocator:*:*:*:*:*:*:*:*
+cpe:2.3:a:v-hemanth:payroll_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:v-one:smartpass:*:*:*:*:*:*:*:*
 cpe:2.3:a:v-secure:jingyun_antivirus:*:*:*:*:*:*:*:*
 cpe:2.3:a:v-webmail:v-webmail:*:*:*:*:*:*:*:*
