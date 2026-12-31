@@ -23201,6 +23201,7 @@ cpe:2.3:a:flippy_project:flippy:*:*:*:*:*:*:*:*
 cpe:2.3:a:flipsnack:flipsnack:*:*:*:*:*:*:*:*
 cpe:2.3:a:flipsource:flip:*:*:*:*:*:*:*:*
 cpe:2.3:a:flitto:express-param:*:*:*:*:*:*:*:*
+cpe:2.3:a:flix:kuaichuan:*:*:*:*:*:*:*:*
 cpe:2.3:a:floating_action_button_project:floating_action_button:*:*:*:*:*:*:*:*
 cpe:2.3:a:floating_div_project:floating_div:*:*:*:*:*:*:*:*
 cpe:2.3:a:floating_social_bar_project:floating_social_bar:*:*:*:*:*:*:*:*
