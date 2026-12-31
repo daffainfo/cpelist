@@ -23291,6 +23291,7 @@ cpe:2.3:a:flux_cms:flux_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:fluxbb:fluxbb:*:*:*:*:*:*:*:*
 cpe:2.3:a:fluxbox-team:fluxbot:*:*:*:*:*:*:*:*
 cpe:2.3:a:fluxbuilder:mstore_api:*:*:*:*:*:*:*:*
+cpe:2.3:a:fluxcd:flagger:*:*:*:*:*:*:*:*
 cpe:2.3:a:fluxcd:flux2:*:*:*:*:*:*:*:*
 cpe:2.3:a:fluxcd:helm-controller:*:*:*:*:*:*:*:*
 cpe:2.3:a:fluxcd:image-automation-controller:*:*:*:*:*:*:*:*
@@ -28479,6 +28480,7 @@ cpe:2.3:a:holger_zimmermann:pi3web:*:*:*:*:*:*:*:*
 cpe:2.3:a:holithemes:click_to_chat:*:*:*:*:*:*:*:*
 cpe:2.3:a:holloway:docvert:*:*:*:*:*:*:*:*
 cpe:2.3:a:hollowaykeanho:automataci:*:*:*:*:*:*:*:*
+cpe:2.3:a:hollysys:intelligent_integrated_management_and_control_platform:*:*:*:*:*:*:*:*
 cpe:2.3:a:holoborodko:wp_quicklatex:*:*:*:*:*:*:*:*
 cpe:2.3:a:holtstraeter:rot_13:*:*:*:*:*:*:*:*
 cpe:2.3:a:holy_stone_remote_id_module:holy_stone_remote_id_module:*:*:*:*:*:*:*:*
@@ -32499,6 +32501,7 @@ cpe:2.3:a:ingy:spoon:*:*:*:*:*:*:*:*
 cpe:2.3:a:ingy:yaml\:\:libyaml:*:*:*:*:*:*:*:*
 cpe:2.3:a:ingydotnet:yaml-libyaml:*:*:*:*:*:*:*:*
 cpe:2.3:a:inhabit:move_crm:*:*:*:*:*:*:*:*
+cpe:2.3:a:inhand_networks:ir302:*:*:*:*:*:*:*:*
 cpe:2.3:a:inhouse_associates:ia-calendar:*:*:*:*:*:*:*:*
 cpe:2.3:a:ini-parser_project:ini-parser:*:*:*:*:*:*:*:*
 cpe:2.3:a:ini4j_project:ini4j:*:*:*:*:*:*:*:*
@@ -40802,6 +40805,7 @@ cpe:2.3:a:madiri_salman_aashish:user-drop-down-roles-in-registration:*:*:*:*:*:*
 cpe:2.3:a:madirisalmanaashish:adding_drop_down_roles_in_registration:*:*:*:*:*:*:*:*
 cpe:2.3:a:madirish_webmail:madirish_webmail:*:*:*:*:*:*:*:*
 cpe:2.3:a:madong-code:madong-admin-saas:*:*:*:*:*:*:*:*
+cpe:2.3:a:madong-code:madong-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:madrasthemes:mas_companies_for_wp_job_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:madrasthemes:mas_elementor:*:*:*:*:*:*:*:*
 cpe:2.3:a:madrasthemes:mas_static_content:*:*:*:*:*:*:*:*
@@ -60476,6 +60480,8 @@ cpe:2.3:a:rsyslog:rsyslog:*:*:*:*:*:*:*:*
 cpe:2.3:a:rsyslog:rsyslogd:*:*:*:*:*:*:*:*
 cpe:2.3:a:rt-labs:p-net:*:*:*:*:*:*:*:*
 cpe:2.3:a:rt-solar:solar_appscreener:*:*:*:*:*:*:*:*
+cpe:2.3:a:rt-thread-packages:netutils:*:*:*:*:*:*:*:*
+cpe:2.3:a:rt-thread-packages:webnet:*:*:*:*:*:*:*:*
 cpe:2.3:a:rt-thread:at_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:rt-thread:rt-thread:*:*:*:*:*:*:*:*
 cpe:2.3:a:rt_internet_solutions:rt_internet_solutions_webadmin:*:*:*:*:*:*:*:*
