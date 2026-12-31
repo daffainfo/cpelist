@@ -6083,6 +6083,7 @@ cpe:2.3:a:augustine_project:augustine:*:*:*:*:*:*:*:*
 cpe:2.3:a:augustinfotech:woocommerce_menu_extension:*:*:*:*:*:*:*:*
 cpe:2.3:a:auieo:candidats:*:*:*:*:*:*:*:*
 cpe:2.3:a:auieosoftware:candidats:*:*:*:*:*:*:*:*
+cpe:2.3:a:aula_star_technology:aula_f87:*:*:*:*:*:*:*:*
 cpe:2.3:a:aultware:pwstore:*:*:*:*:*:*:*:*
 cpe:2.3:a:aumsrini:bee_layer_slider:*:*:*:*:*:*:*:*
 cpe:2.3:a:auntvt:timo:*:*:*:*:*:*:*:*
@@ -18992,6 +18993,7 @@ cpe:2.3:a:dvchain_project:dvchain:*:*:*:*:*:*:*:*
 cpe:2.3:a:dvd-x-player:dvd_x_player:*:*:*:*:*:*:*:*
 cpe:2.3:a:dvd_x_studios:dvd_x_player:*:*:*:*:*:*:*:*
 cpe:2.3:a:dvdfab:12_player:*:*:*:*:*:*:*:*
+cpe:2.3:a:dvdfab:passkey:*:*:*:*:*:*:*:*
 cpe:2.3:a:dvdfab:playerfab:*:*:*:*:*:*:*:*
 cpe:2.3:a:dvdfab:virtual_drive:*:*:*:*:*:*:*:*
 cpe:2.3:a:dvdshrink:dvdshrink:*:*:*:*:*:*:*:*
@@ -24099,6 +24101,7 @@ cpe:2.3:a:frimousse:frimousse:*:*:*:*:*:*:*:*
 cpe:2.3:a:frisk_software:f-prot_antivirus:*:*:*:*:*:*:*:*
 cpe:2.3:a:froala:froala_editor:*:*:*:*:*:*:*:*
 cpe:2.3:a:froala:wysiwyg_editon:*:*:*:*:*:*:*:*
+cpe:2.3:a:froala:wysiwyg_editor:*:*:*:*:*:*:*:*
 cpe:2.3:a:frog_cms_project:frog_cms:*:*:*:*:*:*:*:*
 cpe:2.3:a:frogcms_project:frogcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:froger:wp_remote_users_sync:*:*:*:*:*:*:*:*
@@ -26820,6 +26823,7 @@ cpe:2.3:a:grid2000:flexcell_grid_control:*:*:*:*:*:*:*:*
 cpe:2.3:a:grid_elements_project:grid_elements:*:*:*:*:*:*:*:*
 cpe:2.3:a:gridea:gridea:*:*:*:*:*:*:*:*
 cpe:2.3:a:gridgain:gridgain:*:*:*:*:*:*:*:*
+cpe:2.3:a:gridlab-d:gridlab-d:*:*:*:*:*:*:*:*
 cpe:2.3:a:gridprosoftware:request_management:*:*:*:*:*:*:*:*
 cpe:2.3:a:gridx_project:gridx:*:*:*:*:*:*:*:*
 cpe:2.3:a:grigoriadis:mini_web_server:*:*:*:*:*:*:*:*
@@ -34838,6 +34842,7 @@ cpe:2.3:a:jboss:jboss_application_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:jboss:jbpm:*:*:*:*:*:*:*:*
 cpe:2.3:a:jboss:seam:*:*:*:*:*:*:*:*
 cpe:2.3:a:jboss:teiid:*:*:*:*:*:*:*:*
+cpe:2.3:a:jbroadway:elefant:*:*:*:*:*:*:*:*
 cpe:2.3:a:jbrowser:jbrowser:*:*:*:*:*:*:*:*
 cpe:2.3:a:jbt:live_\(github-flavored\)_markdown_editor:*:*:*:*:*:*:*:*
 cpe:2.3:a:jbuildozer:jbuildozer:*:*:*:*:*:*:*:*
@@ -38426,6 +38431,7 @@ cpe:2.3:a:kylebjohnson:user_shortcodes_plus:*:*:*:*:*:*:*:*
 cpe:2.3:a:kylecui:netforensicmcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:kylegilman:video_embed_\&_thumbnail_generator:*:*:*:*:*:*:*:*
 cpe:2.3:a:kylephillips:nested_pages:*:*:*:*:*:*:*:*
+cpe:2.3:a:kylephillips:simple-locator:*:*:*:*:*:*:*:*
 cpe:2.3:a:kylinos:hedron-domain-hook:*:*:*:*:*:*:*:*
 cpe:2.3:a:kylinos:kylin-software-properties:*:*:*:*:*:*:*:*
 cpe:2.3:a:kylinos:kylin-system-updater:*:*:*:*:*:*:*:*
@@ -40433,6 +40439,7 @@ cpe:2.3:a:lpil:gleam:*:*:*:*:*:*:*:*
 cpe:2.3:a:lprold:lprold:*:*:*:*:*:*:*:*
 cpe:2.3:a:lqd:liquid_blocks:*:*:*:*:*:*:*:*
 cpe:2.3:a:lqd:liquid_speech_balloon:*:*:*:*:*:*:*:*
+cpe:2.3:a:lrnselfreliance:wrolpi:*:*:*:*:*:*:*:*
 cpe:2.3:a:lru-cache_project:lru-cache:*:*:*:*:*:*:*:*
 cpe:2.3:a:lru_cache_project:lru_cache:*:*:*:*:*:*:*:*
 cpe:2.3:a:lru_project:lru:*:*:*:*:*:*:*:*
@@ -42482,6 +42489,7 @@ cpe:2.3:a:meltingicefs:meltingice_file_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:meltytech:shotcut:*:*:*:*:*:*:*:*
 cpe:2.3:a:melvin_mach:jobexchange:*:*:*:*:*:*:*:*
 cpe:2.3:a:mem0:mem0:*:*:*:*:*:*:*:*
+cpe:2.3:a:mem0:mem0ai:*:*:*:*:*:*:*:*
 cpe:2.3:a:member_approval_plugin_project:member_approval:*:*:*:*:*:*:*:*
 cpe:2.3:a:memberful:memberful:*:*:*:*:*:*:*:*
 cpe:2.3:a:memberhero:member_hero:*:*:*:*:*:*:*:*
@@ -73290,6 +73298,7 @@ cpe:2.3:a:vb_marketing:vb_marketing:*:*:*:*:*:*:*:*
 cpe:2.3:a:vba32:vba32_antivirus:*:*:*:*:*:*:*:*
 cpe:2.3:a:vbadvanced:vbadvanced_cmps:*:*:*:*:*:*:*:*
 cpe:2.3:a:vbdrupal:vbdrupal:*:*:*:*:*:*:*:*
+cpe:2.3:a:vbenjs:vue-vben-admin:*:*:*:*:*:*:*:*
 cpe:2.3:a:vblog:vblog:*:*:*:*:*:*:*:*
 cpe:2.3:a:vblogix:tutorial_script:*:*:*:*:*:*:*:*
 cpe:2.3:a:vbox3:vbox3:*:*:*:*:*:*:*:*
@@ -76076,6 +76085,7 @@ cpe:2.3:a:wk12olslogin_project:wk12olslogin:*:*:*:*:*:*:*:*
 cpe:2.3:a:wkentaro:gdown:*:*:*:*:*:*:*:*
 cpe:2.3:a:wkhtmltopdf:wkhtmltopdf:*:*:*:*:*:*:*:*
 cpe:2.3:a:wki:idpay_for_contact_form_7:*:*:*:*:*:*:*:*
+cpe:2.3:a:wkjay:dlt645:*:*:*:*:*:*:*:*
 cpe:2.3:a:wl-enq_project:wl-enq:*:*:*:*:*:*:*:*
 cpe:2.3:a:wliang:wmtv:*:*:*:*:*:*:*:*
 cpe:2.3:a:wmagent_project:wmagent:*:*:*:*:*:*:*:*
