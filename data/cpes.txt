@@ -57776,6 +57776,7 @@ cpe:2.3:a:radware:gateway:*:*:*:*:*:*:*:*
 cpe:2.3:a:radware:linkproof:*:*:*:*:*:*:*:*
 cpe:2.3:a:radware:web_server_directory:*:*:*:*:*:*:*:*
 cpe:2.3:a:radykal:fancy_product_designer:*:*:*:*:*:*:*:*
+cpe:2.3:a:radzevich:ffmpeg_mcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:raemedia:real_estate_single_and_multi_agent_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:rafael_garcia-suarez:safe:*:*:*:*:*:*:*:*
 cpe:2.3:a:rafal_kucharski:rtwebalbum:*:*:*:*:*:*:*:*
@@ -65905,6 +65906,7 @@ cpe:2.3:a:sourcecodester:online_voting_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:onlne_examination_learning_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:open_source_medicine_ordering_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:packers_and_movers_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:patients_waiting_area_queue_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:pawmatch_pet_adoption_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:payroll_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:performance_indicator_system:*:*:*:*:*:*:*:*
@@ -72948,6 +72950,7 @@ cpe:2.3:a:usebruno:bruno:*:*:*:*:*:*:*:*
 cpe:2.3:a:usedesk:usedesk:*:*:*:*:*:*:*:*
 cpe:2.3:a:useful_banner_manager_project:useful_banner_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:useful_simple_open-source_cms_project:useful_simple_open-source_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:usehalo:halopsa:*:*:*:*:*:*:*:*
 cpe:2.3:a:usememos:memos:*:*:*:*:*:*:*:*
 cpe:2.3:a:usemod:usemodwiki:*:*:*:*:*:*:*:*
 cpe:2.3:a:useplunk:plunk:*:*:*:*:*:*:*:*
@@ -77130,6 +77133,7 @@ cpe:2.3:a:wpmanage:uji_popup:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:contact_form:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:fluent_support:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:fluentauth:*:*:*:*:*:*:*:*
+cpe:2.3:a:wpmanageninja:fluentauth_plugin:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:fluentcrm:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:fluentsmtp:*:*:*:*:*:*:*:*
 cpe:2.3:a:wpmanageninja:fluentsnippets_plugin:*:*:*:*:*:*:*:*
