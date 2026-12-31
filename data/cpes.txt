@@ -5354,6 +5354,7 @@ cpe:2.3:a:artmedic_webdesign:artmedic_event:*:*:*:*:*:*:*:*
 cpe:2.3:a:artmedic_webdesign:artmedic_links:*:*:*:*:*:*:*:*
 cpe:2.3:a:artmedic_webdesign:artmedic_newsletter:*:*:*:*:*:*:*:*
 cpe:2.3:a:artmedic_webdesign:artmedic_weblog:*:*:*:*:*:*:*:*
+cpe:2.3:a:artokun:comfyui-mcp:*:*:*:*:*:*:*:*
 cpe:2.3:a:artonx.org:activescriptruby:*:*:*:*:*:*:*:*
 cpe:2.3:a:artplacer:artplacer_widget:*:*:*:*:*:*:*:*
 cpe:2.3:a:artprojectgroup:custom_base_terms:*:*:*:*:*:*:*:*
@@ -27930,6 +27931,7 @@ cpe:2.3:a:heyewei:springbootcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:heysoft:eventsave:*:*:*:*:*:*:*:*
 cpe:2.3:a:heysoft:eventsave\+:*:*:*:*:*:*:*:*
 cpe:2.3:a:heytap:internet_browser:*:*:*:*:*:*:*:*
+cpe:2.3:a:hezhizheng:go-gin-chat:*:*:*:*:*:*:*:*
 cpe:2.3:a:hf:hf:*:*:*:*:*:*:*:*
 cpe:2.3:a:hfiref0x:lightftp:*:*:*:*:*:*:*:*
 cpe:2.3:a:hfish_project:hfish:*:*:*:*:*:*:*:*
@@ -42520,6 +42522,7 @@ cpe:2.3:a:mendix:mendixsso:*:*:*:*:*:*:*:*
 cpe:2.3:a:mendix:saml:*:*:*:*:*:*:*:*
 cpe:2.3:a:meneame:meneame:*:*:*:*:*:*:*:*
 cpe:2.3:a:mengnai:aapanel_host_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:mengxi-ream:read-frog:*:*:*:*:*:*:*:*
 cpe:2.3:a:menhir:heartbeat:*:*:*:*:*:*:*:*
 cpe:2.3:a:menlosecurity:email_isolation:*:*:*:*:*:*:*:*
 cpe:2.3:a:mensamax:mensamax:*:*:*:*:*:*:*:*
@@ -65775,6 +65778,7 @@ cpe:2.3:a:sourcecodester:class_and_exam_timetabling_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:clinic_queuing_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:clinics_patient_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:college_notes_gallery_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:comment_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:complaint_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:complaints_report_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:complete_ecommerce_site:*:*:*:*:*:*:*:*
@@ -67431,6 +67435,7 @@ cpe:2.3:a:supermicro:intelligent_platform_management_interface:*:*:*:*:*:*:*:*
 cpe:2.3:a:supermicro:superdoctor_5:*:*:*:*:*:*:*:*
 cpe:2.3:a:supermod:supermod:*:*:*:*:*:*:*:*
 cpe:2.3:a:supernet:supernet_shop:*:*:*:*:*:*:*:*
+cpe:2.3:a:supernova3339:changerawr:*:*:*:*:*:*:*:*
 cpe:2.3:a:supersaas:supersaas:*:*:*:*:*:*:*:*
 cpe:2.3:a:supersimple:super_simple_blog_script:*:*:*:*:*:*:*:*
 cpe:2.3:a:supersmart:supersmart.me_-_walk_through:*:*:*:*:*:*:*:*
@@ -74543,6 +74548,7 @@ cpe:2.3:a:wangl1989:mysiteforme:*:*:*:*:*:*:*:*
 cpe:2.3:a:wanglelecc:laracms:*:*:*:*:*:*:*:*
 cpe:2.3:a:wanglongcn:ltcms:*:*:*:*:*:*:*:*
 cpe:2.3:a:wanglongcn:yifang:*:*:*:*:*:*:*:*
+cpe:2.3:a:wangrongding:superhive:*:*:*:*:*:*:*:*
 cpe:2.3:a:wangwangtoken_project:wangwangtoken:*:*:*:*:*:*:*:*
 cpe:2.3:a:wangyunf:blossom:*:*:*:*:*:*:*:*
 cpe:2.3:a:wanliofficial:lvzhou_cms:*:*:*:*:*:*:*:*
@@ -78122,6 +78128,7 @@ cpe:2.3:a:xunlei:thunder:*:*:*:*:*:*:*:*
 cpe:2.3:a:xunlei:web_thunder:*:*:*:*:*:*:*:*
 cpe:2.3:a:xunlei:web_thunderbolt:*:*:*:*:*:*:*:*
 cpe:2.3:a:xunruicms:xunruicms:*:*:*:*:*:*:*:*
+cpe:2.3:a:xupingmao:xnote:*:*:*:*:*:*:*:*
 cpe:2.3:a:xuxueli:xxl-api:*:*:*:*:*:*:*:*
 cpe:2.3:a:xuxueli:xxl-conf:*:*:*:*:*:*:*:*
 cpe:2.3:a:xuxueli:xxl-job:*:*:*:*:*:*:*:*
