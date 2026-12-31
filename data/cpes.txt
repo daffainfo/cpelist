@@ -7095,6 +7095,7 @@ cpe:2.3:a:b3log:symphony:*:*:*:*:*:*:*:*
 cpe:2.3:a:b3log:vditor:*:*:*:*:*:*:*:*
 cpe:2.3:a:b3log:wide:*:*:*:*:*:*:*:*
 cpe:2.3:a:b4after:osmapper:*:*:*:*:*:*:*:*
+cpe:2.3:a:b4rtaz:distributed-llama:*:*:*:*:*:*:*:*
 cpe:2.3:a:b_and_r_industrial_automotion:b_and_r_aprol:*:*:*:*:*:*:*:*
 cpe:2.3:a:ba-booking:ba_book_everything:*:*:*:*:*:*:*:*
 cpe:2.3:a:baalasp:baalasp_forum:*:*:*:*:*:*:*:*
@@ -65779,6 +65780,7 @@ cpe:2.3:a:sourcecodester:clinic_queuing_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:clinics_patient_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:college_notes_gallery_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:comment_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:comment_system_using_php:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:complaint_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:complaints_report_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:complete_ecommerce_site:*:*:*:*:*:*:*:*
