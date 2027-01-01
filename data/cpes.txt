@@ -65826,6 +65826,7 @@ cpe:2.3:a:sourcecodester:ecommerce_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:edoc_doctor_appointment_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:electric_billing_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:employee_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:employee_payslip_generator:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:employee_task_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:employee_visitor_gatepass_logging_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:establishment_billing_management_system:*:*:*:*:*:*:*:*
@@ -65939,6 +65940,7 @@ cpe:2.3:a:sourcecodester:school_fees_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:school_fees_payment_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:school_instramurals:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:school_log_management_system:*:*:*:*:*:*:*:*
+cpe:2.3:a:sourcecodester:school_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:school_registration_and_fee_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:secured_e-voting_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:sourcecodester:sentiment_based_movie_rating_system:*:*:*:*:*:*:*:*
@@ -121917,6 +121919,7 @@ cpe:2.3:h:linksys:re6300:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:re6350:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:re6400:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:re6500:*:*:*:*:*:*:*:*
+cpe:2.3:h:linksys:re6700:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:re7000:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:re9000:*:*:*:*:*:*:*:*
 cpe:2.3:h:linksys:rt31p2:*:*:*:*:*:*:*:*
