@@ -25490,6 +25490,7 @@ cpe:2.3:a:gitphp_project:gitphp:*:*:*:*:*:*:*:*
 cpe:2.3:a:gitpod:gitpod:*:*:*:*:*:*:*:*
 cpe:2.3:a:gitpython_project:gitpython:*:*:*:*:*:*:*:*
 cpe:2.3:a:gitroom:postiz:*:*:*:*:*:*:*:*
+cpe:2.3:a:gitroomhq:postiz-app:*:*:*:*:*:*:*:*
 cpe:2.3:a:gitsome_project:gitsome:*:*:*:*:*:*:*:*
 cpe:2.3:a:gitter:ez_publish_modern_legacy:*:*:*:*:*:*:*:*
 cpe:2.3:a:gittigidiyor:gittigidiyor:*:*:*:*:*:*:*:*
