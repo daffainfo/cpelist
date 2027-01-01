@@ -13606,6 +13606,7 @@ cpe:2.3:a:code-projects:client_details_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:college_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:college_notes_uploading_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:computer_book_store:*:*:*:*:*:*:*:*
+cpe:2.3:a:code-projects:concert_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:concert_ticket_ordering_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:content_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:crime_reporting_system:*:*:*:*:*:*:*:*
