@@ -72004,6 +72004,7 @@ cpe:2.3:a:tydac:map\+:*:*:*:*:*:*:*:*
 cpe:2.3:a:tyger:bug_tracking_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:tyk:tyk-identity-broker:*:*:*:*:*:*:*:*
 cpe:2.3:a:tyk:tyk:*:*:*:*:*:*:*:*
+cpe:2.3:a:tylerhall:simple-php-framework:*:*:*:*:*:*:*:*
 cpe:2.3:a:tylertech:court_case_management_plus:*:*:*:*:*:*:*:*
 cpe:2.3:a:tylertech:eagle:*:*:*:*:*:*:*:*
 cpe:2.3:a:tylertech:erp_pro_9:*:*:*:*:*:*:*:*
@@ -140364,6 +140365,7 @@ cpe:2.3:h:tenda:tc3t15c:*:*:*:*:*:*:*:*
 cpe:2.3:h:tenda:tx3:*:*:*:*:*:*:*:*
 cpe:2.3:h:tenda:tx9:*:*:*:*:*:*:*:*
 cpe:2.3:h:tenda:tx9_pro:*:*:*:*:*:*:*:*
+cpe:2.3:h:tenda:v12:*:*:*:*:*:*:*:*
 cpe:2.3:h:tenda:w12:*:*:*:*:*:*:*:*
 cpe:2.3:h:tenda:w15e:*:*:*:*:*:*:*:*
 cpe:2.3:h:tenda:w18e:*:*:*:*:*:*:*:*
