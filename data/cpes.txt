@@ -27385,6 +27385,7 @@ cpe:2.3:a:hardkap:pritlog:*:*:*:*:*:*:*:*
 cpe:2.3:a:hardlink_project:hardlink:*:*:*:*:*:*:*:*
 cpe:2.3:a:haremthief:harem_thief_dating:*:*:*:*:*:*:*:*
 cpe:2.3:a:harfbuzz_project:harfbuzz:*:*:*:*:*:*:*:*
+cpe:2.3:a:hargata:lubelog:*:*:*:*:*:*:*:*
 cpe:2.3:a:harikaonline:harikaonline:*:*:*:*:*:*:*:*
 cpe:2.3:a:harknell:awsom_news_announcement:*:*:*:*:*:*:*:*
 cpe:2.3:a:harlandscripts:pro_traffic_one:*:*:*:*:*:*:*:*
@@ -56416,6 +56417,7 @@ cpe:2.3:a:projectworlds:online_voting_system_project:*:*:*:*:*:*:*:*
 cpe:2.3:a:projectworlds:railway_reservation_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:projectworlds:simple_web-based_chat_application:*:*:*:*:*:*:*:*
 cpe:2.3:a:projectworlds:simple_web_based_chat_application:*:*:*:*:*:*:*:*
+cpe:2.3:a:projectworlds:smart_gallery:*:*:*:*:*:*:*:*
 cpe:2.3:a:projectworlds:student_project_allocation_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:projectworlds:student_result_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:projectworlds:travel_management_system:*:*:*:*:*:*:*:*
@@ -62656,7 +62658,6 @@ cpe:2.3:a:seedwebs:seed_social:*:*:*:*:*:*:*:*
 cpe:2.3:a:seeftl_project:seeftl:*:*:*:*:*:*:*:*
 cpe:2.3:a:seeon:seeon:*:*:*:*:*:*:*:*
 cpe:2.3:a:seerox:wp_dynamic_keywords_injector:*:*:*:*:*:*:*:*
-cpe:2.3:a:seerr-team:seerr:*:*:*:*:*:*:*:*
 cpe:2.3:a:seerr:seerr:*:*:*:*:*:*:*:*
 cpe:2.3:a:seesaw:parent_and_family:*:*:*:*:*:*:*:*
 cpe:2.3:a:seetong:t8108:*:*:*:*:*:*:*:*
