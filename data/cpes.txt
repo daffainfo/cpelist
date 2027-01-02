@@ -6636,6 +6636,7 @@ cpe:2.3:a:averta:slider_and_popup_builder_by_depicter:*:*:*:*:*:*:*:*
 cpe:2.3:a:avery:avery_wizard:*:*:*:*:*:*:*:*
 cpe:2.3:a:avery:avery_wizard_for_microsoft_office_word_2003:*:*:*:*:*:*:*:*
 cpe:2.3:a:avery:design_pro:*:*:*:*:*:*:*:*
+cpe:2.3:a:averygan:reclip:*:*:*:*:*:*:*:*
 cpe:2.3:a:aves:rpg_board:*:*:*:*:*:*:*:*
 cpe:2.3:a:aveva:aveva_edge:*:*:*:*:*:*:*:*
 cpe:2.3:a:aveva:aveva_plant_scada:*:*:*:*:*:*:*:*
@@ -8141,6 +8142,7 @@ cpe:2.3:a:bird_chat:internet_chat_server:*:*:*:*:*:*:*:*
 cpe:2.3:a:bird_feeder_project:bird_feeder:*:*:*:*:*:*:*:*
 cpe:2.3:a:bird_project:bird:*:*:*:*:*:*:*:*
 cpe:2.3:a:birdblog:birdblog:*:*:*:*:*:*:*:*
+cpe:2.3:a:birdlark:larkmidtable:*:*:*:*:*:*:*:*
 cpe:2.3:a:birebin:birebin.com_app:*:*:*:*:*:*:*:*
 cpe:2.3:a:birkir:prime:*:*:*:*:*:*:*:*
 cpe:2.3:a:birthdays_widget_project:birthdays_widget:*:*:*:*:*:*:*:*
@@ -13606,6 +13608,7 @@ cpe:2.3:a:code-projects:client_details_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:college_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:college_notes_uploading_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:computer_book_store:*:*:*:*:*:*:*:*
+cpe:2.3:a:code-projects:concert_hall:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:concert_management_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:concert_ticket_ordering_system:*:*:*:*:*:*:*:*
 cpe:2.3:a:code-projects:content_management_system:*:*:*:*:*:*:*:*
@@ -37643,6 +37646,7 @@ cpe:2.3:a:kepware:linkmaster:*:*:*:*:*:*:*:*
 cpe:2.3:a:keras:keras:*:*:*:*:*:*:*:*
 cpe:2.3:a:kerawen:kerawen:*:*:*:*:*:*:*:*
 cpe:2.3:a:kerawen:omnichannel_stocks:*:*:*:*:*:*:*:*
+cpe:2.3:a:kerbart:mcp-network-tool:*:*:*:*:*:*:*:*
 cpe:2.3:a:kerberos_project:kerberos:*:*:*:*:*:*:*:*
 cpe:2.3:a:kerberosdev:gallery_in_a_box:*:*:*:*:*:*:*:*
 cpe:2.3:a:kerbnet_project:kerbnet:*:*:*:*:*:*:*:*
@@ -41314,6 +41318,7 @@ cpe:2.3:a:mangboard:commerce:*:*:*:*:*:*:*:*
 cpe:2.3:a:mangboard:mang_board:*:*:*:*:*:*:*:*
 cpe:2.3:a:mangboard:mangboard_wp:*:*:*:*:*:*:*:*
 cpe:2.3:a:mangobery_cms:mangobery_cms:*:*:*:*:*:*:*:*
+cpe:2.3:a:mangodataai:mango-data:*:*:*:*:*:*:*:*
 cpe:2.3:a:mangoraft:giting:*:*:*:*:*:*:*:*
 cpe:2.3:a:mangoswebv4_project:mangoswebv4:*:*:*:*:*:*:*:*
 cpe:2.3:a:mangroup:dtale:*:*:*:*:*:*:*:*
