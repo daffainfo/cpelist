@@ -16822,6 +16822,10 @@ cpe:2.3:a:deftpdf:document_translator:*:*:*:*:*:*:*:*
 cpe:2.3:a:degamisu:open-irs:*:*:*:*:*:*:*:*
 cpe:2.3:a:degraaff:checkbot:*:*:*:*:*:*:*:*
 cpe:2.3:a:degraupublicidade:degraupublicidade:*:*:*:*:*:*:*:*
+cpe:2.3:a:deic-dk:files_sharding:*:*:*:*:*:*:*:*
+cpe:2.3:a:deic-dk:importer:*:*:*:*:*:*:*:*
+cpe:2.3:a:deic-dk:user_group_admin:*:*:*:*:*:*:*:*
+cpe:2.3:a:deic-dk:user_saml:*:*:*:*:*:*:*:*
 cpe:2.3:a:deis:workflow_manager:*:*:*:*:*:*:*:*
 cpe:2.3:a:deiser:profields-project_custom_fields:*:*:*:*:*:*:*:*
 cpe:2.3:a:deislabs:oras:*:*:*:*:*:*:*:*
