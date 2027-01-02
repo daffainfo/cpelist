@@ -22662,6 +22662,7 @@ cpe:2.3:a:feh_project:feh:*:*:*:*:*:*:*:*
 cpe:2.3:a:fehcom:s\/qmail:*:*:*:*:*:*:*:*
 cpe:2.3:a:fehelper_project:fehelper:*:*:*:*:*:*:*:*
 cpe:2.3:a:feifeicms:feifeicms:*:*:*:*:*:*:*:*
+cpe:2.3:a:feincms:feincms:*:*:*:*:*:*:*:*
 cpe:2.3:a:feindt_computerservice:news-script:*:*:*:*:*:*:*:*
 cpe:2.3:a:feindura:feindura:*:*:*:*:*:*:*:*
 cpe:2.3:a:feiqu-opensource_project:feiqu-opensource:*:*:*:*:*:*:*:*
